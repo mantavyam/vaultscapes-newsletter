@@ -1,0 +1,119 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "30-11-2026",
+  "iso_date": "2026-11-30",
+  "subject": "🖥️ Alibaba Qwen2.5 GGUF: 800K downloads, runs at 1.12GB",
+  "intro": "The cloud is losing its monopoly on intelligence. Alibaba's Qwen2.5 GGUF hitting 800K downloads is not just a model release, it's a signal. Every major lab is now racing to shrink. Qwen3, HunyuanVideo, multilingual models fitting on a single GPU. The pattern is clear: powerful AI is moving to your hardware , not the other way around. Your laptop is the new data center. Quietly.",
+  "read_time": "5 min 57 sec",
+  "summary": [
+    {
+      "category": "Top Model",
+      "headline": "Alibaba Drops Official Qwen2.5 GGUF Builds With 800K Downloads Already",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top Model",
+      "headline": "Alibaba's Qwen3-30B-A3B Shrinks to Half Its Size for Single-GPU Serving",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top Model",
+      "headline": "Tencent's HunyuanVideo-1.5 Shrinks Open Video AI to Fit 14 GB GPUs",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top Model",
+      "headline": "Alibaba Drops Official Qwen2.5 GGUF Builds With 800K Downloads Already",
+      "likes": 3766,
+      "body": "Alibaba just dropped official GGUF builds of Qwen2.5-1.5B-Instruct , and it already has 800K downloads. This is a small but capable chat model you can run entirely on your laptop, phone, or edge device. No cloud. No API keys. No data leaving your machine. GGUF is a single-file format that bundles everything the model needs to run: weights, tokenizer, and settings. Compatible tools like llama.cpp, Ollama, and Docker can load it instantly. Pick your size based on your hardware: Spin it up in one line: ollama run hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M . It exposes an OpenAI-compatible API on port 8080, so existing code just works. It handles classification, document summarization, and structured data extraction well. It is Apache 2.0 licensed , so commercial use is fair game.",
+      "bullets": [
+        "Q2_K (753 MB) : Fits tiny devices, but quality takes a hit",
+        "Q4_K_M (1.12 GB) : Best starting point for most use cases",
+        "Q8_0 (1.89 GB) : Sharpest output when you have the RAM"
+      ],
+      "image_url": "https://alphasignal.ai/image/1796043623747-4njze2.png",
+      "read_more_url": "https://alphasignal.ai/model/alibaba-drops-official-qwen2-5-gguf-builds-with-800k-downloads-already?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    },
+    {
+      "id": "news-2",
+      "category": "Top Model",
+      "headline": "Alibaba's Qwen3-30B-A3B Shrinks to Half Its Size for Single-GPU Serving",
+      "likes": 3710,
+      "body": "Alibaba's Qwen team just dropped Qwen3-30B-A3B-Instruct-2507-FP8 , a version of their 30B model that cuts memory in half by using FP8 precision, where weights are stored in a smaller number format that modern GPUs handle natively. The big idea: it has 30.5B total parameters but only activates 3.3B per token . Think of it like a team of 128 specialists where only 8 show up for each task. You get the knowledge of a large model at a fraction of the compute cost. What this opens up for you: Launch it fast with vLLM: vllm serve Qwen/Qwen3-30B-A3B-Instruct-2507-FP8 --max-model-len 32768 . Watch out: multi-file code editing is a known weak spot, so test before shipping any coding agent.",
+      "bullets": [
+        "Self-host a frontier-quality model on a single H100 80GB GPU , around 30.5 GB for weights alone",
+        "A 262K token context window , enough to load large codebases directly into the prompt",
+        "No reasoning blocks cluttering outputs, just clean direct answers",
+        "Apache 2.0 license, so you can use it commercially, fine-tune it, and keep your data on-prem"
+      ],
+      "image_url": "https://alphasignal.ai/image/1796043622931-8tm75l.png",
+      "read_more_url": "https://alphasignal.ai/model/alibaba-s-qwen3-30b-a3b-shrinks-to-half-its-size-for-single-gpu-serving?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    },
+    {
+      "id": "news-3",
+      "category": "Top Model",
+      "headline": "Tencent's HunyuanVideo-1.5 Shrinks Open Video AI to Fit 14 GB GPUs",
+      "likes": 3665,
+      "body": "Tencent just dropped HunyuanVideo-1.5 , an open-source video model that runs on a consumer GPU. That's the headline. Here's what actually matters. The original HunyuanVideo needed 45GB+ of VRAM. This new version is 8.3 billion parameters , down 36% from the 13B original, and officially targets a 14GB VRAM minimum using CPU offloading (where parts of the model temporarily live in regular RAM instead of the GPU). Realistically, 24GB is comfortable. What you can generate: You get ComfyUI nodes, a Diffusers integration, and training code out of the box. One catch: the license blocks use in the EU, UK, and South Korea, and organizations over 100 million monthly users need extra permission.",
+      "bullets": [
+        "480p or 720p clips natively, 5-10 seconds long",
+        "1080p via a separate upscaling pass after generation",
+        "A fast 8-step mode for 480p image-to-video, roughly 75 seconds on an RTX 4090",
+        "Custom styles or characters using included LoRA fine-tuning scripts"
+      ],
+      "image_url": "https://alphasignal.ai/image/1796043623711-8f23gl.png",
+      "read_more_url": "https://alphasignal.ai/model/tencent-s-hunyuanvideo-1-5-shrinks-open-video-ai-to-fit-14-gb-gpus?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Tencent's Hy-MT3 Beats Closed-Source Giants on 102 Languages Locally",
+      "stat": {
+        "type": "likes",
+        "value": 3476
+      },
+      "url": "https://alphasignal.ai/model/tencent-s-hy-mt3-beats-closed-source-giants-on-102-languages-locally?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    },
+    {
+      "rank": 2,
+      "headline": "MegaDescriptor-T-224 Lets Researchers Track Individual Animals on Modest Hardware",
+      "stat": {
+        "type": "likes",
+        "value": 3117
+      },
+      "url": "https://alphasignal.ai/model/megadescriptor-t-224-lets-researchers-track-individual-animals-on-modest?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    },
+    {
+      "rank": 3,
+      "headline": "LLDM Recovers Every Pixel Lossy AI Image Generators Throw Away",
+      "stat": {
+        "type": "likes",
+        "value": 250
+      },
+      "url": "https://alphasignal.ai/paper/lldm-recovers-every-pixel-lossy-ai-image-generators-throw-away?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    },
+    {
+      "rank": 4,
+      "headline": "Adventists.ai's Sophon-Realtime-4B Brings Full-Duplex Voice to a Single GPU",
+      "stat": {
+        "type": "likes",
+        "value": 224
+      },
+      "url": "https://alphasignal.ai/model/adventists-ai-s-sophon-realtime-4b-brings-full-duplex-voice-to-a-single-gpu?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    },
+    {
+      "rank": 5,
+      "headline": "Makridakis Shows Why a Low Training Loss Can Hide a Broken AI Solution",
+      "stat": {
+        "type": "likes",
+        "value": 177
+      },
+      "url": "https://alphasignal.ai/paper/makridakis-shows-why-a-low-training-loss-can-hide-a-broken-ai-solution?utm_source=alphasignal&utm_campaign=ccaf55ad186daf52"
+    }
+  ]
+}
