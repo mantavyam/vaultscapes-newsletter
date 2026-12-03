@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "01-12-2026",
-  "iso_date": "2026-12-01",
-  "subject": "🔐 Claude cracks post-quantum crypto math before humans do",
-  "intro": "Anthropic had a very busy Monday . Claude cracked a theoretical hole in post-quantum encryption standards, then shipped a plugin to guard your CI pipeline. One model breaking crypto, another one protecting code. The real signal: AI is now doing original security research, not just assisting it. That's a different category entirely. The quantum result is \"galactic\" in cost, so sleep well tonight. We're entering an era where your best security engineer might not be human.",
-  "read_time": "6 min 7 sec",
+  "date": "03-12-2026",
+  "iso_date": "2026-12-03",
+  "subject": "🤖 OpenAI Dots hits $20 — persistent agents go mainstream",
+  "intro": "AI is going both ways at once. OpenAI is pushing agents out to 100M+ consumers at $20, while Anthropic is pulling Claude in to the most locked-down data centers on earth. One bets on mass distribution. The other bets on trust. Both are right. The real story: persistent agents are no longer a power-user perk. They're becoming the default interface. Everything else is just plumbing.",
+  "read_time": "6 min 4 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "Anthropic's Claude Finds a Quantum Speedup That Shakes Post-Quantum Encryption",
+      "headline": "OpenAI Drops Dots Persistent AI Agents to $20 ChatGPT Plus Worldwide",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Anthropic's Claude Security Now Blocks GitHub Merges With Multi-Agent Vulnerability Scans",
+      "headline": "Anthropic Brings Claude Inside Corporate Data Centers for the First Time",
       "news_id": "news-2"
     },
     {
-      "category": "Top Paper",
-      "headline": "Max Planck's CFM Breaks Open CLIP's Black Box With Named Visual Concepts",
+      "category": "Top News",
+      "headline": "Google's Gemini 4 Live Responds in 390ms , Three Times Faster Than Before",
       "news_id": "news-3"
     }
   ],
@@ -27,93 +27,78 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "Anthropic's Claude Finds a Quantum Speedup That Shakes Post-Quantum Encryption",
-      "likes": 28116,
-      "body": "Anthropic just published four cryptography papers, and the headline result is a bit of a head-turner. An unreleased Claude model discovered a quantum algorithm that can theoretically crack the math behind ML-KEM and ML-DSA , the two post-quantum encryption standards your apps and browsers are already migrating to. Here is the catch: it only works at astronomically large key sizes that nobody actually uses. The independent review group put it bluntly, calling the cost \"galactic.\" Even 2 to the power of 1,000 quantum operations would not be enough to break the smallest real-world parameter set. So what actually matters for you right now: The real story is that an AI found a genuine theoretical weakness before any human did. Independent cryptographers are still reviewing the proofs.",
+      "headline": "OpenAI Drops Dots Persistent AI Agents to $20 ChatGPT Plus Worldwide",
+      "likes": null,
+      "body": "Dots used to cost $200/month . Now it's on the $20 ChatGPT Plus plan , worldwide. That's the whole story, but here's why it matters. A Dot is an AI agent that keeps running after you close the app. Think of it like a background worker that lives in the cloud, monitors things, and acts on your behalf. You set it up once, it keeps going. Here's what you can actually do with it: You create Dots on desktop. Mobile is for checking status and controlling work already running. No separate API yet, so integration happens through the existing plugin ecosystem.",
       "bullets": [
-        "Your current ML-KEM and ML-DSA deployments are safe, no action needed today.",
-        "Keep migrating away from RSA and elliptic-curve crypto toward post-quantum standards.",
-        "Build crypto agility , meaning design your systems so you can swap encryption algorithms quickly if things change.",
-        "Consider mixing in hash-based alternatives like SLH-DSA for long-lived systems, just for diversity."
+        "Monitor price changes, delivery updates, or scheduling conflicts automatically",
+        "Log into websites using your password manager (like 1Password) on your behalf",
+        "Complete purchases through ChatGPT Wallet after you approve",
+        "Reach it via ChatGPT, Slack, phone call, or text",
+        "Connect to 10,000+ plugins including Figma, HubSpot, and Atlassian"
       ],
-      "image_url": "https://alphasignal.ai/image/1796130019315-o5zday.png",
-      "read_more_url": "https://alphasignal.ai/news/anthropic-s-claude-finds-a-quantum-speedup-that-shakes-post-quantum-encryption?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "image_url": "https://alphasignal.ai/image/1796302806326-aq6ffs.png",
+      "read_more_url": null
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Anthropic's Claude Security Now Blocks GitHub Merges With Multi-Agent Vulnerability Scans",
-      "likes": 5680,
-      "body": "Anthropic just plugged Claude directly into your CI pipeline, and it can now block pull request merges if it finds serious security issues. Here is what it actually does: Install it with one command: /plugin install claude-security@claude-plugins-official Heads up: it needs API billing credentials, not your Pro subscription. Scans are token-heavy since several agents re-verify each finding. Run it without merge-blocking first to measure costs on your codebase before enforcing anything.",
+      "headline": "Anthropic Brings Claude Inside Corporate Data Centers for the First Time",
+      "likes": null,
+      "body": "Claude has always lived in AWS's cloud. Now it can live in your data center . That's the big news from re:Invent. Here's the problem it solves: banks, defense agencies, and trading firms can't send sensitive data to an outside server. Open-source models already solved this by letting you download and run them yourself. Claude couldn't do that, so it lost those deals. Now it can compete. How it works: you provide the building and power. AWS ships the hardware, installs it, and manages everything. You call Claude using the same Bedrock API you already know. Your prompts and outputs never leave your facility. The privacy guarantee comes from Nitro v7 , a hardware chip that physically blocks AWS and Anthropic staff from reading your data. It's not just a policy, it's enforced in silicon. Bottom line: regulated industries can now use Claude without trusting anyone with their data.",
       "bullets": [
-        "PR vulnerability scanning : Multiple AI agents inspect incoming code, verify findings independently, and suggest ready-to-apply patches",
-        "SARIF triage : Feed it a report from CodeQL, Semgrep, or Snyk and it filters out false positives, ranking what actually matters",
-        "Attack surface analysis : Finds dead endpoints, unused auth flows, and dormant code paths that still accept input",
-        "Patch files : Writes fixes to individual files you apply manually with git apply patches/F1.patch , never auto-applies anything"
+        "Models available: Claude Opus, Sonnet, Haiku, and Fable",
+        "Claude Managed Agents also runs on-premises for multi-step automated workflows",
+        "Setup takes 3 to 6 months after your site is ready, pricing is custom per site"
       ],
-      "image_url": "https://alphasignal.ai/image/1796130019578-oy78s3.png",
-      "read_more_url": "https://alphasignal.ai/news/anthropic-s-claude-security-now-blocks-github-merges-with-multi-agent?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "image_url": "https://alphasignal.ai/image/1796302806406-3i69e1.png",
+      "read_more_url": null
     },
     {
       "id": "news-3",
-      "category": "Top Paper",
-      "headline": "Max Planck's CFM Breaks Open CLIP's Black Box With Named Visual Concepts",
-      "likes": 4500,
-      "body": "CLIP is one of the most used vision models out there. It looks at images and understands them. But here's the problem: nobody knows what it's actually looking at . It's a black box. You get an answer, but zero explanation. Max Planck researchers just built CFM (Concept Foundation Model) to fix that. It sits on top of your frozen CLIP model and breaks its decisions into named, human-readable concepts tied to specific image regions. So instead of \"the model predicted swimming hole,\" you get \"it focused on this patch of water and this patch of rocks.\" You can actually see the reasoning. What this unlocks for you: Your CLIP backbone stays frozen. You just add CFM on top. Code and an interactive concept browser are already published.",
+      "category": "Top News",
+      "headline": "Google's Gemini 4 Live Responds in 390ms, Three Times Faster Than Before",
+      "likes": null,
+      "body": "Voice AI just got a lot less awkward. Google DeepMind dropped Gemini 4 Live , and the headline number is 390ms to first audio , that's 3x faster than before, and right inside the natural pause humans take when talking. Conversations can finally feel like conversations. But speed alone is not the story. You can now tune how hard the model thinks. Simple questions get fast answers. Complex tasks with multiple tool calls get more compute, and the model talks while it works in the background instead of going silent. You can connect it to phone lines, web apps, and video streams today through LiveKit, Agora, or Stream. Try it now in Google AI Studio.",
       "bullets": [
-        "Audit your dataset for models relying on background noise instead of real features",
-        "Suppress a single concept like \"cake\" and watch the caption update in real time",
-        "Get one shared explanation layer covering classification, segmentation, and captioning"
+        "Gemini 4 Live : 390ms response, adjustable reasoning depth, proactive video (speaks when the scene changes), custom voice cloning for Tier 3 API projects",
+        "Gemini 4 Live Translate : translation starts in under 2 seconds (down from 3+), 70+ languages , preserves the speaker's voice, built-in echo cancellation",
+        "2,000+ voices available in AI Studio and the Gemini Live API, usable via a simple API parameter"
       ],
-      "image_url": "https://alphasignal.ai/image/1796130019662-8ko9k8.png",
-      "read_more_url": "https://alphasignal.ai/paper/max-planck-s-cfm-breaks-open-clip-s-black-box-with-named-visual-concepts?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "image_url": "https://alphasignal.ai/image/1796302807126-4mfldc.png",
+      "read_more_url": null
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "ACE Studio's ACE-Step 1.5 Brings Open-Source Song Generation to Consumer GPUs",
-      "stat": {
-        "type": "likes",
-        "value": 3572
-      },
-      "url": "https://alphasignal.ai/model/ace-studio-s-ace-step-1-5-brings-open-source-song-generation-to-consumer-gpus?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "headline": "Aalborg's AMShortcut Designs Amorphous Materials 99% Faster in Ten Steps",
+      "stat": null,
+      "url": "https://alphasignal.ai/paper/aalborg-s-amshortcut-designs-amorphous-materials-99-faster-in-ten-steps?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
     },
     {
       "rank": 2,
-      "headline": "Google's Gemini 4 Carbon Cracks a 67-Year-Old Math Mystery With Machine-Checked Proof",
-      "stat": {
-        "type": "likes",
-        "value": 3377
-      },
-      "url": "https://alphasignal.ai/news/google-s-gemini-4-carbon-cracks-a-67-year-old-math-mystery-with-machine-checked?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "headline": "Thinking Machines Lab's Inkling 2 Mini Now Runs Natively on Apple Silicon Macs",
+      "stat": null,
+      "url": "https://alphasignal.ai/model/thinking-machines-lab-s-inkling-2-mini-now-runs-natively-on-apple-silicon-macs?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
     },
     {
       "rank": 3,
-      "headline": "Alibaba's Qwen-Audio-3.1-Live Keeps Talking While Backend Agents Work",
-      "stat": {
-        "type": "likes",
-        "value": 2752
-      },
-      "url": "https://alphasignal.ai/news/alibaba-s-qwen-audio-3-1-live-keeps-talking-while-backend-agents-work?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "headline": "ETH Zurich's Soft Robot Controller Separates Force and Stiffness 29x Better",
+      "stat": null,
+      "url": "https://alphasignal.ai/paper/eth-zurich-s-soft-robot-controller-separates-force-and-stiffness-29x-better?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
     },
     {
       "rank": 4,
-      "headline": "OmniVTA Gives Robots a 60 Hz Reflex to Feel and Fix Contact Errors",
-      "stat": {
-        "type": "likes",
-        "value": 2568
-      },
-      "url": "https://alphasignal.ai/paper/omnivta-gives-robots-a-60-hz-reflex-to-feel-and-fix-contact-errors?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "headline": "A Neural Network Reads Blood Pressure From Ultrasound Without Needles",
+      "stat": null,
+      "url": "https://alphasignal.ai/paper/a-neural-network-reads-blood-pressure-from-ultrasound-without-needles?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
     },
     {
       "rank": 5,
-      "headline": "Mistral's Clipstral Unifies Image, Video, and Text Search Into one Index",
-      "stat": {
-        "type": "likes",
-        "value": 2277
-      },
-      "url": "https://alphasignal.ai/news/mistral-s-clipstral-unifies-image-video-and-text-search-into-one-index?utm_source=alphasignal&utm_campaign=a53b502c4dccde50"
+      "headline": "Splitting AI Decision Heads Fixes Multi-Expert Routing Without Retraining",
+      "stat": null,
+      "url": "https://alphasignal.ai/paper/splitting-ai-decision-heads-fixes-multi-expert-routing-without-retraining?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
     }
   ]
 }

@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-02T12:50:57Z",
+  "updated_at": "2026-12-03T17:00:38Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "03-12-2026",
+      "iso_date": "2026-12-03",
+      "type": "digest",
+      "subject": "🤖 OpenAI Dots hits $20 — persistent agents go mainstream",
+      "path": "data/2026/12-December/03-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/03-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/03-12-2026.html",
+      "headlines": [
+        "OpenAI Drops Dots Persistent AI Agents to $20 ChatGPT Plus Worldwide",
+        "Anthropic Brings Claude Inside Corporate Data Centers for the First Time",
+        "Google's Gemini 4 Live Responds in 390ms, Three Times Faster Than Before"
+      ]
+    },
     {
       "date": "01-12-2026",
       "iso_date": "2026-12-01",
