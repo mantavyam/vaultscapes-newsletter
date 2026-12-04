@@ -1,0 +1,2576 @@
+Delivered-To: vaultscapes@gmail.com
+Received: by 2002:a17:505:a6cb:b0:1f04:f1d8:fd78 with SMTP id qp11csp2458973njc;
+        Fri, 4 Dec 2026 06:09:10 -0800 (PST)
+X-Received: by 2002:a05:6808:1521:b0:50a:6fcf:d287 with SMTP id 5614622812f47-57f2080aeebmr1914504b6e.37.1796393349856;
+        Fri, 04 Dec 2026 06:09:09 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1796393349; cv=none;
+        d=google.com; s=arc-20260327;
+        b=V+cAqWYjOXIeFPblqlRfSpSwHVnULFKhy+7nyAwgfWUbhRDUb7iHW+8GY3nusXB+zK
+         1wzBb+d8qsDD1TrbgMW0fuIcnDwlbaraUWbkOCBupLx7SKF9oU3LkBIzewdaikZ7gDrT
+         J6ygez0sj/sAk48SQgL8OTGiIRuuQNua2o36Xc8dkoRY15sjs0mTlPe0HPDUKc51EPk/
+         9ItA1I09aRf0y1r/AfzI5TEf6eznqVv2y7j0B3EArsQCUIvfFdLc5Sspm/++6mC0O1qj
+         mu9sdFTCGwcnSMRSAoAtxNhndvNu8JuGHtavFJSdo2r8vMpDdycxV72dchRVMy9xmsrR
+         VwCg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=date:message-id:list-help:abuse-reports-to:archived-at:organization
+         :auto-submitted:precedence:feedback-id:list-id:list-unsubscribe-post
+         :list-unsubscribe:mime-version:subject:to:from:dkim-signature
+         :dkim-signature;
+        bh=jzzvgyHz/2zdp5fs2MEDVHaif69u2uZco6Vt4Z5WBp0=;
+        fh=8G0ZOTAlRwwLltMm/X15mRXT5TIPjfL6UJZG8Prad60=;
+        b=WyNml4QKtqDdA7ELu5kuKOqWTBxa+o0vNeilB3qYRpBNfUMLVi71tCskF4pqEG8cjw
+         74Cq/ria6iYxZXmsUuhNZRhczHr2b2WwCmwp5RoL31NMdXzS+L+jSHZ2OG+WItNNq7Hk
+         X2vS9cpYFij6h6e2WHKdK4DoADFPz4GlAz+MVQ6+qQC7iBuSJlKsdm4sbUHIOF5sEBZw
+         bKrMTDojTi+CWhMPu4vBFCQkhlV3Bq2A3OTV23P9kAgsDIsS6skM3kCL414sTn4gf6r7
+         BPxvgKsmkPGqVvkTtPTzJ/RmA8TaQax21FFBE8BE4bd9oJIjiv7xvpEp9sm9UbJJ3TOE
+         N12Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@alphasignal.ai header.s=yass3qdefwttiurf54cklhcyf2sz5d6f header.b=Go7swaJB;
+       dkim=pass header.i=@amazonses.com header.s=kra23psoka5qyyh6gdejiiuof3nluwuz header.b=dZfiL43w;
+       spf=pass (google.com: domain of 010f01a2416330e5-c0a1758d-2079-4835-8c76-660e9c91b72c-000000@news.alphasignal.ai designates 54.240.115.227 as permitted sender) smtp.mailfrom=010f01a2416330e5-c0a1758d-2079-4835-8c76-660e9c91b72c-000000@news.alphasignal.ai;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=alphasignal.ai
+Return-Path: <010f01a2416330e5-c0a1758d-2079-4835-8c76-660e9c91b72c-000000@news.alphasignal.ai>
+Received: from a115-227.smtp-out.us-east-2.amazonses.com (a115-227.smtp-out.us-east-2.amazonses.com. [54.240.115.227])
+        by mx.google.com with ESMTPS id 5614622812f47-57f1f7ee119si2911401b6e.65.2026.12.04.06.09.09
+        for <vaultscapes@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 04 Dec 2026 06:09:09 -0800 (PST)
+Received-SPF: pass (google.com: domain of 010f01a2416330e5-c0a1758d-2079-4835-8c76-660e9c91b72c-000000@news.alphasignal.ai designates 54.240.115.227 as permitted sender) client-ip=54.240.115.227;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@alphasignal.ai header.s=yass3qdefwttiurf54cklhcyf2sz5d6f header.b=Go7swaJB;
+       dkim=pass header.i=@amazonses.com header.s=kra23psoka5qyyh6gdejiiuof3nluwuz header.b=dZfiL43w;
+       spf=pass (google.com: domain of 010f01a2416330e5-c0a1758d-2079-4835-8c76-660e9c91b72c-000000@news.alphasignal.ai designates 54.240.115.227 as permitted sender) smtp.mailfrom=010f01a2416330e5-c0a1758d-2079-4835-8c76-660e9c91b72c-000000@news.alphasignal.ai;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=alphasignal.ai
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=yass3qdefwttiurf54cklhcyf2sz5d6f; d=alphasignal.ai; t=1796393349;
+	h=From:To:Subject:MIME-Version:Content-Type:List-Unsubscribe:List-Unsubscribe-Post:List-Id:List-Help:Message-ID:Date;
+	bh=0RnGkNFuK27MZLm1N+HD8kMxx92Zl/IcM/no+FK1dic=;
+	b=Go7swaJBVx8DlsQPxnH8xfrf/XSDaMyt2ZEEtWT8KLmBJ5kplRR/2CWdIkbskl63
+	TefBJgSZBn8VN6rVQ7GKuwnsH1jTZ/rFqM+KD9oAyx1aufN3XbIjUdewputBVyeAQ86
+	0OL9g1eMLAy9QNbtm2zBXC2fI0hdFQEfJDHpBlPevlE+Lx/nVRcPxNS8PDwHAZMyo0K
+	zTJ2v43mWF3fP9AHbirZWYjTn85iFd/CliHcSWe0nKBBgY5xFKq/zkQPa1FykrVG670
+	YmAuKvjHLG0HOmgI7b6g5OJQsJJzXpMlxzO8KEIxrJmZROnr5Co129gxIgCSS4a15qs
+	VVBdeLVoIw==
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796393349;
+	h=From:To:Subject:MIME-Version:Content-Type:List-Unsubscribe:List-Unsubscribe-Post:List-Id:Feedback-ID:List-Help:Message-ID:Date;
+	bh=0RnGkNFuK27MZLm1N+HD8kMxx92Zl/IcM/no+FK1dic=;
+	b=dZfiL43wjXVGiLoevSrYDqMP+7RJMgIVZwaeIUuJXAuEakxnwQBtQKjIUdPL9p6l
+	b7TdikOS0RlL0hcFSXSeUbOz6Qdjs/MVFSA2eD2vQ6+poOxsABAdSARPDa6KGcmEzxv
+	XWxaQ+Jc57bm4T+xfn33dnjaiYUkKz2UqY+UK4gc=
+From: AlphaSignal <news@alphasignal.ai>
+To: vaultscapes@gmail.com
+Subject: =?UTF-8?Q?=F0=9F=94=A7_Microsoft_Freehand:_5pts_bett?=
+ =?UTF-8?Q?er,_49%_cheaper,_200-word_prompt?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_1451438_658404090.1796393349349"
+List-Unsubscribe: <mailto:news@alphasignal.ai?subject=unsubscribe%20824f6d52a43830e3>, <https://alphasignal.ai/us?uid=DhS8ajH7NeRZK5Ns&cid=824f6d52a43830e3>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Id: AlphaSignal Newsletter <news.alphasignal.ai>
+Feedback-ID: ::1.us-east-2.jAR5U7QBOAP7Zz6aQYGcElD40cTATkRIc5pck9uHLa4=:AmazonSES
+Precedence: bulk
+Auto-Submitted: auto-generated
+Organization: AlphaSignal
+Archived-At: https://alphasignal.ai/email/824f6d52a43830e3
+X-Report-Abuse: mailto:news@alphasignal.ai
+X-Report-Spam: mailto:news@alphasignal.ai
+Abuse-Reports-To: mailto:news@alphasignal.ai
+List-Help: <mailto:news@alphasignal.ai?subject=help>
+Message-ID: <010f01a2416330e5-c0a1758d-2079-4835-8c76-660e9c91b72c-000000@us-east-2.amazonses.com>
+Date: Fri, 4 Dec 2026 14:09:09 +0000
+X-SES-Outgoing: 2026.12.04-54.240.115.227
+
+------=_Part_1451438_658404090.1796393349349
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+AlphaSignal
+Stay updated with today's top AI news, papers, and repos.
+Hey Vaultscapes,
+The theme today is
+less is more
+. Microsoft's Freehand beats bloated coding agents with a 200-word prompt a=
+nd one shell. SGLang runs a 167GB model on a 16GB GPU by caching only what'=
+s needed. IBM parses entire documents in a single model pass.
+The industry keeps adding complexity. The breakthroughs keep coming from su=
+btraction.
+We're watching scaffolding get dismantled in real time.
+In Partnership with
+=C2=B7
+Summary
+Read time: 6 min 19 sec
+Top Paper
+=E2=96=B8 Microsoft's
+Freehand Beats
+Vendor Coding Agents at Half the Cost
+Runpod
+=E2=96=B8 Get your accidental multi-cloud under control
+Top News
+=E2=96=B8 SGLang Runs a 167GB
+DeepSeek Model
+on a 16GB Consumer GPU
+Sentry
+=E2=96=B8 Metrics Workshop: See the Why Behind App Changes
+Top Model
+=E2=96=B8 IBM's
+Granite Docling V2
+Parses Documents at 95.8% Accuracy on a Single GPU
+Signals
+1. Anthropic Drops a
+Terraform Provider
+to Manage Claude Agents Like Infrastructure
+2.
+Wispr Flow:
+Explain the bug out loud. Wispr Flow types a clean prompt in Cursor or Wind=
+surf and tags the files by voice
+3. Google Labs' Pillowfort Turns
+Hand-Drawn Sketches
+Into Playable Games
+4. Baidu Open-Sources
+Unlimited-SVG to Turn
+Any Photo Into Editable Vector Code
+5. Anthropic Brings
+Claude to Apple
+Watch Before ChatGPT Gets There
+6. Thinking Machines'
+Inkling 2 Mini
+Beats Qwen on Agent Tasks 1.6x Faster
+PRO can be expensed
+A personalized newsletter, the whole website live, and $500+ in perks. Most=
+ companies pay from their learning budget.
+1
+2
+3
+Open the email
+We wrote it for you.
+Send it to your manager
+From your own email.
+Start PRO
+Pay with your work card, or file the receipt.
+OPEN EMAIL
+Sent from your own email. We never contact your manager.
+Top Paper
+Microsoft's Freehand Beats Vendor Coding Agents at Half the Cost
+=E2=96=B2
+1,161 Likes
+Coding agents like Codex and Claude Code come with a lot of baggage. Think =
+thousands of tokens of instructions, 20+ tools pre-loaded, and rigid workfl=
+ows baked in before the model even sees your task. Microsoft Research asked=
+: what if you just... didn't do that?
+Meet
+Freehand
+. It gives the model one bash shell, a short 200-word prompt, and lets the =
+model manage its own memory by editing a transcript.json file. That's it. N=
+o pre-wrapped tools. No fixed workflows. The model decides everything else.
+The results are hard to ignore across five benchmarks and three frontier mo=
+dels:
+5.1 percentage points
+better accuracy than Codex, Claude Code, and Gemini CLI
+49% cheaper
+per task ($3.23 vs $6.70)
+44-91% fewer input tokens sent to the model
+The catch: weaker models still need the guardrails. Freehand trails first-p=
+arty harnesses by 5-7 points when paired with smaller models. But with fron=
+tier models, less structure means better results. You can try it yourself v=
+ia the public Freehand repository.
+Forward
+Read more
+Presented by Runpod
+Get your accidental multi-cloud under control
+Most AI teams didn't plan to run GPUs in four places. They grabbed compute =
+wherever they could find it: on-prem clusters, hyperscaler reservations, th=
+ird-party contracts. Now capacity they've already paid for sits idle, and e=
+very environment has its own access process.
+Join us December 10 at 9 AM PT
+, when Mark Black, the product manager behind Runpod Hybrid Cloud, shows ho=
+w to bring it all under one control plane while your compute stays yours. I=
+t runs 30 minutes with live Q&A. Save your seat.
+Partner with us
+Save Your Seat
+Top News
+SGLang Runs a 167GB DeepSeek Model on a 16GB Consumer GPU
+=E2=96=B2
+292 Likes
+Your GPU has 16GB. A top model needs 167GB. Normally, that's a hard no. Not=
+ anymore.
+SGLang just shipped
+Paged Experts
+, a feature that treats your GPU memory like a smart cache. Hot model piece=
+s stay on the GPU, the rest chills in your system RAM or on an NVMe drive, =
+and only the missing pieces get pulled in when needed.
+Here's the key insight: these big MoE models (think of them as models with =
+many specialized "expert" sub-networks) only activate a tiny slice of exper=
+ts per token. And consecutive tokens keep reusing the same experts. So a sm=
+all GPU cache covers most requests, with very few misses.
+What this unlocks for you:
+Run a
+167GB DeepSeek model on a 16GB GPU
+at 13 tok/s using an NVMe drive
+Run Qwen3-Next-80B on a
+16GB card at 116 tok/s
+with experts in RAM
+Trade expert slots for longer context or more concurrent requests
+It's already merged. Enable it with one flag:
+--enable-paged-experts
+. No accuracy loss, bit-identical outputs.
+Forward
+Read more
+Presented by Sentry
+Metrics Workshop: See the Why Behind App Changes
+Metric changed? Find out why.
+Sentry
+is hosting a live workshop on Dec. 10 on how to instrument Application Metr=
+ics (plus traces, logs, and errors) to track the signals that matter and ge=
+t to the root cause. Then turn your metrics into dashboards and alerts.
+Partner with us
+Save your spot
+Top Model
+IBM's Granite Docling V2 Parses Documents at 95.8% Accuracy on a Single GPU
+=E2=96=B2
+516 Likes
+Parsing PDFs used to mean stitching together three separate tools: one for =
+OCR (reading text from images), one for layout detection, and one for table=
+s. IBM just collapsed all of that into a single model pass.
+Granite Docling V2
+takes a page image and outputs fully structured markup, text, tables, formu=
+las, code, reading order, and bounding boxes, all at once. The
+2B model hits 95.8% accuracy
+at 10 pages per second on a single H100. A lighter 500M version trades 1.8 =
+points of accuracy for nearly double the speed.
+What you can actually do with this:
+Build RAG pipelines that cite exact page regions, not just chunks of text
+Extract only what you need using task prompts like
+[<table>]
+or [<formula>]
+Run it locally on Apple Silicon in about 4 GB with 8-bit quantization
+Export to Markdown, HTML, or JSON via docling-core
+It is Apache 2.0 licensed and works with Transformers, vLLM, SGLang, and ML=
+X. One caveat: it only accepts document extraction prompts, so you still ne=
+ed a separate model for open-ended questions.
+Forward
+Read more
+Our Events
+From Vulnerable Dependencies to Tested Pull Requests with Snyk
+Dec 9, 10a PT =C2=B7 Online =C2=B7
+Register now
+How to Evaluate, Test, and Improve AI Agents in Production
+Dec 10, 10a PT =C2=B7 Online =C2=B7
+Register now
+How to Design a Software Factory
+Dec 15, 10a PT =C2=B7 Online =C2=B7
+Register now
+When AI Agents Ship Faster Than Security Can Review
+Dec 17, 10a PT =C2=B7 Online =C2=B7
+Register now
+Signals
+Anthropic Drops a Terraform Provider to Manage Claude Agents Like Infrastru=
+cture
+=E2=96=B2
+4,173 Likes
+Presented by Wispr Flow
+Explain the bug out loud. Wispr Flow types a clean prompt in Cursor or Wind=
+surf and tags the files by voice
+Google Labs' Pillowfort Turns Hand-Drawn Sketches Into Playable Games
+=E2=96=B2
+5,507 Likes
+Baidu Open-Sources Unlimited-SVG to Turn Any Photo Into Editable Vector Cod=
+e
+=E2=96=B2
+587 Likes
+Anthropic Brings Claude to Apple Watch Before ChatGPT Gets There
+=E2=96=B2
+18,119 Likes
+Thinking Machines' Inkling 2 Mini Beats Qwen on Agent Tasks 1.6x Faster
+=E2=96=B2
+140 Likes
+AlphaSignal PRO
+You are not getting all of AlphaSignal.
+Upgrade to PRO for an edition built around the topics, subtopics and compan=
+ies you follow,
+              with personal picks across news, models, papers and repos.
+Unlock everything
+How was today's email?
+Awesome
+Decent
+Not great
+=C2=A92026 AlphaSignal =C2=B7 214 Barton Springs Rd, Austin, USA
+Unsubscribe
+Advertise with AlphaSignal
+X
+Archive
+Sign up
+Upgrade
+
+Stop receiving emails here: https://app.alphasignal.ai/unsubscribe/u/DhS8aj=
+H7NeRZK5Ns?cid=3D824f6d52a43830e3
+------=_Part_1451438_658404090.1796393349349
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+
+<!DOCTYPE html>
+
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8"/>
+<meta content=3D"IE=3Dedge" http-equiv=3D"X-UA-Compatible"/>
+<meta content=3D"width=3Ddevice-width, initial-scale=3D1.0" name=3D"viewpor=
+t"/>
+<meta content=3D"light" name=3D"color-scheme"/>
+<meta content=3D"light dark" name=3D"supported-color-schemes"/>
+<title>AlphaSignal</title>
+<style type=3D"text/css">
+      /* Reset text resizing */
+      body,
+      table,
+      td,
+      a {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+
+      li:last-child {
+        margin-bottom: 0; /* remove margin from last item */
+      }
+
+      img {
+        border: 0;
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+        display: block;
+      }
+
+      .h1 {
+        font-size: 17px !important;
+      }
+
+      .p {
+        font-size: 15px !important;
+      }
+
+      p {
+        margin-top: 10px;
+        padding: 0;
+      }
+
+
+      .menu-bar {
+        text-align: center !important;
+        font-size: 14px !important;
+        line-height: 20px !important;
+      }
+
+      .menu-bar a {
+        display: inline-block !important;
+        padding: 3px 8px !important;
+      }
+
+      /* Mobile styles */
+      @media only screen and (max-width: 600px) {
+
+        .mobile-hidden {
+          display: none !important;
+          mso-hide: all !important;
+        }
+       =20
+
+        .signal-img-cell {
+          width: 90px !important;
+          padding-left: 10px !important;
+        }
+
+        .signal-img {
+          width: 90px !important;
+          height: 90px !important;
+          min-width: 90px !important;
+          min-height: 90px !important;
+          max-width: 90px !important;
+          max-height: 90px !important;
+        }
+
+        .h1 {
+          font-size: 17px !important;
+          line-height: 22px !important;
+        }
+
+        .p {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+
+        .btn {
+          font-size: 12px !important;
+          padding: 7px 16px !important;
+        }
+
+        .ul li {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+
+        .menu-bar {
+          text-align: center !important;
+        }
+
+        .menu-bar a {
+          display: inline-block !important;
+          padding: 6px 8px !important;
+        }
+
+        .feedback-box {
+          padding: 20px !important;
+        }
+
+        .feedback-title {
+          font-size: 16px !important;
+          line-height: 22px !important;
+        }
+
+        .feedback-link {
+          font-size: 15px !important;
+          line-height: 20px !important;
+        }
+
+        .feedback-btn {
+          display: block !important;
+          width: 100% !important;
+          margin: 0 0 10px 0 !important;
+          box-sizing: border-box !important;
+          text-align: center !important;
+        }
+
+.feedback-btn-last {
+          margin-bottom: 0 !important;
+        }
+
+        /* "Your Signal" preferences block =E2=80=94 stack columns on mobil=
+e */
+        .ys-col {
+          display: block !important;
+          width: 100% !important;
+          padding: 0 !important;
+          max-width: 100% !important;
+        }
+
+        .ys-divider-cell {
+          display: none !important;
+          mso-hide: all !important;
+        }
+
+    .ys-col-right {
+          padding-top: 18px !important;
+          margin-top: 18px !important;
+        }
+      }
+    </style>
+<!--[if mso]>
+    <style type=3D"text/css">
+      .h1,
+      .p,
+      .btn,
+      .ul li {
+        font-family: Arial, sans-serif !important;
+      }
+    </style>
+    <![endif]-->
+</head><img src=3D"https://app.alphasignal.ai/o?uid=3DDhS8ajH7NeRZK5Ns&cid=
+=3D824f6d52a43830e3&mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d&s=3D%F0%9F%9=
+4%A7%20Microsoft%20Freehand%3A%205pts%20better%2C%2049%25%20cheaper%2C%2020=
+0-word%20prompt&t=3D1796393325" width=3D"1" height=3D"1" alt=3D"" aria-hidd=
+en=3D"true" role=3D"presentation" style=3D"display:block;border:0;outline:n=
+one;text-decoration:none;opacity:0;"><div style=3D"display:none!important;m=
+ax-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;opac=
+ity:0;color:transparent;">One bash shell, 200-word prompt, 44=E2=80=9391% f=
+ewer input tokens sent; SGLang caches experts in RAM; IBM collapses OCR, la=
+yout, tables into one pass.</div>
+<body bgcolor=3D"#ffffff" style=3D"margin:0; padding:0; background-color:#f=
+fffff;">
+<table bgcolor=3D"#ffffff" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ role=3D"presentation" style=3D"background-color:#ffffff;" width=3D"100%">
+<tr>
+<td align=3D"center" style=3D"padding:0 10px;">
+<!-- all your inner tables start here -->
+<!-- Outlook for Windows ignores max-width: without this fixed
+                 600px table every box stretched to the window width
+                 (2026-12-03). Other clients skip it. -->
+<!--[if mso]>
+            <table role=3D"presentation" align=3D"center" width=3D"600" cel=
+lspacing=3D"0" cellpadding=3D"0" border=3D"0" style=3D"width:600px;">
+            <tr><td style=3D"padding:0;">
+            <![endif]-->
+<!-- Hidden Preheader -->
+<div style=3D"display:none !important;font-family:Helvetica, Arial, sans-se=
+rif;font-size:1px;color:#ffffff;line-height:1px;
+                  max-height:0px;max-width:0px;overflow:hidden;opacity:0;">
+        Stay updated with today's top AI news, papers, and repos.
+      </div>
+<!-- Space above the banner (where the header menu used to sit) -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"max-width:600px;margin:0 auto;" width=3D"100%">
+<tr><td height=3D"12" style=3D"height:12px;font-size:0;line-height:0;">=C2=
+=A0</td></tr>
+</table>
+<!-- Header Image -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"max-width:600px;margin:0 auto;margin-bottom:0;" width=3D"100%">
+<tr>
+<td style=3D"padding:0;border-bottom:none;">
+<img alt=3D"AlphaSignal" border=3D"0" src=3D"https://alphasignal.ai/image/1=
+774379296454-hg8tkk.png" style=3D"display:block;width:100%;max-width:600px;=
+height:auto;" width=3D"600"/>
+</td>
+</tr>
+</table><!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacin=
+g=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=3D"10" style=3D"heigh=
+t:10px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>=
+</tr></table><![endif]--><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"max-width:600px;margin:auto;margin-to=
+p:10px;background-color:#ffffff;margin-bottom:20px;" width=3D"100%">
+<tr>
+<td style=3D"padding:0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"padding:20px 20px 0 20px;">
+<!-- Greeting -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                   font-size:16px;
+                   line-height:24px;
+                   font-weight:bold;
+                   color:#000000;
+                   padding:0 0 10px 0;">
+<p style=3D"margin:0;">Hey Vaultscapes,</p>
+</td>
+</tr>
+</table>
+<!-- Intro text -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                   font-size:15px;
+                   line-height:22px;
+                   font-weight:400;
+                   color:#000000;">
+          The theme today is <b>less is more</b>. Microsoft's Freehand beat=
+s bloated coding agents with a 200-word prompt and one shell. SGLang runs a=
+ 167GB model on a 16GB GPU by caching only what's needed. IBM parses entire=
+ documents in a single model pass.<br/><br/>The industry keeps adding compl=
+exity. The breakthroughs keep coming from subtraction.<br/><br/>We're watch=
+ing scaffolding get dismantled in real time.
+        </td>
+</tr>
+</table>
+<!-- Ad block -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"max-width:600px;" width=3D"100%">
+<tr>
+<td style=3D"padding:30px 0 0 0;">
+<table align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                         font-size:13px;
+                         line-height:24px;
+                         color:#868686;
+                         vertical-align:middle;
+                         padding-right:8px;">
+               =20
+In Partnership with
+              </td>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                         font-size:13px;
+                         line-height:24px;
+                         color:#868686;
+                         vertical-align:middle;
+                         padding-right:8px;">
+                =C2=B7
+              </td>
+<td style=3D"vertical-align:middle;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1biXoDDgIsuXK4pGs&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"text-decoration:none;" target=3D"_blank"><img alt=
+=3D"partner_image" src=3D"https://alphasignal.ai/image/1796360507135-w1w47d=
+.png" style=3D"max-height:100%;width:150px;max-width:150px;vertical-align:m=
+iddle;" width=3D"150"/></a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<!-- No divider under the intro (owner, 2026-11-19): just the space it left=
+ -->
+<tr><td style=3D"padding:6px 0 0 0;font-size:0;line-height:0;">=C2=A0</td><=
+/tr>
+</table>
+</td>
+</tr>
+</table><!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacin=
+g=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=3D"20" style=3D"heigh=
+t:20px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>=
+</tr></table><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"max-width:600px;margin:auto;background-color:#ffffff;margin-bot=
+tom:30px;" width=3D"100%"><tr><td style=3D"padding:0px 20px 20px 20px;borde=
+r:1px solid #6B6B6B;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" role=3D"presentation" width=3D"100%">
+<tr>
+<td class=3D"h1" style=3D"font-family:Helvetica, Arial, sans-serif;font-siz=
+e:17px;font-weight:bold;line-height:22.5px;
+                      margin:0;padding:15px 0 10px 0;
+                      color:#000000;color:#000000 !important;mso-color-alt:=
+windowtext;mso-style-textfill-fill-color:#000000;">
+  Summary
+</td>
+</tr>
+<tr>
+<td style=3D"padding:0 0 10px 0;color:#000000;color:#000000 !important;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"color:#000000;color:#000000 !important;">
+<p style=3D"font-family:Helvetica, Arial, sans-serif; font-size:13px;line-h=
+eight:22.5px;font-weight:normal;
+            margin:0;padding:0;
+            color:#000000;color:#000000 !important;mso-color-alt:windowtext=
+;mso-style-textfill-fill-color:#000000;">
+    Read time: 6 min 19 sec
+  </p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:5px 0 0 0;color:#000000;color:#000000 !important;">
+<p style=3D"font-family:Helvetica, sans-serif;font-size:15px;font-weight:bo=
+ld;line-height:22.5px;
+            margin:0;padding:0;
+            color:#000000;color:#000000 !important;mso-color-alt:windowtext=
+;
+            mso-style-textfill-fill-color:#000000;">
+<u>Top Paper</u>
+</p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D6aKFKHTc6MxtfOD3&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;li=
+ne-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    =E2=96=B8 Microsoft's <span style=3D"background-color:#FBEDE7;color:#f7=
+4904;color:#f74904 !important;mso-color-alt:#f74904;mso-style-textfill-fill=
+-color:#f74904;mso-highlight:#FBEDE7;">Freehand Beats</span> Vendor Coding =
+Agents at Half the Cost
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:5px 0 0 0;color:#000000;color:#000000 !important;">
+<p style=3D"font-family:Helvetica, sans-serif;font-size:15px;font-weight:bo=
+ld;line-height:22.5px;
+            margin:0;padding:0;
+            color:#000000;color:#000000 !important;mso-color-alt:windowtext=
+;
+            mso-style-textfill-fill-color:#000000;">
+<u>Runpod</u>
+</p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1biXoDDgIsuXK4pGs&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;l=
+ine-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    =E2=96=B8 Get your accidental multi-cloud under control
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:5px 0 0 0;color:#000000;color:#000000 !important;">
+<p style=3D"font-family:Helvetica, sans-serif;font-size:15px;font-weight:bo=
+ld;line-height:22.5px;
+            margin:0;padding:0;
+            color:#000000;color:#000000 !important;mso-color-alt:windowtext=
+;
+            mso-style-textfill-fill-color:#000000;">
+<u>Top News</u>
+</p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1rV2jDBscP2Yp0zyV&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;l=
+ine-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    =E2=96=B8 SGLang Runs a 167GB <span style=3D"background-color:#FBEDE7;c=
+olor:#f74904;color:#f74904 !important;mso-color-alt:#f74904;mso-style-textf=
+ill-fill-color:#f74904;mso-highlight:#FBEDE7;">DeepSeek Model</span> on a 1=
+6GB Consumer GPU
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:5px 0 0 0;color:#000000;color:#000000 !important;">
+<p style=3D"font-family:Helvetica, sans-serif;font-size:15px;font-weight:bo=
+ld;line-height:22.5px;
+            margin:0;padding:0;
+            color:#000000;color:#000000 !important;mso-color-alt:windowtext=
+;
+            mso-style-textfill-fill-color:#000000;">
+<u>Sentry</u>
+</p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DgqcelKjVMJI3OlBL&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;li=
+ne-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    =E2=96=B8 Metrics Workshop: See the Why Behind App Changes
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:5px 0 0 0;color:#000000;color:#000000 !important;">
+<p style=3D"font-family:Helvetica, sans-serif;font-size:15px;font-weight:bo=
+ld;line-height:22.5px;
+            margin:0;padding:0;
+            color:#000000;color:#000000 !important;mso-color-alt:windowtext=
+;
+            mso-style-textfill-fill-color:#000000;">
+<u>Top Model</u>
+</p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DNqi0cF2cow4epJri&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;li=
+ne-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    =E2=96=B8 IBM's <span style=3D"background-color:#FBEDE7;color:#f74904;c=
+olor:#f74904 !important;mso-color-alt:#f74904;mso-style-textfill-fill-color=
+:#f74904;mso-highlight:#FBEDE7;">Granite Docling V2</span> Parses Documents=
+ at 95.8% Accuracy on a Single GPU
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:5px 0 0 0;color:#000000;color:#000000 !important;">
+<p style=3D"font-family:Helvetica, sans-serif;font-size:15px;font-weight:bo=
+ld;line-height:22.5px;
+            margin:0;padding:0;
+            color:#000000;color:#000000 !important;mso-color-alt:windowtext=
+;
+            mso-style-textfill-fill-color:#000000;">
+<u>Signals</u>
+</p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D3OVWdYIGgNzJN202&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;li=
+ne-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    1. Anthropic Drops a <span style=3D"background-color:#FBEDE7;color:#f74=
+904;color:#f74904 !important;mso-color-alt:#f74904;mso-style-textfill-fill-=
+color:#f74904;mso-highlight:#FBEDE7;">Terraform Provider</span> to Manage C=
+laude Agents Like Infrastructure
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D17eWfHwBGdi18csSe&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;l=
+ine-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    2. <span style=3D"background-color:#FBEDE7;color:#f74904;color:#f74904 =
+!important;mso-color-alt:#f74904;mso-style-textfill-fill-color:#f74904;mso-=
+highlight:#FBEDE7;">Wispr Flow:</span> Explain the bug out loud. Wispr Flow=
+ types a clean prompt in Cursor or Windsurf and tags the files by voice
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DQeOuqfm1PDXACZsZ&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;li=
+ne-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    3. Google Labs' Pillowfort Turns <span style=3D"background-color:#FBEDE=
+7;color:#f74904;color:#f74904 !important;mso-color-alt:#f74904;mso-style-te=
+xtfill-fill-color:#f74904;mso-highlight:#FBEDE7;">Hand-Drawn Sketches</span=
+> Into Playable Games
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1vp4fYJW9EsvyhHtN&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;l=
+ine-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    4. Baidu Open-Sources <span style=3D"background-color:#FBEDE7;color:#f7=
+4904;color:#f74904 !important;mso-color-alt:#f74904;mso-style-textfill-fill=
+-color:#f74904;mso-highlight:#FBEDE7;">Unlimited-SVG to Turn</span> Any Pho=
+to Into Editable Vector Code
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DTKi2cXNK52K3eSxO&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;li=
+ne-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    5. Anthropic Brings <span style=3D"background-color:#FBEDE7;color:#f749=
+04;color:#f74904 !important;mso-color-alt:#f74904;mso-style-textfill-fill-c=
+olor:#f74904;mso-highlight:#FBEDE7;">Claude to Apple</span> Watch Before Ch=
+atGPT Gets There
+  </a>
+</td>
+</tr>
+<tr>
+<td style=3D"padding:10px 0;color:#000000;color:#000000 !important;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1ynn1qlwtRyRNS2g7&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"font-family:Helvetica, sans-serif;font-size:15px;l=
+ine-height:22.5px;
+                     color:#000000;color:#000000 !important;text-decoration=
+:none;display:block;
+                     mso-color-alt:windowtext;mso-style-textfill-fill-color=
+:#000000;">
+    6. Thinking Machines' <span style=3D"background-color:#FBEDE7;color:#f7=
+4904;color:#f74904 !important;mso-color-alt:#f74904;mso-style-textfill-fill=
+-color:#f74904;mso-highlight:#FBEDE7;">Inkling 2 Mini</span> Beats Qwen on =
+Agent Tasks 1.6x Faster
+  </a>
+</td>
+</tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]-->
+<!-- PRO can be expensed (free, Fridays only) -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"max-width:600px;margin:0 auto 0 auto;
+             background-color:#ffffff;" width=3D"100%"><tr><td style=3D"pad=
+ding:0px 0px 0px 0px;border:1px solid #000000;"><table border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%">
+<tr><td style=3D"padding:22px 20px 20px 20px;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td align=3D"center" style=3D"font-family:Helvetica, Arial, sans-serif;font=
+-size:22px;line-height:28px;font-weight:bold;
+                       text-align:center;color:#000000;padding:0 0 6px 0;">
+              PRO can be expensed
+            </td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"font-family:Helvetica, Arial, sans-serif;font=
+-size:14px;line-height:20px;text-align:center;
+                       color:#000000;padding:0 0 18px 0;">
+              A personalized newsletter, the whole website live, and $500+ =
+in perks. Most companies pay from their learning budget.
+            </td>
+</tr>
+<tr><td style=3D"padding:0 0 18px 0;"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"table-layout:fixed;" widt=
+h=3D"100%"><tr><td style=3D"padding:0;" width=3D"33%"><table border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tr=
+><td style=3D"padding:0;"><div style=3D"height:1px;line-height:1px;font-siz=
+e:0;mso-line-height-rule:exactly;background-color:#ffffff;">=C2=A0</div></t=
+d><td align=3D"center" bgcolor=3D"#000000" style=3D"width:32px;height:32px;=
+background-color:#000000;font-family:Helvetica, Arial, sans-serif;font-size=
+:14px;line-height:32px;font-weight:bold;color:#ffffff;text-align:center;" w=
+idth=3D"32">1</td><td style=3D"padding:0;"><div style=3D"height:1px;line-he=
+ight:1px;font-size:0;mso-line-height-rule:exactly;background-color:#000000;=
+">=C2=A0</div></td></tr></table></td><td style=3D"padding:0;" width=3D"33%"=
+><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentati=
+on" width=3D"100%"><tr><td style=3D"padding:0;"><div style=3D"height:1px;li=
+ne-height:1px;font-size:0;mso-line-height-rule:exactly;background-color:#00=
+0000;">=C2=A0</div></td><td align=3D"center" bgcolor=3D"#000000" style=3D"w=
+idth:32px;height:32px;background-color:#000000;font-family:Helvetica, Arial=
+, sans-serif;font-size:14px;line-height:32px;font-weight:bold;color:#ffffff=
+;text-align:center;" width=3D"32">2</td><td style=3D"padding:0;"><div style=
+=3D"height:1px;line-height:1px;font-size:0;mso-line-height-rule:exactly;bac=
+kground-color:#000000;">=C2=A0</div></td></tr></table></td><td style=3D"pad=
+ding:0;" width=3D"33%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" width=3D"100%"><tr><td style=3D"padding:0;"><div =
+style=3D"height:1px;line-height:1px;font-size:0;mso-line-height-rule:exactl=
+y;background-color:#000000;">=C2=A0</div></td><td align=3D"center" bgcolor=
+=3D"#000000" style=3D"width:32px;height:32px;background-color:#000000;font-=
+family:Helvetica, Arial, sans-serif;font-size:14px;line-height:32px;font-we=
+ight:bold;color:#ffffff;text-align:center;" width=3D"32">3</td><td style=3D=
+"padding:0;"><div style=3D"height:1px;line-height:1px;font-size:0;mso-line-=
+height-rule:exactly;background-color:#ffffff;">=C2=A0</div></td></tr></tabl=
+e></td></tr><tr><td style=3D"padding:8px 4px 0 4px;text-align:center;font-f=
+amily:Helvetica, Arial, sans-serif;font-size:13px;line-height:18px;color:#0=
+00000;" valign=3D"top" width=3D"33%"><b>Open the email</b><div style=3D"fon=
+t-size:12px;line-height:16px;color:#868686;">We wrote it for you.</div></td=
+><td style=3D"padding:8px 4px 0 4px;text-align:center;font-family:Helvetica=
+, Arial, sans-serif;font-size:13px;line-height:18px;color:#000000;" valign=
+=3D"top" width=3D"33%"><b>Send it to your manager</b><div style=3D"font-siz=
+e:12px;line-height:16px;color:#868686;">From your own email.</div></td><td =
+style=3D"padding:8px 4px 0 4px;text-align:center;font-family:Helvetica, Ari=
+al, sans-serif;font-size:13px;line-height:18px;color:#000000;" valign=3D"to=
+p" width=3D"33%"><b>Start PRO</b><div style=3D"font-size:12px;line-height:1=
+6px;color:#868686;">Pay with your work card, or file the receipt.</div></td=
+></tr></table></td></tr>
+<tr>
+<td align=3D"center" style=3D"padding:0;">
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"margin:0 auto;">
+<tr>
+<td bgcolor=3D"#000000" style=3D"mso-padding-alt:11px 22px;background-color=
+:#000000;">
+<a href=3D"mailto:?subject=3DCan%20I%20expense%20AlphaSignal%20Full%20Acces=
+s%3F&amp;body=3DHi%20%5BManager%5D%2C%0D%0A%0D%0AI%27d%20like%20to%20use%20=
+our%20learning%20budget%20for%20AlphaSignal%20Full%20Access.%20It%27s%20a%2=
+0daily%20feed%20and%20newsletter%20that%20tracks%20new%20AI%20models%2C%20p=
+apers%2C%20and%20repos%20in%20the%20areas%20I%20work%20on%2C%20so%20I%20can=
+%20keep%20up%20with%20what%20changes%20and%20use%20it%20in%20my%20work.%0D%=
+0A%0D%0AIt%27s%20%2430%20a%20month.%20I%20can%20start%20with%20a%20free%20t=
+rial%2C%20so%20nothing%20is%20charged%20until%20it%20ends.%0D%0A%0D%0ACan%2=
+0you%20approve%20it%3F%0D%0A%0D%0AThanks%2C%0D%0A%5BYour%20name%5D" style=
+=3D"display:inline-block;font-family:Helvetica, Arial, sans-serif;font-size=
+:13px;line-height:18px;font-weight:bold;
+                              color:#ffffff;color:#ffffff !important;text-d=
+ecoration:none;padding:11px 22px;" target=3D"_blank">OPEN EMAIL</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"font-family:Helvetica, Arial, sans-serif;font=
+-size:12px;line-height:16px;text-align:center;
+                       color:#868686;padding:10px 0 0 0;">
+              Sent from your own email. We never contact your manager.
+            </td>
+</tr>
+</table>
+</td></tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]--><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"max-width:600px;=
+margin:30px auto 0 auto;background-color:#ffffff;" width=3D"100%"><tr><td s=
+tyle=3D"padding:16px 20px 16px 20px;border:1px solid #000000;"><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"=
+100%">
+<!-- Section Title -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px;line-h=
+eight:20px;font-weight:bold;
+             color:#000000;color:#000000 !important;mso-color-alt:windowtex=
+t;mso-style-textfill-fill-color:#000000;
+             padding:0 0 10px 0;">
+    Top Paper
+    </td>
+</tr>
+<!-- Divider (same black as the box border) -->
+<tr>
+<td style=3D"padding:0 0 10px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #000000;"></td></tr>
+</table>
+</td>
+</tr>
+<!-- Headline -->
+<tr>
+<td class=3D"h1" style=3D"font-family:Helvetica, Arial, sans-serif;font-siz=
+e:17px;line-height:22px;font-weight:bold;
+           color:#000000;color:#000000 !important;mso-color-alt:windowtext;
+           mso-style-textfill-fill-color:#000000;
+           padding:0 0 5px 0;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D6aKFKHTc6MxtfOD3&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"color:#000000;color:#000000 !important;text-decorat=
+ion:none;mso-color-alt:windowtext;" target=3D"_blank"><span style=3D"color:=
+#000000;color:#000000 !important;text-decoration:none;">Microsoft's Freehan=
+d Beats Vendor Coding Agents at Half the Cost</span></a>
+</td>
+</tr>
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                  font-size:13px;line-height:18px;
+                  font-weight:normal;
+                  padding:0 0 10px 0;
+                  color:#000000;color:#000000 !important;
+                  mso-color-alt:#000000;
+                  mso-style-textfill-fill-color:#000000;">
+<span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2</span>=C2=A01,16=
+1 Likes
+        </td>
+</tr>
+<!-- Feature Image -->
+<tr>
+<td align=3D"center" style=3D"padding:0 0 18px 0;"> <!-- bottom only: match=
+es the gap under the story text; centred for Outlook -->
+<img alt=3D"Microsoft's Freehand Beats Vendor Coding Agents at" border=3D"0=
+" src=3D"https://alphasignal.ai/image/1796389218745-v9xksq.png" style=3D"di=
+splay:block;width:100%;max-width:560px;height:auto;" width=3D"560"/>
+</td>
+</tr>
+<!-- Body Text (processed with code highlighting) -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:15px;line-h=
+eight:22px;font-weight:normal;
+         color:#000000;color:#000000 !important;mso-color-alt:windowtext;ms=
+o-style-textfill-fill-color:#000000;
+         padding:0;">
+<div style=3D"margin-top:0;">
+<p style=3D"margin:0 0 15px 0;">Coding agents like Codex and Claude Code co=
+me with a lot of baggage. Think thousands of tokens of instructions, 20+ to=
+ols pre-loaded, and rigid workflows baked in before the model even sees you=
+r task. Microsoft Research asked: what if you just... didn't do that?</p><p=
+ style=3D"margin:0 0 15px 0;">Meet <b>Freehand</b>. It gives the model one =
+bash shell, a short 200-word prompt, and lets the model manage its own memo=
+ry by editing a transcript.json file. That's it. No pre-wrapped tools. No f=
+ixed workflows. The model decides everything else.</p><p style=3D"margin:0 =
+0 15px 0;">The results are hard to ignore across five benchmarks and three =
+frontier models:</p><ul><li><b>5.1 percentage points</b> better accuracy th=
+an Codex, Claude Code, and Gemini CLI</li><li><b>49% cheaper</b> per task (=
+$3.23 vs $6.70)</li><li>44-91% fewer input tokens sent to the model</li></u=
+l><p style=3D"margin:0;">The catch: weaker models still need the guardrails=
+. Freehand trails first-party harnesses by 5-7 points when paired with smal=
+ler models. But with frontier models, less structure means better results. =
+You can try it yourself via the public Freehand repository.</p>
+</div>
+</td>
+</tr>
+<!-- Button row -->
+<tr>
+<td style=3D"padding:20px 0 0 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td align=3D"left" style=3D"width:25%;white-space:nowrap;" valign=3D"middle=
+" width=3D"25%">
+<table align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+<tr>
+<td align=3D"center" class=3D"btn" style=3D"font-family:Helvetica, Arial, s=
+ans-serif;font-size:12px;line-height:20px;font-weight:normal;
+                   padding:7px 16px 7px 0;color:#868686;color:#868686 !impo=
+rtant;border:1px solid #ffffff;white-space:nowrap;">
+<a href=3D"mailto:?subject=3DFwd%3A%20Microsoft%27s%20Freehand%20Beats%20Ve=
+ndor%20Coding%20Agents%20at%20Half%20the%20Cost&amp;body=3DThought%20you%27=
+d%20find%20this%20interesting%3A%0D%0A%0D%0A%22Coding%20agents%20like%20Cod=
+ex%20and%20Claude%20Code%20come%20with%20a%20lot%20of%20baggage.%20Think%20=
+thousands%20of%20tokens%20of%20instructions%2C%2020%2B%20tools%20pre-loaded=
+%2C%20and%20rigid%20workflows%20baked%20in%20before%20the%20model%20even%20=
+sees%20your%20task.%20Microsoft%20Research%20asked%3A%20what%20if%20you%20j=
+ust...%20didn%27t%20do%20that%3F%0D%0A%0D%0AMeet%20Freehand.%20It%20gives%2=
+0the%20model%20one%20bash%20shell%2C%20a%20short%20200-word%20prompt%2C%20a=
+nd%20lets%20the...%22%0D%0A%0D%0ARead%20it%20here%3A%20https%3A%2F%2Falphas=
+ignal.ai%2Femail%2F824f6d52a43830e3%3Futm_source%3Dforward" style=3D"text-d=
+ecoration:none;color:#868686;color:#868686 !important;display:inline-block;=
+font-size:12px;font-weight:normal;white-space:nowrap;" target=3D"_blank">
+<span style=3D"color:#868686;color:#868686 !important;font-weight:normal;">=
+Forward</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td align=3D"center" valign=3D"middle">
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"margin:0 auto;">
+<tr>
+<td align=3D"center" bgcolor=3D"#000000" class=3D"btn" style=3D"font-family=
+:Helvetica, Arial, sans-serif;font-size:12px;line-height:20px;font-weight:b=
+old;
+                   padding:7px 16px;background-color:#000000;color:#ffffff;=
+color:#ffffff !important;border:1px solid #000000;white-space:nowrap;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D6aKFKHTc6MxtfOD3&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"text-decoration:none;color:#ffffff;color:#ffffff !i=
+mportant;display:inline-block;font-size:12px;font-weight:bold;white-space:n=
+owrap;" target=3D"_blank">
+<span style=3D"color:#ffffff;color:#ffffff !important;font-weight:bold;">Re=
+ad more</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td style=3D"width:25%;font-size:0;line-height:0;" width=3D"25%">=C2=A0</td=
+>
+</tr>
+</table>
+</td>
+</tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]--><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"max-width:600px;=
+margin:30px auto 0 auto;background-color:#ffffff;" width=3D"100%"><tr><td s=
+tyle=3D"padding:16px 20px 16px 20px;border:1px solid #000000;"><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"=
+100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                  font-size:13px;line-height:18px;
+                  font-weight:normal;
+                  padding:0 0 4px 0;
+                  color:#868686;color:#868686 !important;
+                  mso-color-alt:#868686;
+                  mso-style-textfill-fill-color:#868686;">
+          Presented by Runpod
+        </td>
+</tr>
+<!-- Headline -->
+<tr>
+<td class=3D"h1" style=3D"font-family:Helvetica, Arial, sans-serif;font-siz=
+e:17px;line-height:22px;font-weight:bold;
+           color:#000000;color:#000000 !important;mso-color-alt:windowtext;
+           mso-style-textfill-fill-color:#000000;
+           padding:0 0 14px 0;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1biXoDDgIsuXK4pGs&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"color:#000000;color:#000000 !important;text-decora=
+tion:none;mso-color-alt:windowtext;" target=3D"_blank"><span style=3D"color=
+:#000000;color:#000000 !important;text-decoration:none;">Get your accidenta=
+l multi-cloud under control</span></a>
+</td>
+</tr>
+<!-- Feature Image -->
+<tr>
+<td align=3D"center" style=3D"padding:0 0 18px 0;"> <!-- bottom only: match=
+es the gap under the story text; centred for Outlook -->
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1biXoDDgIsuXK4pGs&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"text-decoration:none;" target=3D"_blank"><img alt=
+=3D"" border=3D"0" src=3D"https://alphasignal.ai/image/1796360509777-kcf980=
+.png" style=3D"display:block;width:100%;max-width:560px;height:auto;" width=
+=3D"560"/></a>
+</td>
+</tr>
+<!-- Body Text (processed with code highlighting) -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:15px;line-h=
+eight:22px;font-weight:normal;
+         color:#000000;color:#000000 !important;mso-color-alt:windowtext;ms=
+o-style-textfill-fill-color:#000000;
+         padding:0;">
+<div style=3D"margin-top:0;">
+<p style=3D"margin:0 0 15px 0;">Most AI teams didn't plan to run GPUs in fo=
+ur places. They grabbed compute wherever they could find it: on-prem cluste=
+rs, hyperscaler reservations, third-party contracts. Now capacity they've a=
+lready paid for sits idle, and every environment has its own access process=
+. <br/><br/><a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&=
+amp;cid=3D824f6d52a43830e3&amp;lid=3D1biXoDDgIsuXK4pGs&amp;mid=3D38701208-5=
+84c-49d0-a5ec-feca93dc5a0d" style=3D"color:#000000;color:#000000 !important=
+;text-decoration:none;"><span style=3D"color:#000000;color:#000000 !importa=
+nt;border-bottom:1px solid #000000;display:inline;">Join us December 10 at =
+9 AM PT</span></a>, when Mark Black, the product manager behind Runpod Hybr=
+id Cloud, shows how to bring it all under one control plane while your comp=
+ute stays yours. It runs 30 minutes with live Q&amp;A. Save your seat.</p><=
+p style=3D"margin:0;"></p>
+</div>
+</td>
+</tr>
+<!-- Button row -->
+<tr>
+<td style=3D"padding:20px 0 0 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td align=3D"left" style=3D"width:25%;white-space:nowrap;" valign=3D"middle=
+" width=3D"25%">
+<table align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+<tr>
+<td align=3D"center" class=3D"btn" style=3D"font-family:Helvetica, Arial, s=
+ans-serif;font-size:12px;line-height:20px;font-weight:normal;
+                   padding:7px 16px 7px 0;color:#868686;color:#868686 !impo=
+rtant;border:1px solid #ffffff;white-space:nowrap;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D5XDcqSFI2dnuJiYY&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"text-decoration:none;color:#868686;color:#868686 !i=
+mportant;display:inline-block;font-size:12px;font-weight:normal;white-space=
+:nowrap;" target=3D"_blank">
+<span style=3D"color:#868686;color:#868686 !important;font-weight:normal;">=
+Partner with us</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td align=3D"center" valign=3D"middle">
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"margin:0 auto;">
+<tr>
+<td align=3D"center" bgcolor=3D"#000000" class=3D"btn" style=3D"font-family=
+:Helvetica, Arial, sans-serif;font-size:12px;line-height:20px;font-weight:b=
+old;
+                   padding:7px 16px;background-color:#000000;color:#ffffff;=
+color:#ffffff !important;border:1px solid #000000;white-space:nowrap;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1biXoDDgIsuXK4pGs&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"text-decoration:none;color:#ffffff;color:#ffffff !=
+important;display:inline-block;font-size:12px;font-weight:bold;white-space:=
+nowrap;" target=3D"_blank">
+<span style=3D"color:#ffffff;color:#ffffff !important;font-weight:bold;">Sa=
+ve Your Seat</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td style=3D"width:25%;font-size:0;line-height:0;" width=3D"25%">=C2=A0</td=
+>
+</tr>
+</table>
+</td>
+</tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]--><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"max-width:600px;=
+margin:30px auto 0 auto;background-color:#ffffff;" width=3D"100%"><tr><td s=
+tyle=3D"padding:16px 20px 16px 20px;border:1px solid #000000;"><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"=
+100%">
+<!-- Section Title -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px;line-h=
+eight:20px;font-weight:bold;
+             color:#000000;color:#000000 !important;mso-color-alt:windowtex=
+t;mso-style-textfill-fill-color:#000000;
+             padding:0 0 10px 0;">
+    Top News
+    </td>
+</tr>
+<!-- Divider (same black as the box border) -->
+<tr>
+<td style=3D"padding:0 0 10px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #000000;"></td></tr>
+</table>
+</td>
+</tr>
+<!-- Headline -->
+<tr>
+<td class=3D"h1" style=3D"font-family:Helvetica, Arial, sans-serif;font-siz=
+e:17px;line-height:22px;font-weight:bold;
+           color:#000000;color:#000000 !important;mso-color-alt:windowtext;
+           mso-style-textfill-fill-color:#000000;
+           padding:0 0 5px 0;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1rV2jDBscP2Yp0zyV&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"color:#000000;color:#000000 !important;text-decora=
+tion:none;mso-color-alt:windowtext;" target=3D"_blank"><span style=3D"color=
+:#000000;color:#000000 !important;text-decoration:none;">SGLang Runs a 167G=
+B DeepSeek Model on a 16GB Consumer GPU</span></a>
+</td>
+</tr>
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                  font-size:13px;line-height:18px;
+                  font-weight:normal;
+                  padding:0 0 10px 0;
+                  color:#000000;color:#000000 !important;
+                  mso-color-alt:#000000;
+                  mso-style-textfill-fill-color:#000000;">
+<span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2</span>=C2=A0292 =
+Likes
+        </td>
+</tr>
+<!-- Feature Image -->
+<tr>
+<td align=3D"center" style=3D"padding:0 0 18px 0;"> <!-- bottom only: match=
+es the gap under the story text; centred for Outlook -->
+<img alt=3D"SGLang Runs a 167GB DeepSeek Model on a 16GB Consu" border=3D"0=
+" src=3D"https://alphasignal.ai/image/1796389218977-qojdu7.png" style=3D"di=
+splay:block;width:100%;max-width:560px;height:auto;" width=3D"560"/>
+</td>
+</tr>
+<!-- Body Text (processed with code highlighting) -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:15px;line-h=
+eight:22px;font-weight:normal;
+         color:#000000;color:#000000 !important;mso-color-alt:windowtext;ms=
+o-style-textfill-fill-color:#000000;
+         padding:0;">
+<div style=3D"margin-top:0;">
+<p style=3D"margin:0 0 15px 0;">Your GPU has 16GB. A top model needs 167GB.=
+ Normally, that's a hard no. Not anymore.</p><p style=3D"margin:0 0 15px 0;=
+">SGLang just shipped <b>Paged Experts</b>, a feature that treats your GPU =
+memory like a smart cache. Hot model pieces stay on the GPU, the rest chill=
+s in your system RAM or on an NVMe drive, and only the missing pieces get p=
+ulled in when needed.</p><p style=3D"margin:0 0 15px 0;">Here's the key ins=
+ight: these big MoE models (think of them as models with many specialized "=
+expert" sub-networks) only activate a tiny slice of experts per token. And =
+consecutive tokens keep reusing the same experts. So a small GPU cache cove=
+rs most requests, with very few misses.</p><p style=3D"margin:0 0 15px 0;">=
+What this unlocks for you:</p><ul><li>Run a <b>167GB DeepSeek model on a 16=
+GB GPU</b> at 13 tok/s using an NVMe drive</li><li>Run Qwen3-Next-80B on a =
+<b>16GB card at 116 tok/s</b> with experts in RAM</li><li>Trade expert slot=
+s for longer context or more concurrent requests</li></ul><p style=3D"margi=
+n:0;">It's already merged. Enable it with one flag: <b>--enable-paged-exper=
+ts</b>. No accuracy loss, bit-identical outputs.</p>
+</div>
+</td>
+</tr>
+<!-- Button row -->
+<tr>
+<td style=3D"padding:20px 0 0 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td align=3D"left" style=3D"width:25%;white-space:nowrap;" valign=3D"middle=
+" width=3D"25%">
+<table align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+<tr>
+<td align=3D"center" class=3D"btn" style=3D"font-family:Helvetica, Arial, s=
+ans-serif;font-size:12px;line-height:20px;font-weight:normal;
+                   padding:7px 16px 7px 0;color:#868686;color:#868686 !impo=
+rtant;border:1px solid #ffffff;white-space:nowrap;">
+<a href=3D"mailto:?subject=3DFwd%3A%20SGLang%20Runs%20a%20167GB%20DeepSeek%=
+20Model%20on%20a%2016GB%20Consumer%20GPU&amp;body=3DThought%20you%27d%20fin=
+d%20this%20interesting%3A%0D%0A%0D%0A%22Your%20GPU%20has%2016GB.%20A%20top%=
+20model%20needs%20167GB.%20Normally%2C%20that%27s%20a%20hard%20no.%20Not%20=
+anymore.%0D%0A%0D%0ASGLang%20just%20shipped%20Paged%20Experts%2C%20a%20feat=
+ure%20that%20treats%20your%20GPU%20memory%20like%20a%20smart%20cache.%20Hot=
+%20model%20pieces%20stay%20on%20the%20GPU%2C%20the%20rest%20chills%20in%20y=
+our%20system%20RAM%20or%20on%20an%20NVMe%20drive%2C%20and%20only%20the%20mi=
+ssing%20pieces%20get%20pulled%20in%20when...%22%0D%0A%0D%0ARead%20it%20here=
+%3A%20https%3A%2F%2Falphasignal.ai%2Femail%2F824f6d52a43830e3%3Futm_source%=
+3Dforward" style=3D"text-decoration:none;color:#868686;color:#868686 !impor=
+tant;display:inline-block;font-size:12px;font-weight:normal;white-space:now=
+rap;" target=3D"_blank">
+<span style=3D"color:#868686;color:#868686 !important;font-weight:normal;">=
+Forward</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td align=3D"center" valign=3D"middle">
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"margin:0 auto;">
+<tr>
+<td align=3D"center" bgcolor=3D"#000000" class=3D"btn" style=3D"font-family=
+:Helvetica, Arial, sans-serif;font-size:12px;line-height:20px;font-weight:b=
+old;
+                   padding:7px 16px;background-color:#000000;color:#ffffff;=
+color:#ffffff !important;border:1px solid #000000;white-space:nowrap;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D1rV2jDBscP2Yp0zyV&amp;mid=3D38701208-584c-49d0-a5e=
+c-feca93dc5a0d" style=3D"text-decoration:none;color:#ffffff;color:#ffffff !=
+important;display:inline-block;font-size:12px;font-weight:bold;white-space:=
+nowrap;" target=3D"_blank">
+<span style=3D"color:#ffffff;color:#ffffff !important;font-weight:bold;">Re=
+ad more</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td style=3D"width:25%;font-size:0;line-height:0;" width=3D"25%">=C2=A0</td=
+>
+</tr>
+</table>
+</td>
+</tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]--><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"max-width:600px;=
+margin:30px auto 0 auto;background-color:#ffffff;" width=3D"100%"><tr><td s=
+tyle=3D"padding:16px 20px 16px 20px;border:1px solid #000000;"><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"=
+100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                  font-size:13px;line-height:18px;
+                  font-weight:normal;
+                  padding:0 0 4px 0;
+                  color:#868686;color:#868686 !important;
+                  mso-color-alt:#868686;
+                  mso-style-textfill-fill-color:#868686;">
+          Presented by Sentry
+        </td>
+</tr>
+<!-- Headline -->
+<tr>
+<td class=3D"h1" style=3D"font-family:Helvetica, Arial, sans-serif;font-siz=
+e:17px;line-height:22px;font-weight:bold;
+           color:#000000;color:#000000 !important;mso-color-alt:windowtext;
+           mso-style-textfill-fill-color:#000000;
+           padding:0 0 14px 0;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DgqcelKjVMJI3OlBL&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"color:#000000;color:#000000 !important;text-decorat=
+ion:none;mso-color-alt:windowtext;" target=3D"_blank"><span style=3D"color:=
+#000000;color:#000000 !important;text-decoration:none;">Metrics Workshop: S=
+ee the Why Behind App Changes</span></a>
+</td>
+</tr>
+<!-- Feature Image -->
+<tr>
+<td align=3D"center" style=3D"padding:0 0 18px 0;"> <!-- bottom only: match=
+es the gap under the story text; centred for Outlook -->
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DgqcelKjVMJI3OlBL&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"text-decoration:none;" target=3D"_blank"><img alt=
+=3D"" border=3D"0" src=3D"https://alphasignal.ai/image/1796360511498-n0ijts=
+.png" style=3D"display:block;width:100%;max-width:560px;height:auto;" width=
+=3D"560"/></a>
+</td>
+</tr>
+<!-- Body Text (processed with code highlighting) -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:15px;line-h=
+eight:22px;font-weight:normal;
+         color:#000000;color:#000000 !important;mso-color-alt:windowtext;ms=
+o-style-textfill-fill-color:#000000;
+         padding:0;">
+<div style=3D"margin-top:0;">
+<p style=3D"margin:0;">Metric changed? Find out why. <a href=3D"https://app=
+.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=
+=3DgqcelKjVMJI3OlBL&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=
+=3D"color:#000000;color:#000000 !important;text-decoration:none;"><span sty=
+le=3D"color:#000000;color:#000000 !important;border-bottom:1px solid #00000=
+0;display:inline;">Sentry</span></a> is hosting a live workshop on Dec. 10 =
+on how to instrument Application Metrics (plus traces, logs, and errors) to=
+ track the signals that matter and get to the root cause. Then turn your me=
+trics into dashboards and alerts.</p>
+</div>
+</td>
+</tr>
+<!-- Button row -->
+<tr>
+<td style=3D"padding:20px 0 0 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td align=3D"left" style=3D"width:25%;white-space:nowrap;" valign=3D"middle=
+" width=3D"25%">
+<table align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+<tr>
+<td align=3D"center" class=3D"btn" style=3D"font-family:Helvetica, Arial, s=
+ans-serif;font-size:12px;line-height:20px;font-weight:normal;
+                   padding:7px 16px 7px 0;color:#868686;color:#868686 !impo=
+rtant;border:1px solid #ffffff;white-space:nowrap;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3D5XDcqSFI2dnuJiYY&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"text-decoration:none;color:#868686;color:#868686 !i=
+mportant;display:inline-block;font-size:12px;font-weight:normal;white-space=
+:nowrap;" target=3D"_blank">
+<span style=3D"color:#868686;color:#868686 !important;font-weight:normal;">=
+Partner with us</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td align=3D"center" valign=3D"middle">
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"margin:0 auto;">
+<tr>
+<td align=3D"center" bgcolor=3D"#000000" class=3D"btn" style=3D"font-family=
+:Helvetica, Arial, sans-serif;font-size:12px;line-height:20px;font-weight:b=
+old;
+                   padding:7px 16px;background-color:#000000;color:#ffffff;=
+color:#ffffff !important;border:1px solid #000000;white-space:nowrap;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DgqcelKjVMJI3OlBL&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"text-decoration:none;color:#ffffff;color:#ffffff !i=
+mportant;display:inline-block;font-size:12px;font-weight:bold;white-space:n=
+owrap;" target=3D"_blank">
+<span style=3D"color:#ffffff;color:#ffffff !important;font-weight:bold;">Sa=
+ve your spot</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td style=3D"width:25%;font-size:0;line-height:0;" width=3D"25%">=C2=A0</td=
+>
+</tr>
+</table>
+</td>
+</tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]--><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"max-width:600px;=
+margin:30px auto 0 auto;background-color:#ffffff;" width=3D"100%"><tr><td s=
+tyle=3D"padding:16px 20px 16px 20px;border:1px solid #000000;"><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"=
+100%">
+<!-- Section Title -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px;line-h=
+eight:20px;font-weight:bold;
+             color:#000000;color:#000000 !important;mso-color-alt:windowtex=
+t;mso-style-textfill-fill-color:#000000;
+             padding:0 0 10px 0;">
+    Top Model
+    </td>
+</tr>
+<!-- Divider (same black as the box border) -->
+<tr>
+<td style=3D"padding:0 0 10px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #000000;"></td></tr>
+</table>
+</td>
+</tr>
+<!-- Headline -->
+<tr>
+<td class=3D"h1" style=3D"font-family:Helvetica, Arial, sans-serif;font-siz=
+e:17px;line-height:22px;font-weight:bold;
+           color:#000000;color:#000000 !important;mso-color-alt:windowtext;
+           mso-style-textfill-fill-color:#000000;
+           padding:0 0 5px 0;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DNqi0cF2cow4epJri&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"color:#000000;color:#000000 !important;text-decorat=
+ion:none;mso-color-alt:windowtext;" target=3D"_blank"><span style=3D"color:=
+#000000;color:#000000 !important;text-decoration:none;">IBM's Granite Docli=
+ng V2 Parses Documents at 95.8% Accuracy on a Single GPU</span></a>
+</td>
+</tr>
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;
+                  font-size:13px;line-height:18px;
+                  font-weight:normal;
+                  padding:0 0 10px 0;
+                  color:#000000;color:#000000 !important;
+                  mso-color-alt:#000000;
+                  mso-style-textfill-fill-color:#000000;">
+<span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2</span>=C2=A0516 =
+Likes
+        </td>
+</tr>
+<!-- Feature Image -->
+<tr>
+<td align=3D"center" style=3D"padding:0 0 18px 0;"> <!-- bottom only: match=
+es the gap under the story text; centred for Outlook -->
+<img alt=3D"IBM's Granite Docling V2 Parses Documents at 95.8%" border=3D"0=
+" src=3D"https://alphasignal.ai/image/1796389219310-3mzkg8.png" style=3D"di=
+splay:block;width:100%;max-width:560px;height:auto;" width=3D"560"/>
+</td>
+</tr>
+<!-- Body Text (processed with code highlighting) -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:15px;line-h=
+eight:22px;font-weight:normal;
+         color:#000000;color:#000000 !important;mso-color-alt:windowtext;ms=
+o-style-textfill-fill-color:#000000;
+         padding:0;">
+<div style=3D"margin-top:0;">
+<p style=3D"margin:0 0 15px 0;">Parsing PDFs used to mean stitching togethe=
+r three separate tools: one for OCR (reading text from images), one for lay=
+out detection, and one for tables. IBM just collapsed all of that into a si=
+ngle model pass.</p><p style=3D"margin:0 0 15px 0;"><b>Granite Docling V2</=
+b> takes a page image and outputs fully structured markup, text, tables, fo=
+rmulas, code, reading order, and bounding boxes, all at once. The <b>2B mod=
+el hits 95.8% accuracy</b> at 10 pages per second on a single H100. A light=
+er 500M version trades 1.8 points of accuracy for nearly double the speed.<=
+/p><p style=3D"margin:0 0 15px 0;">What you can actually do with this:</p><=
+ul><li>Build RAG pipelines that cite exact page regions, not just chunks of=
+ text</li><li>Extract only what you need using task prompts like <b>[&lt;ta=
+ble&gt;]</b> or [&lt;formula&gt;]</li><li>Run it locally on Apple Silicon i=
+n about 4 GB with 8-bit quantization</li><li>Export to Markdown, HTML, or J=
+SON via docling-core</li></ul><p style=3D"margin:0;">It is Apache 2.0 licen=
+sed and works with Transformers, vLLM, SGLang, and MLX. One caveat: it only=
+ accepts document extraction prompts, so you still need a separate model fo=
+r open-ended questions.</p>
+</div>
+</td>
+</tr>
+<!-- Button row -->
+<tr>
+<td style=3D"padding:20px 0 0 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td align=3D"left" style=3D"width:25%;white-space:nowrap;" valign=3D"middle=
+" width=3D"25%">
+<table align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+<tr>
+<td align=3D"center" class=3D"btn" style=3D"font-family:Helvetica, Arial, s=
+ans-serif;font-size:12px;line-height:20px;font-weight:normal;
+                   padding:7px 16px 7px 0;color:#868686;color:#868686 !impo=
+rtant;border:1px solid #ffffff;white-space:nowrap;">
+<a href=3D"mailto:?subject=3DFwd%3A%20IBM%27s%20Granite%20Docling%20V2%20Pa=
+rses%20Documents%20at%2095.8%25%20Accuracy%20on%20a%20Single%20GPU&amp;body=
+=3DThought%20you%27d%20find%20this%20interesting%3A%0D%0A%0D%0A%22Parsing%2=
+0PDFs%20used%20to%20mean%20stitching%20together%20three%20separate%20tools%=
+3A%20one%20for%20OCR%20%28reading%20text%20from%20images%29%2C%20one%20for%=
+20layout%20detection%2C%20and%20one%20for%20tables.%20IBM%20just%20collapse=
+d%20all%20of%20that%20into%20a%20single%20model%20pass.%0D%0A%0D%0AGranite%=
+20Docling%20V2%20takes%20a%20page%20image%20and%20outputs%20fully%20structu=
+red%20markup%2C%20text%2C%20tables%2C%20formulas%2C%20code%2C%20reading%20o=
+rder%2C%20and%20bounding%20boxes%2C%20all%20at%20once....%22%0D%0A%0D%0ARea=
+d%20it%20here%3A%20https%3A%2F%2Falphasignal.ai%2Femail%2F824f6d52a43830e3%=
+3Futm_source%3Dforward" style=3D"text-decoration:none;color:#868686;color:#=
+868686 !important;display:inline-block;font-size:12px;font-weight:normal;wh=
+ite-space:nowrap;" target=3D"_blank">
+<span style=3D"color:#868686;color:#868686 !important;font-weight:normal;">=
+Forward</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td align=3D"center" valign=3D"middle">
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"margin:0 auto;">
+<tr>
+<td align=3D"center" bgcolor=3D"#000000" class=3D"btn" style=3D"font-family=
+:Helvetica, Arial, sans-serif;font-size:12px;line-height:20px;font-weight:b=
+old;
+                   padding:7px 16px;background-color:#000000;color:#ffffff;=
+color:#ffffff !important;border:1px solid #000000;white-space:nowrap;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3DNqi0cF2cow4epJri&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"text-decoration:none;color:#ffffff;color:#ffffff !i=
+mportant;display:inline-block;font-size:12px;font-weight:bold;white-space:n=
+owrap;" target=3D"_blank">
+<span style=3D"color:#ffffff;color:#ffffff !important;font-weight:bold;">Re=
+ad more</span>
+</a>
+</td></tr>
+</table>
+</td>
+<td style=3D"width:25%;font-size:0;line-height:0;" width=3D"25%">=C2=A0</td=
+>
+</tr>
+</table>
+</td>
+</tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]--><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"max-width:600px;=
+margin:30px auto 0 auto;background-color:#ffffff;" width=3D"100%"><tr><td s=
+tyle=3D"padding:0px 0px 0px 0px;border:1px solid #000000;"><table border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%=
+"><tr><td style=3D"padding:0 20px;"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" role=3D"presentation" width=3D"100%">
+<!-- Section Title -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px;line-h=
+eight:20px;font-weight:bold;
+             margin:0;padding:16px 0 10px 0;
+             color:#000000;color:#000000 !important;mso-color-alt:windowtex=
+t;
+             mso-style-textfill-fill-color:#000000;">
+    Our Events
+   =20
+  </td>
+</tr>
+<tr>
+<td>
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #000000;"></td></tr>
+</table>
+</td>
+</tr>
+<!-- Item 1 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D1AqTM93LmJGOLIc7e&amp;mid=3D38701208-=
+584c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-se=
+rif;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    From Vulnerable Dependencies to Tested Pull Requests wi=
+th Snyk
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#8686=
+86;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;">Dec 9, 10a PT =C2=B7 Online =C2=B7 <a href=3D"https://app.a=
+lphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=
+=3D1AqTM93LmJGOLIc7e&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=
+=3D"color:#868686;text-decoration:underline;" target=3D"_blank">Register no=
+w</a></span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 2 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D1fGTz6dRqlEW3iE6y&amp;mid=3D38701208-=
+584c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-se=
+rif;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    How to Evaluate, Test, and Improve AI Agents in Product=
+ion
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#8686=
+86;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;">Dec 10, 10a PT =C2=B7 Online =C2=B7 <a href=3D"https://app.=
+alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=
+=3D1fGTz6dRqlEW3iE6y&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=
+=3D"color:#868686;text-decoration:underline;" target=3D"_blank">Register no=
+w</a></span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 3 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D1eqKDuIsIPRNKoOYJ&amp;mid=3D38701208-=
+584c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-se=
+rif;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    How to Design a Software Factory
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#8686=
+86;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;">Dec 15, 10a PT =C2=B7 Online =C2=B7 <a href=3D"https://app.=
+alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=
+=3D1eqKDuIsIPRNKoOYJ&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=
+=3D"color:#868686;text-decoration:underline;" target=3D"_blank">Register no=
+w</a></span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 4 -->
+<tr>
+<td style=3D"padding:20px 0 15px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D1wISiu12ovFDcE9zM&amp;mid=3D38701208-=
+584c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-se=
+rif;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    When AI Agents Ship Faster Than Security Can Review
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#8686=
+86;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;">Dec 17, 10a PT =C2=B7 Online =C2=B7 <a href=3D"https://app.=
+alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=
+=3D1wISiu12ovFDcE9zM&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=
+=3D"color:#868686;text-decoration:underline;" target=3D"_blank">Register no=
+w</a></span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table></td></tr></table></td></tr></table><!--[if mso]><table role=3D"pre=
+sentation" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0">=
+<tr><td height=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-li=
+ne-height-rule:exactly;">&nbsp;</td></tr></table><![endif]--><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"m=
+ax-width:600px;margin:30px auto 0 auto;background-color:#ffffff;" width=3D"=
+100%"><tr><td style=3D"padding:0px 0px 0px 0px;border:1px solid #000000;"><=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" width=3D"100%"><tr><td style=3D"padding:0 20px;"><table border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%">
+<!-- Section Title -->
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px;line-h=
+eight:20px;font-weight:bold;
+             margin:0;padding:16px 0 10px 0;
+             color:#000000;color:#000000 !important;mso-color-alt:windowtex=
+t;
+             mso-style-textfill-fill-color:#000000;">
+    Signals
+   =20
+  </td>
+</tr>
+<tr>
+<td>
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #000000;"></td></tr>
+</table>
+</td>
+</tr>
+<!-- Item 1 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D3OVWdYIGgNzJN202&amp;mid=3D38701208-5=
+84c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-ser=
+if;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    Anthropic Drops a Terraform Provider to Manage Claude A=
+gents Like Infrastructure
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#0000=
+00;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;"><span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2<=
+/span>=C2=A04,173 Likes</span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 2 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr><td style=3D"padding:0 0 4px 0;"><span style=3D"font-family:Helvetica, =
+Arial, sans-serif;color:#868686;font-weight:normal;font-size:13px;line-heig=
+ht:22.5px;margin:0;padding:0;display:block;">Presented by Wispr Flow</span>=
+</td></tr>
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D17eWfHwBGdi18csSe&amp;mid=3D38701208-=
+584c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-se=
+rif;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    Explain the bug out loud. Wispr Flow types a clean prom=
+pt in Cursor or Windsurf and tags the files by voice
+                  </a>
+</td>
+</tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 3 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3DQeOuqfm1PDXACZsZ&amp;mid=3D38701208-5=
+84c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-ser=
+if;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    Google Labs' Pillowfort Turns Hand-Drawn Sketches Into =
+Playable Games
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#0000=
+00;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;"><span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2<=
+/span>=C2=A05,507 Likes</span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 4 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D1vp4fYJW9EsvyhHtN&amp;mid=3D38701208-=
+584c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-se=
+rif;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    Baidu Open-Sources Unlimited-SVG to Turn Any Photo Into=
+ Editable Vector Code
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#0000=
+00;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;"><span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2<=
+/span>=C2=A0587 Likes</span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 5 -->
+<tr>
+<td style=3D"padding:20px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3DTKi2cXNK52K3eSxO&amp;mid=3D38701208-5=
+84c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-ser=
+if;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    Anthropic Brings Claude to Apple Watch Before ChatGPT G=
+ets There
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#0000=
+00;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;"><span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2<=
+/span>=C2=A018,119 Likes</span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr><td><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%">
+<tr><td style=3D"border-top:1px solid #dddddd;"></td></tr>
+</table></td></tr>
+<!-- Item 6 -->
+<tr>
+<td style=3D"padding:20px 0 15px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td style=3D"vertical-align:middle;" valign=3D"middle"> <!-- text centred a=
+gainst the image -->
+<!--[if mso]><table role=3D"presentation" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0"><tr><td valign=3D"middle"><![endif]-->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"width:100%;" width=3D"100%">
+<tr>
+<td style=3D"font-family:Helvetica, Arial, sans-serif;font-size:16px !impor=
+tant;
+                           font-weight:bold;line-height:22.5px;
+                           color:#000000;color:#000000 !important;mso-color=
+-alt:windowtext;
+                           mso-style-textfill-fill-color:#000000;
+                           margin:0;padding:0 0 5px 0;">
+<a class=3D"h1" href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns=
+&amp;cid=3D824f6d52a43830e3&amp;lid=3D1ynn1qlwtRyRNS2g7&amp;mid=3D38701208-=
+584c-49d0-a5ec-feca93dc5a0d" style=3D"font-family:Helvetica, Arial, sans-se=
+rif;
+                            font-size:16px !important;font-weight:bold;line=
+-height:22.5px;
+                            color:#000000;color:#000000 !important;mso-colo=
+r-alt:windowtext;
+                            text-decoration:none;display:block;margin:0;">
+                    Thinking Machines' Inkling 2 Mini Beats Qwen on Agent T=
+asks 1.6x Faster
+                  </a>
+</td>
+</tr>
+<tr><td><span style=3D"font-family:Helvetica, Arial, sans-serif;color:#0000=
+00;font-weight:normal;font-size:13px;line-height:22.5px;margin:0;padding:0;=
+display:block;"><span style=3D"font-size:10px;font-weight:bold;">=E2=96=B2<=
+/span>=C2=A0140 Likes</span></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table></td></tr></table></td></tr></table><!--[if mso]><table role=3D"pre=
+sentation" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0">=
+<tr><td height=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-li=
+ne-height-rule:exactly;">&nbsp;</td></tr></table><![endif]--><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"m=
+ax-width:600px;margin:30px auto 0 auto;background-color:#ffffff;" width=3D"=
+100%"><tr><td style=3D"padding:0px 0px 0px 0px;border:1px solid #000000;"><=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" width=3D"100%">
+<tr><td style=3D"padding:26px 28px 28px 28px;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%">
+<tr>
+<td align=3D"center" style=3D"font-family:Helvetica, Arial, sans-serif;font=
+-size:11px;line-height:16px;letter-spacing:2px;
+                                      font-weight:bold;text-transform:upper=
+case;color:#000000;padding:0 0 8px 0;">
+              AlphaSignal PRO
+            </td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"font-family:Helvetica, Arial, sans-serif;font=
+-size:24px;line-height:30px;font-weight:bold;
+                                      color:#000000;padding:0 0 10px 0;">
+              You are not getting all of AlphaSignal.
+            </td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"font-family:Helvetica, Arial, sans-serif;font=
+-size:15px;line-height:22px;color:#000000;
+                                      padding:0 0 18px 0;">
+              Upgrade to PRO for an edition built around the topics, subtop=
+ics and companies you follow,
+              with personal picks across news, models, papers and repos.
+            </td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:0;">
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation">
+<tr>
+<td align=3D"center" bgcolor=3D"#000000" style=3D"mso-padding-alt:9px 22px;=
+background-color:#000000;border:1px solid #000000;padding:0;">
+<a href=3D"https://app.alphasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D82=
+4f6d52a43830e3&amp;lid=3Dbx8eaiatqcDzwFap&amp;mid=3D38701208-584c-49d0-a5ec=
+-feca93dc5a0d" style=3D"display:inline-block;padding:9px 22px;font-family:H=
+elvetica, Arial, sans-serif;font-size:12px;line-height:20px;
+                              font-weight:bold;letter-spacing:1px;text-tran=
+sform:uppercase;
+                              color:#ffffff;color:#ffffff !important;text-d=
+ecoration:none;" target=3D"_blank">Unlock everything</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table></td></tr></table><!--[if mso]><table role=3D"presentation" width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td height=
+=3D"30" style=3D"height:30px;font-size:0;line-height:0;mso-line-height-rule=
+:exactly;">&nbsp;</td></tr></table><![endif]--><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"max-width:600px;=
+width:100%;margin:30px auto 0 auto;border-collapse:collapse;background-colo=
+r:#ffffff;" width=3D"100%">
+<!-- Row 1: feedback -->
+<tr>
+<td align=3D"center" colspan=3D"4" style=3D"border:1px solid #000000;paddin=
+g:24px 16px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-he=
+ight:20px;mso-line-height-rule:exactly;">
+<!-- question in its own cell: Outlook ignores padding on a div -->
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation"><tr>
+<td align=3D"center" style=3D"font-family:Helvetica, Arial, sans-serif;font=
+-size:16px;line-height:20px;mso-line-height-rule:exactly;font-weight:bold;
+                      color:#000000;padding:0 0 14px 0;">
+              How was today's email?
+            </td>
+</tr></table>
+<!--[if mso]>
+          <table role=3D"presentation" align=3D"center" cellspacing=3D"0" c=
+ellpadding=3D"0" border=3D"0"><tr>
+            <td align=3D"center" width=3D"96" style=3D"width:96px;border:1p=
+x solid #000000;padding:7px 0;font-family:Helvetica, Arial, sans-serif;font=
+-size:12px;line-height:20px;mso-line-height-rule:exactly;font-weight:bold;"=
+>
+                <p style=3D"margin:0;font-family:Helvetica, Arial, sans-ser=
+if;font-size:12px;line-height:20px;mso-line-height-rule:exactly;font-weight=
+:bold;"><a href=3D"https://app.alphasignal.ai/fb/DhS8ajH7NeRZK5Ns?cid=3D824=
+f6d52a43830e3&feedback=3DAwesome" target=3D"_blank" style=3D"color:#000000;=
+text-decoration:none;font-weight:bold;">Awesome</a></p></td>
+            <td width=3D"8" style=3D"width:8px;font-size:0;line-height:0;">=
+&nbsp;</td>
+            <td align=3D"center" width=3D"96" style=3D"width:96px;border:1p=
+x solid #000000;padding:7px 0;font-family:Helvetica, Arial, sans-serif;font=
+-size:12px;line-height:20px;mso-line-height-rule:exactly;font-weight:bold;"=
+>
+                <p style=3D"margin:0;font-family:Helvetica, Arial, sans-ser=
+if;font-size:12px;line-height:20px;mso-line-height-rule:exactly;font-weight=
+:bold;"><a href=3D"https://app.alphasignal.ai/fb/DhS8ajH7NeRZK5Ns?cid=3D824=
+f6d52a43830e3&feedback=3DDecent" target=3D"_blank" style=3D"color:#000000;t=
+ext-decoration:none;font-weight:bold;">Decent</a></p></td>
+            <td width=3D"8" style=3D"width:8px;font-size:0;line-height:0;">=
+&nbsp;</td>
+            <td align=3D"center" width=3D"96" style=3D"width:96px;border:1p=
+x solid #000000;padding:7px 0;font-family:Helvetica, Arial, sans-serif;font=
+-size:12px;line-height:20px;mso-line-height-rule:exactly;font-weight:bold;"=
+>
+                <p style=3D"margin:0;font-family:Helvetica, Arial, sans-ser=
+if;font-size:12px;line-height:20px;mso-line-height-rule:exactly;font-weight=
+:bold;"><a href=3D"https://app.alphasignal.ai/fb/DhS8ajH7NeRZK5Ns?cid=3D824=
+f6d52a43830e3&feedback=3DNot%20Great" target=3D"_blank" style=3D"color:#000=
+000;text-decoration:none;font-weight:bold;">Not great</a></p></td>
+          </tr></table>
+          <![endif]-->
+<!--[if !mso]><!-->
+<div style=3D"font-family:Helvetica, Arial, sans-serif;font-size:12px;line-=
+height:22px;">
+<a class=3D"feedback-btn" href=3D"https://app.alphasignal.ai/fb/DhS8ajH7NeR=
+ZK5Ns?cid=3D824f6d52a43830e3&amp;feedback=3DAwesome" style=3D"display:inlin=
+e-block;
+                      width:96px;
+                      text-align:center;
+                      font-family:Helvetica, Arial, sans-serif;
+                      font-size:12px;
+                      line-height:20px;
+                      font-weight:bold;
+                      text-decoration:none;
+                      color:#000000;color:#000000 !important;
+                      border:1px solid #000000;
+                      padding:7px 0;
+                      margin:0 4px;" target=3D"_blank">
+              Awesome
+            </a>
+<a class=3D"feedback-btn" href=3D"https://app.alphasignal.ai/fb/DhS8ajH7NeR=
+ZK5Ns?cid=3D824f6d52a43830e3&amp;feedback=3DDecent" style=3D"display:inline=
+-block;
+                      width:96px;
+                      text-align:center;
+                      font-family:Helvetica, Arial, sans-serif;
+                      font-size:12px;
+                      line-height:20px;
+                      font-weight:bold;
+                      text-decoration:none;
+                      color:#000000;color:#000000 !important;
+                      border:1px solid #000000;
+                      padding:7px 0;
+                      margin:0 4px;" target=3D"_blank">
+              Decent
+            </a>
+<a class=3D"feedback-btn feedback-btn-last" href=3D"https://app.alphasignal=
+.ai/fb/DhS8ajH7NeRZK5Ns?cid=3D824f6d52a43830e3&amp;feedback=3DNot%20Great" =
+style=3D"display:inline-block;
+                      width:96px;
+                      text-align:center;
+                      font-family:Helvetica, Arial, sans-serif;
+                      font-size:12px;
+                      line-height:20px;
+                      font-weight:bold;
+                      text-decoration:none;
+                      color:#000000;color:#000000 !important;
+                      border:1px solid #000000;
+                      padding:7px 0;
+                      margin:0 4px;" target=3D"_blank">
+              Not great
+            </a>
+</div>
+<!--<![endif]-->
+</td>
+</tr>
+<!-- Row 2: legal + unsubscribe -->
+<tr>
+<td align=3D"center" colspan=3D"4" style=3D"border:1px solid #000000;paddin=
+g:22px 16px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-he=
+ight:20px;color:#000000;">
+<!-- text in a zero-margin p: Outlook adds the table's 30px top margin abov=
+e bare text in a cell -->
+<p style=3D"margin:0;font-family:Helvetica, Arial, sans-serif;font-size:14p=
+x;line-height:20px;mso-line-height-rule:exactly;">=C2=A92026 AlphaSignal =
+=C2=B7 214 Barton Springs Rd, Austin, USA<br/>
+<a href=3D"https://app.alphasignal.ai/unsubscribe/u/DhS8ajH7NeRZK5Ns?cid=3D=
+824f6d52a43830e3" style=3D"font-family:Helvetica, Arial, sans-serif;font-si=
+ze:14px;line-height:20px;font-weight:bold;color:#000000;color:#000000 !impo=
+rtant;text-decoration:none;" target=3D"_blank">Unsubscribe</a></p>
+</td>
+</tr>
+<!-- Row 3: advertise -->
+<tr>
+<td align=3D"center" colspan=3D"4" style=3D"border:1px solid #000000;paddin=
+g:12px 16px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-he=
+ight:20px;mso-line-height-rule:exactly;">
+<!-- text in a zero-margin p: Outlook adds the table's 30px top margin abov=
+e bare text in a cell -->
+<p style=3D"margin:0;font-family:Helvetica, Arial, sans-serif;font-size:14p=
+x;line-height:20px;mso-line-height-rule:exactly;"><a href=3D"https://app.al=
+phasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=3D=
+SCbAfXbXFnrNYXyE&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=3D"f=
+ont-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;fon=
+t-weight:bold;color:#000000;color:#000000 !important;text-decoration:none;"=
+ target=3D"_blank">Advertise with AlphaSignal</a></p>
+</td>
+</tr>
+<!-- Row 4: links (Upgrade only in the free email; Pro readers keep three c=
+olumns) -->
+<tr>
+<td align=3D"center" style=3D"border:1px solid #000000;width:25%;padding:12=
+px 8px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:=
+20px;mso-line-height-rule:exactly;" width=3D"25%">
+<!-- text in a zero-margin p: Outlook adds the table's 30px top margin abov=
+e bare text in a cell -->
+<p style=3D"margin:0;font-family:Helvetica, Arial, sans-serif;font-size:14p=
+x;line-height:20px;mso-line-height-rule:exactly;"><a href=3D"https://app.al=
+phasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=3D=
+15xxIpMdHCZLaNJOm&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=3D"=
+font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;fo=
+nt-weight:bold;color:#000000;color:#000000 !important;text-decoration:none;=
+" target=3D"_blank">X</a></p>
+</td>
+<td align=3D"center" style=3D"border:1px solid #000000;width:25%;padding:12=
+px 8px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:=
+20px;mso-line-height-rule:exactly;" width=3D"25%">
+<!-- text in a zero-margin p: Outlook adds the table's 30px top margin abov=
+e bare text in a cell -->
+<p style=3D"margin:0;font-family:Helvetica, Arial, sans-serif;font-size:14p=
+x;line-height:20px;mso-line-height-rule:exactly;"><a href=3D"https://app.al=
+phasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=3D=
+10IUT3kcJWUFDPbTi&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=3D"=
+font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;fo=
+nt-weight:bold;color:#000000;color:#000000 !important;text-decoration:none;=
+" target=3D"_blank">Archive</a></p>
+</td>
+<td align=3D"center" style=3D"border:1px solid #000000;width:25%;padding:12=
+px 8px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:=
+20px;mso-line-height-rule:exactly;" width=3D"25%">
+<!-- text in a zero-margin p: Outlook adds the table's 30px top margin abov=
+e bare text in a cell -->
+<p style=3D"margin:0;font-family:Helvetica, Arial, sans-serif;font-size:14p=
+x;line-height:20px;mso-line-height-rule:exactly;"><a href=3D"https://app.al=
+phasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=3D=
+WkkSoJJyEcDpGEzr&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=3D"f=
+ont-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;fon=
+t-weight:bold;color:#000000;color:#000000 !important;text-decoration:none;"=
+ target=3D"_blank">Sign up</a></p>
+</td>
+<td align=3D"center" style=3D"border:1px solid #000000;width:25%;padding:12=
+px 8px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:=
+20px;mso-line-height-rule:exactly;" width=3D"25%">
+<!-- text in a zero-margin p: Outlook adds the table's 30px top margin abov=
+e bare text in a cell -->
+<p style=3D"margin:0;font-family:Helvetica, Arial, sans-serif;font-size:14p=
+x;line-height:20px;mso-line-height-rule:exactly;"><a href=3D"https://app.al=
+phasignal.ai/c?uid=3DDhS8ajH7NeRZK5Ns&amp;cid=3D824f6d52a43830e3&amp;lid=3D=
+bx8eaiatqcDzwFap&amp;mid=3D38701208-584c-49d0-a5ec-feca93dc5a0d" style=3D"f=
+ont-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;fon=
+t-weight:bold;color:#000000;color:#000000 !important;text-decoration:none;"=
+ target=3D"_blank">Upgrade</a></p>
+</td>
+</tr>
+</table>
+<div style=3D"height:30px;line-height:30px;font-size:0;">=C2=A0</div>
+<!--[if mso]>
+            </td></tr></table>
+            <![endif]-->
+</td>
+</tr>
+</table>
+</body></html>
+------=_Part_1451438_658404090.1796393349349--

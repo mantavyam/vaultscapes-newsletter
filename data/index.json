@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-03T17:00:38Z",
+  "updated_at": "2026-12-04T22:18:36Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "04-12-2026",
+      "iso_date": "2026-12-04",
+      "type": "digest",
+      "subject": "🔧 Microsoft Freehand: 5pts better, 49% cheaper, 200-word prompt",
+      "path": "data/2026/12-December/04-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/04-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/04-12-2026.html",
+      "headlines": [
+        "Microsoft's Freehand Beats Vendor Coding Agents at Half the Cost",
+        "SGLang Runs a 167GB DeepSeek Model on a 16GB Consumer GPU",
+        "IBM's Granite Docling V2 Parses Documents at 95.8% Accuracy on a Single GPU"
+      ]
+    },
     {
       "date": "03-12-2026",
       "iso_date": "2026-12-03",

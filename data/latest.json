@@ -1,104 +1,103 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "03-12-2026",
-  "iso_date": "2026-12-03",
-  "subject": "🤖 OpenAI Dots hits $20 — persistent agents go mainstream",
-  "intro": "AI is going both ways at once. OpenAI is pushing agents out to 100M+ consumers at $20, while Anthropic is pulling Claude in to the most locked-down data centers on earth. One bets on mass distribution. The other bets on trust. Both are right. The real story: persistent agents are no longer a power-user perk. They're becoming the default interface. Everything else is just plumbing.",
-  "read_time": "6 min 4 sec",
+  "date": "04-12-2026",
+  "iso_date": "2026-12-04",
+  "subject": "🔧 Microsoft Freehand: 5pts better, 49% cheaper, 200-word prompt",
+  "intro": "The theme today is less is more . Microsoft's Freehand beats bloated coding agents with a 200-word prompt and one shell. SGLang runs a 167GB model on a 16GB GPU by caching only what's needed. IBM parses entire documents in a single model pass. The industry keeps adding complexity. The breakthroughs keep coming from subtraction. We're watching scaffolding get dismantled in real time.",
+  "read_time": "6 min 19 sec",
   "summary": [
     {
-      "category": "Top News",
-      "headline": "OpenAI Drops Dots Persistent AI Agents to $20 ChatGPT Plus Worldwide",
+      "category": "Top Paper",
+      "headline": "Microsoft's Freehand Beats Vendor Coding Agents at Half the Cost",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Anthropic Brings Claude Inside Corporate Data Centers for the First Time",
+      "headline": "SGLang Runs a 167GB DeepSeek Model on a 16GB Consumer GPU",
       "news_id": "news-2"
     },
     {
-      "category": "Top News",
-      "headline": "Google's Gemini 4 Live Responds in 390ms , Three Times Faster Than Before",
+      "category": "Top Model",
+      "headline": "IBM's Granite Docling V2 Parses Documents at 95.8% Accuracy on a Single GPU",
       "news_id": "news-3"
     }
   ],
   "news": [
     {
       "id": "news-1",
-      "category": "Top News",
-      "headline": "OpenAI Drops Dots Persistent AI Agents to $20 ChatGPT Plus Worldwide",
+      "category": "Top Paper",
+      "headline": "Microsoft's Freehand Beats Vendor Coding Agents at Half the Cost",
       "likes": null,
-      "body": "Dots used to cost $200/month . Now it's on the $20 ChatGPT Plus plan , worldwide. That's the whole story, but here's why it matters. A Dot is an AI agent that keeps running after you close the app. Think of it like a background worker that lives in the cloud, monitors things, and acts on your behalf. You set it up once, it keeps going. Here's what you can actually do with it: You create Dots on desktop. Mobile is for checking status and controlling work already running. No separate API yet, so integration happens through the existing plugin ecosystem.",
+      "body": "Coding agents like Codex and Claude Code come with a lot of baggage. Think thousands of tokens of instructions, 20+ tools pre-loaded, and rigid workflows baked in before the model even sees your task. Microsoft Research asked: what if you just... didn't do that? Meet Freehand . It gives the model one bash shell, a short 200-word prompt, and lets the model manage its own memory by editing a transcript.json file. That's it. No pre-wrapped tools. No fixed workflows. The model decides everything else. The results are hard to ignore across five benchmarks and three frontier models: The catch: weaker models still need the guardrails. Freehand trails first-party harnesses by 5-7 points when paired with smaller models. But with frontier models, less structure means better results. You can try it yourself via the public Freehand repository.",
       "bullets": [
-        "Monitor price changes, delivery updates, or scheduling conflicts automatically",
-        "Log into websites using your password manager (like 1Password) on your behalf",
-        "Complete purchases through ChatGPT Wallet after you approve",
-        "Reach it via ChatGPT, Slack, phone call, or text",
-        "Connect to 10,000+ plugins including Figma, HubSpot, and Atlassian"
+        "5.1 percentage points better accuracy than Codex, Claude Code, and Gemini CLI",
+        "49% cheaper per task ($3.23 vs $6.70)",
+        "44-91% fewer input tokens sent to the model"
       ],
-      "image_url": "https://alphasignal.ai/image/1796302806326-aq6ffs.png",
+      "image_url": "https://alphasignal.ai/image/1796389218745-v9xksq.png",
       "read_more_url": null
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Anthropic Brings Claude Inside Corporate Data Centers for the First Time",
+      "headline": "SGLang Runs a 167GB DeepSeek Model on a 16GB Consumer GPU",
       "likes": null,
-      "body": "Claude has always lived in AWS's cloud. Now it can live in your data center . That's the big news from re:Invent. Here's the problem it solves: banks, defense agencies, and trading firms can't send sensitive data to an outside server. Open-source models already solved this by letting you download and run them yourself. Claude couldn't do that, so it lost those deals. Now it can compete. How it works: you provide the building and power. AWS ships the hardware, installs it, and manages everything. You call Claude using the same Bedrock API you already know. Your prompts and outputs never leave your facility. The privacy guarantee comes from Nitro v7 , a hardware chip that physically blocks AWS and Anthropic staff from reading your data. It's not just a policy, it's enforced in silicon. Bottom line: regulated industries can now use Claude without trusting anyone with their data.",
+      "body": "Your GPU has 16GB. A top model needs 167GB. Normally, that's a hard no. Not anymore. SGLang just shipped Paged Experts , a feature that treats your GPU memory like a smart cache. Hot model pieces stay on the GPU, the rest chills in your system RAM or on an NVMe drive, and only the missing pieces get pulled in when needed. Here's the key insight: these big MoE models (think of them as models with many specialized \"expert\" sub-networks) only activate a tiny slice of experts per token. And consecutive tokens keep reusing the same experts. So a small GPU cache covers most requests, with very few misses. What this unlocks for you: It's already merged. Enable it with one flag: --enable-paged-experts . No accuracy loss, bit-identical outputs.",
       "bullets": [
-        "Models available: Claude Opus, Sonnet, Haiku, and Fable",
-        "Claude Managed Agents also runs on-premises for multi-step automated workflows",
-        "Setup takes 3 to 6 months after your site is ready, pricing is custom per site"
+        "Run a 167GB DeepSeek model on a 16GB GPU at 13 tok/s using an NVMe drive",
+        "Run Qwen3-Next-80B on a 16GB card at 116 tok/s with experts in RAM",
+        "Trade expert slots for longer context or more concurrent requests"
       ],
-      "image_url": "https://alphasignal.ai/image/1796302806406-3i69e1.png",
+      "image_url": "https://alphasignal.ai/image/1796389218977-qojdu7.png",
       "read_more_url": null
     },
     {
       "id": "news-3",
-      "category": "Top News",
-      "headline": "Google's Gemini 4 Live Responds in 390ms, Three Times Faster Than Before",
+      "category": "Top Model",
+      "headline": "IBM's Granite Docling V2 Parses Documents at 95.8% Accuracy on a Single GPU",
       "likes": null,
-      "body": "Voice AI just got a lot less awkward. Google DeepMind dropped Gemini 4 Live , and the headline number is 390ms to first audio , that's 3x faster than before, and right inside the natural pause humans take when talking. Conversations can finally feel like conversations. But speed alone is not the story. You can now tune how hard the model thinks. Simple questions get fast answers. Complex tasks with multiple tool calls get more compute, and the model talks while it works in the background instead of going silent. You can connect it to phone lines, web apps, and video streams today through LiveKit, Agora, or Stream. Try it now in Google AI Studio.",
+      "body": "Parsing PDFs used to mean stitching together three separate tools: one for OCR (reading text from images), one for layout detection, and one for tables. IBM just collapsed all of that into a single model pass. Granite Docling V2 takes a page image and outputs fully structured markup, text, tables, formulas, code, reading order, and bounding boxes, all at once. The 2B model hits 95.8% accuracy at 10 pages per second on a single H100. A lighter 500M version trades 1.8 points of accuracy for nearly double the speed. What you can actually do with this: It is Apache 2.0 licensed and works with Transformers, vLLM, SGLang, and MLX. One caveat: it only accepts document extraction prompts, so you still need a separate model for open-ended questions.",
       "bullets": [
-        "Gemini 4 Live : 390ms response, adjustable reasoning depth, proactive video (speaks when the scene changes), custom voice cloning for Tier 3 API projects",
-        "Gemini 4 Live Translate : translation starts in under 2 seconds (down from 3+), 70+ languages , preserves the speaker's voice, built-in echo cancellation",
-        "2,000+ voices available in AI Studio and the Gemini Live API, usable via a simple API parameter"
+        "Build RAG pipelines that cite exact page regions, not just chunks of text",
+        "Extract only what you need using task prompts like [<table>] or [<formula>]",
+        "Run it locally on Apple Silicon in about 4 GB with 8-bit quantization",
+        "Export to Markdown, HTML, or JSON via docling-core"
       ],
-      "image_url": "https://alphasignal.ai/image/1796302807126-4mfldc.png",
+      "image_url": "https://alphasignal.ai/image/1796389219310-3mzkg8.png",
       "read_more_url": null
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Aalborg's AMShortcut Designs Amorphous Materials 99% Faster in Ten Steps",
+      "headline": "Anthropic Drops a Terraform Provider to Manage Claude Agents Like Infrastructure",
       "stat": null,
-      "url": "https://alphasignal.ai/paper/aalborg-s-amshortcut-designs-amorphous-materials-99-faster-in-ten-steps?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
+      "url": "https://alphasignal.ai/news/anthropic-drops-a-terraform-provider-to-manage-claude-agents-like-infrastructure?utm_source=alphasignal&utm_campaign=824f6d52a43830e3"
     },
     {
       "rank": 2,
-      "headline": "Thinking Machines Lab's Inkling 2 Mini Now Runs Natively on Apple Silicon Macs",
+      "headline": "Google Labs' Pillowfort Turns Hand-Drawn Sketches Into Playable Games",
       "stat": null,
-      "url": "https://alphasignal.ai/model/thinking-machines-lab-s-inkling-2-mini-now-runs-natively-on-apple-silicon-macs?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
+      "url": "https://alphasignal.ai/news/google-labs-pillowfort-turns-hand-drawn-sketches-into-playable-games?utm_source=alphasignal&utm_campaign=824f6d52a43830e3"
     },
     {
       "rank": 3,
-      "headline": "ETH Zurich's Soft Robot Controller Separates Force and Stiffness 29x Better",
+      "headline": "Baidu Open-Sources Unlimited-SVG to Turn Any Photo Into Editable Vector Code",
       "stat": null,
-      "url": "https://alphasignal.ai/paper/eth-zurich-s-soft-robot-controller-separates-force-and-stiffness-29x-better?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
+      "url": "https://alphasignal.ai/repo/baidu-open-sources-unlimited-svg-to-turn-any-photo-into-editable-vector-code?utm_source=alphasignal&utm_campaign=824f6d52a43830e3"
     },
     {
       "rank": 4,
-      "headline": "A Neural Network Reads Blood Pressure From Ultrasound Without Needles",
+      "headline": "Anthropic Brings Claude to Apple Watch Before ChatGPT Gets There",
       "stat": null,
-      "url": "https://alphasignal.ai/paper/a-neural-network-reads-blood-pressure-from-ultrasound-without-needles?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
+      "url": "https://alphasignal.ai/news/anthropic-brings-claude-to-apple-watch-before-chatgpt-gets-there?utm_source=alphasignal&utm_campaign=824f6d52a43830e3"
     },
     {
       "rank": 5,
-      "headline": "Splitting AI Decision Heads Fixes Multi-Expert Routing Without Retraining",
+      "headline": "Thinking Machines' Inkling 2 Mini Beats Qwen on Agent Tasks 1.6x Faster",
       "stat": null,
-      "url": "https://alphasignal.ai/paper/splitting-ai-decision-heads-fixes-multi-expert-routing-without-retraining?utm_source=alphasignal&utm_campaign=54b6f78676b33d3b"
+      "url": "https://alphasignal.ai/news/thinking-machines-inkling-2-mini-beats-qwen-on-agent-tasks-1-6x-faster?utm_source=alphasignal&utm_campaign=824f6d52a43830e3"
     }
   ]
 }
