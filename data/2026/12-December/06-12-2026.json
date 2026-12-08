@@ -1,0 +1,162 @@
+{
+  "version": 2,
+  "type": "article",
+  "date": "06-12-2026",
+  "iso_date": "2026-12-06",
+  "subject": "🛠️ How local coding agents are breaking the 4-bit wall",
+  "kicker": "Sunday Deep Dive",
+  "title": "Three new efficiency playbooks for AI agents running on local LLMs",
+  "author": {
+    "name": "Ben Dickson",
+    "bio": "Ben Dickson is a veteran software engineer and former CTO known as the \"Engineer's Journalist\" for translating technical AI research into practical, production-focused insights. He is a lead contributor to TechCrunch and VentureBeat."
+  },
+  "intro": "Previously, shrinking a local LLM below 4 bits meant settling for single-turn chat. If you wired it into a coding agent that makes 150 tool calls across a live repository, tiny precision errors compounded into loops and broken fixes. Three recent Qwen-based releases tackle that ceiling from completely different angles, from sub-2-bit ternary weights to streaming parameters straight off an NVMe drive.Today we break down how they work, the hardware trade-offs, and which one fits your stack.",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "html": "If you want to run a coding agent locally, the underlying model will need enough memory to inspect and modify a repository and iterate until it passes the tests. Until recently, compressing models broke multi-step reasoning and tool use, making them limited beyond single-turn tasks."
+    },
+    {
+      "kind": "paragraph",
+      "html": "We now have recent Qwen-based models that tackle that bottleneck from different angles: NariQ, Ternary Bonsai 2.5 27B, and Edge0-145B. NariQ and Bonsai 2.5 compress a dense 27B model, while Edge0 is a restructured variant of the larger mixture-of-experts model."
+    },
+    {
+      "kind": "paragraph",
+      "html": "These models offer new strategies for pushing the efficiency-accuracy frontier. For engineering teams, these methods cut memory bandwidth, hardware cost, and latency per solved task on both laptops and servers."
+    },
+    {
+      "kind": "heading",
+      "text": "Why agents broke the old quantization playbook"
+    },
+    {
+      "kind": "paragraph",
+      "html": "Quantization uses smaller-precision primitives to store a model's weights to reduce the memory footprint. At around 4 bits, coding agents hold up. For example, the NVFP4 version of Qwen3.8-27B stays within 1.6 points of full 16-bit precision (BF16) on Terminal-Bench and matches it on DeepSWE."
+    },
+    {
+      "kind": "paragraph",
+      "html": "Below 4 bits, the models start to fail on long-horizon tasks. For example, a 3-bit quantization of Qwen3.8-27B stays within one point of BF16 on AIME math (96.9% vs. 97.7%) but the precision drops significantly on the DeepSWE benchmark."
+    },
+    {
+      "kind": "paragraph",
+      "html": "This drop is caused by compounding error. A DeepSWE task averages 150 tool calls over 50 minutes with a median context of 92,000 tokens. Small token-level mistakes accumulate across turns into bad tool calls, repetitive loops, and derailed fixes."
+    },
+    {
+      "kind": "heading",
+      "text": "NariQ: pushing pure post-training quantization to its limit"
+    },
+    {
+      "kind": "paragraph",
+      "html": "Nari Labs' <a href=\"https://arxiv.org/abs/2611.26157\">NariQ</a> pushes the limits of pure post-training quantization (PTQ) on Qwen3.8-27B. Standard PTQ calibrates on short web text and grades itself on perplexity score, which misses agent behavior."
+    },
+    {
+      "kind": "paragraph",
+      "html": "NariQ makes two changes to the PTQ pipeline:"
+    },
+    {
+      "kind": "list",
+      "ordered": false,
+      "items": [
+        "<b>Agent-aware calibration:</b> Rather than calibrating on web text, NariQ runs on BF16 coding-agent traces. It keeps the error objective strictly to model-written tokens to prevent tool outputs from drowning out the calibration signal. NariQ also mixes coding traces with general prompts to preserve other qualities of the model.",
+        "<b>Sensitivity-based bit allocation:</b> NariQ encodes rotated weights using “trellis codes”: structured schemes that pack values tighter than standard rounding. It also assigns bit widths per layer by estimated error, with a 2-bit floor."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "html": "On Qwen3.8-27B, NariQ matches BF16 within noise at 3.0 bits per weight (10.1 GB) and 2.5 bits (8.4 GB), staying level on DeepSWE (47 and 46 solved tasks vs. 44) and Terminal-Bench 2.1 (102% and 96% of BF16)."
+    },
+    {
+      "kind": "paragraph",
+      "html": "NariQ has its own nari-llama.cpp fork, tuned for Blackwell (SM120) GPUs, which reaches 89 to 112 tokens per second at 4K context on an RTX PRO 6000."
+    },
+    {
+      "kind": "heading",
+      "text": "Ternary Bonsai 2.5 27B"
+    },
+    {
+      "kind": "paragraph",
+      "html": "PrismML's <a href=\"https://prismml.com/news/bonsai-2-5-27b\">Ternary Bonsai 2.5 27B</a> compresses Qwen3.8-27B into ternary weights (-1, 0, and +1) at 1.76 bits per weight, shrinking the 53.8 GB FP16 checkpoint to 5.93 GB."
+    },
+    {
+      "kind": "paragraph",
+      "html": "The previous Bonsai 2 model collapsed on long workflows due to looping and unnecessary reasoning. Bonsai 2.5 applies a weight-optimization pipeline to recover multi-step tool execution."
+    },
+    {
+      "kind": "paragraph",
+      "html": "On PrismML's benchmarks, DeepSWE jumps from 0.0% on Bonsai 2 to 27.0% (~90% of FP16's 30.1%), and SWE-bench Verified rises from 60.8% to 75.6%. Tool calling across five suites matches full precision (77.2 vs. 77.7), though Terminal-Bench 2.1 trails FP16 by 10.7 points."
+    },
+    {
+      "kind": "paragraph",
+      "html": "Bonsai 2.5 adds a built-in Multi-Token Prediction (MTP) draft head for speculative decoding, lifting decode speed from 111 to 204 tokens per second on RTX 4090 GPUs."
+    },
+    {
+      "kind": "heading",
+      "text": "Edge0-145B: changing the board with architecture and memory co-design"
+    },
+    {
+      "kind": "paragraph",
+      "html": "<a href=\"https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer\">Edge0-145B</a> is a rebuilt version of the Qwen3.8-Flash-Next sparse mixture-of-experts (MoE) model that has been post-trained at 4 bits. It runs at 91.7 tokens per second during agent decode (69.9 for chat) on a single RTX 4090."
+    },
+    {
+      "kind": "paragraph",
+      "html": "The decode phase has a memory-bandwidth bottleneck. Local token generation speed depends on how many active bytes of weights stream out of GPU memory per token, rather than total parameter count."
+    },
+    {
+      "kind": "paragraph",
+      "html": "Edge0 exploits that constraint with two levers:"
+    },
+    {
+      "kind": "list",
+      "ordered": false,
+      "items": [
+        "<b>Latent MoE:</b> Edge0 replaces routed experts across all layers with 512 smaller experts per layer. Each token activates 10 experts (around 10.12 billion active parameters).",
+        "<b>Tiered memory:</b> Instead of cramming 145B parameters into VRAM, the Edge0 reads a 51.2 GB n-gram embedding table from an NVMe SSD, splits hot and warm experts across GPU VRAM and system RAM, and adds a 1.26B MTP draft head."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "html": "At 3 to 4 bits (Q3_K or NVFP4), 10.12B active parameters stream roughly 4 to 5 GB per token, on par with Bonsai 2.5's ~5.9 GB dense inference while holding five times the total parameter capacity."
+    },
+    {
+      "kind": "image",
+      "src": "https://alphasignal.ai/image/1796566244112-hi5zdd.png",
+      "alt": "alpha_signal_image_1"
+    },
+    {
+      "kind": "paragraph",
+      "html": "On Edge0's evaluations, it beats Qwen3.8-Flash-Next on DeepSWE and Terminal-Bench 2.1. It trails slightly on general knowledge benchmarks like GPQA-Diamond. Streaming offloaded experts over host RAM and PCIe explains why its 4090 speed lands at half of Bonsai 2.5's VRAM-resident pace."
+    },
+    {
+      "kind": "paragraph",
+      "html": "You’ll still need 106.3 GB of space on a local NVMe drive, 23.1 GiB of VRAM, and 31.3 GiB of system RAM. Edge0 also doesn’t have official Ollama or llama.cpp support yet. And its Community Model License 1.0 permits personal and internal business use while requiring a separate commercial license for hosted model services or bundled assistants."
+    },
+    {
+      "kind": "heading",
+      "text": "Implications for AI engineers and practitioners"
+    },
+    {
+      "kind": "image",
+      "src": "https://alphasignal.ai/image/1796566301056-ffshgb.png",
+      "alt": "alpha_signal_image_2"
+    },
+    {
+      "kind": "paragraph",
+      "html": "Three decisions stand out for teams shipping local or private agents today:"
+    },
+    {
+      "kind": "list",
+      "ordered": false,
+      "items": [
+        "<b>Match compression to your hardware ceiling:</b> Use sub-2-bit ternary models like Bonsai 2.5 for 8 to 12 GB memory limits. Choose NariQ on 12 to 16 GB cards. Choose sparse, tiered models like Edge0-145B on beefy workstations that require coding accuracy.",
+        "<b>Evaluate inside your own agent harness:</b> Vendor scores shift sharply across scaffolds. Because launch figures remain vendor-reported, benchmark models directly on your own repositories and tool loops before making a final choice."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "html": "Looking ahead, base architectures, quantization formats, speculative draft heads, and inference kernels are converging into vertically co-designed stacks."
+    },
+    {
+      "kind": "paragraph",
+      "html": "Shrinking weights also solves only half the memory equation for long-horizon agents. Once a session passes 100,000 tokens, the VRAM that the KV cache consumes starts to become prohibitively large. Quantization techniques for KV cache and activations can be the next efficiency unlock for on-device AI."
+    }
+  ]
+}

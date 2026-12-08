@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-04T22:18:36Z",
+  "updated_at": "2026-12-08T03:58:35Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "07-12-2026",
+      "iso_date": "2026-12-07",
+      "type": "digest",
+      "subject": "35B model fits $300 GPU — the AI stack is collapsing fast",
+      "path": "data/2026/12-December/07-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/07-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/07-12-2026.html",
+      "headlines": [
+        "USC's Rosenbloom Turns Decades-Old AI Disputes Into Reusable Analytical Tools",
+        "ISTA's DASLab Squeezes Qwen4-35B Into 15 GB Running on a $300 GPU",
+        "Figma's MCP Server Gives Coding Agents Direct Access to Your Design System"
+      ]
+    },
+    {
+      "date": "06-12-2026",
+      "iso_date": "2026-12-06",
+      "type": "article",
+      "subject": "🛠️ How local coding agents are breaking the 4-bit wall",
+      "path": "data/2026/12-December/06-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/06-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/06-12-2026.html",
+      "headlines": [
+        "Why agents broke the old quantization playbook",
+        "NariQ: pushing pure post-training quantization to its limit",
+        "Ternary Bonsai 2.5 27B",
+        "Edge0-145B: changing the board with architecture and memory co-design",
+        "Implications for AI engineers and practitioners"
+      ],
+      "title": "Three new efficiency playbooks for AI agents running on local LLMs",
+      "kicker": "Sunday Deep Dive"
+    },
     {
       "date": "04-12-2026",
       "iso_date": "2026-12-04",
