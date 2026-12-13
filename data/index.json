@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-08T03:58:35Z",
+  "updated_at": "2026-12-13T17:12:17Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "13-12-2026",
+      "iso_date": "2026-12-13",
+      "type": "article",
+      "subject": "🔍 Inside Qwen4-35B: Four Tricks Powering Local AI Agents",
+      "path": "data/2026/12-December/13-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/13-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/13-12-2026.html",
+      "headlines": [
+        "What does Qwen4-35B do",
+        "The four techniques that make Qwen4-35B so efficient",
+        "Getting started locally and practical takeaways"
+      ],
+      "title": "How Qwen4-35B brings cloud-grade intelligence to your device",
+      "kicker": "Sunday Deep Dive"
+    },
+    {
+      "date": "11-12-2026",
+      "iso_date": "2026-12-11",
+      "type": "digest",
+      "subject": "Claude Duet launches globally in 150+ countries — no waitlist, 6,000+ tools",
+      "path": "data/2026/12-December/11-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/11-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/11-12-2026.html",
+      "headlines": [
+        "Anthropic ships Claude Duet, a proactive agent that handles email and calendar tasks unprompted",
+        "Qwen releases a model that outputs images, video, and audio as editable code",
+        "Anthropic launches a unified changelog for Claude apps, Code, and platform"
+      ]
+    },
+    {
+      "date": "10-12-2026",
+      "iso_date": "2026-12-10",
+      "type": "digest",
+      "subject": "OpenAI + Mazda: 16 AI agents cut CX-5 drag 9% in hours",
+      "path": "data/2026/12-December/10-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/10-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/10-12-2026.html",
+      "headlines": [
+        "OpenAI publishes full report on energy, water, and emissions per ChatGPT query",
+        "Anthropic launches Explore, a public gallery for sharing Claude artifacts",
+        "OpenAI and Mazda use AI agents to cut car drag with under 1% prediction error"
+      ]
+    },
     {
       "date": "07-12-2026",
       "iso_date": "2026-12-07",

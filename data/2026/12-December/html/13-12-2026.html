@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlphaSignal (cleaned)</title>
+<style>body{margin:0 auto;max-width:640px;font-family:Helvetica,Arial,sans-serif;background:#fff;color:#222}table{width:100%}</style>
+</head><body>
+<!-- section: intro -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="max-width:600px;margin:auto;border:1px solid #000;background-color:#000000;margin-bottom:30px;" width="100%">
+<tr>
+<td style="padding:20px;">
+<!-- Logo -->
+
+<!-- White Divider Under Logo -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin:0 0 20px 0;" width="100%">
+<tr>
+<td style="border-top:1px solid #FFFFFF;"></td>
+</tr>
+</table>
+<!-- Greeting -->
+<p style="font-family:Helvetica, Arial, sans-serif;font-size:16px;line-height:24px;
+                font-weight:bold;color:#ffffff;margin:0 0 10px 0;">
+        Hey Vaultscapes,
+      </p>
+<!-- Intro Text -->
+<p style="font-family:Helvetica, Arial, sans-serif;font-size:15px;line-height:22px;
+                color:#ffffff;margin:0;"> 
+The recently released Qwen4-35B-A3B is further sign that local AI has moved past toy demos. It can handle 12-hour coding loops, vision tasks, and 1-million-token contexts on your workstation.
+<br/><br/>
+The model comes with a few quirks and catches but clearly punches above its weights and can do things that, until a year ago, required cloud-grade frontier models.
+<br/><br/>
+Today we break down how Alibaba packed so much intelligence into a local model, and what it takes to run it.
+
+
+    </p></td>
+</tr>
+</table>
+<!-- section: author -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="max-width:600px;margin:auto;border:1px solid #000000;
+              background-color:#ffffff;padding:15px 20px 20px 20px;margin-bottom:30px;" width="100%">
+<tr>
+<!-- Profile Image -->
+<td style="padding-right:12px;" valign="top" width="70">
+<img alt="Author photo" height="60" src="https://alphasignal.ai/image/uploads/1797181308510-9d597dabb94332a9.jpg" style="display:block;border:1px solid #000000;outline:none;text-decoration:none;" width="60"/>
+</td>
+<!-- Text Content -->
+<td style="font-family:system-ui, Helvetica, Arial, sans-serif;color:#000000;" valign="middle">
+<div style="font-size:15px;font-weight:700;line-height:20px;margin:0 0 3px 0;padding:0;">
+        Today's Author
+      </div>
+<div style="font-size:15px;line-height:20px;margin:0;padding:0;">
+        
+   Ben Dickson is a veteran software engineer and former CTO known as the "Engineer's Journalist" for translating technical AI research into practical, production-focused insights. He is a lead contributor to TechCrunch and VentureBeat.
+      
+      </div>
+</td>
+</tr>
+</table>
+<!-- section: article -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="max-width:600px;margin:auto;border:1px solid #6B6B6B;background-color:#ffffff;padding:15px 20px 20px 20px;margin-bottom:30px;" width="100%">
+<!-- Section Title -->
+<tr>
+<td style="font-family:system-ui, sans-serif;font-size:16px;line-height:22px;font-weight:bold;
+               color:#000000 !important;mso-color-alt:windowtext;mso-style-textfill-fill-color:#000000;
+               padding:0 0 10px 0;">
+      Sunday Deep Dive
+    </td>
+</tr>
+<!-- Divider -->
+<tr>
+<td style="padding:0 0 10px 0;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+<tr><td style="border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<!-- Headline -->
+<tr>
+<td class="h1" style="font-family:Helvetica, sans-serif;font-size:17px;line-height:22px;font-weight:bold;
+             color:#000000 !important;mso-color-alt:windowtext;
+             mso-style-textfill-fill-color:#000000;
+             padding:0 0 5px 0;">
+<span style="color:#000000 !important;text-decoration:none;">
+      How Qwen4-35B brings cloud-grade intelligence to your device
+    </span>
+</td>
+</tr>
+<!-- Body Text -->
+<tr>
+<td style="font-family:Helvetica, sans-serif;font-size:15px;line-height:22px;font-weight:normal;
+               color:#000000 !important;mso-color-alt:windowtext;mso-style-textfill-fill-color:#000000;
+               padding:0;">
+<div style="margin-top:0;">
+<p>Alibaba’s Qwen3.8-27B was a huge success for on-device AI. And <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=45b8ef11d79799bd&amp;lid=1gTWTETkv1JEBRz7i&amp;mid=443c0083-2d46-4825-b618-19d52f8d791d">Qwen4-35B-A3B</a>, its recent successor and the first open-weight model in the Qwen4 lineup, did not disappoint.</p>
+<p>With multimodal input support and a native 1-million-token context window, the model easily punches above its weight. The model comes with a few quirks (and some extra memory requirements), but it performs well on agentic tasks and can be the next powerhouse for local AI.</p>
+<p>For developers, they now have the option to locally run coding, vision, and long-context agent workflows that required paid cloud APIs a year ago.</p>
+<p>And a look under the hood tells us how the Qwen team managed to pack so much in such a small model.</p>
+<p><b>What does Qwen4-35B do</b></p>
+<p>According to <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=45b8ef11d79799bd&amp;lid=qEyGAV03SSIZfryO&amp;mid=443c0083-2d46-4825-b618-19d52f8d791d">Artificial Analysis</a>, Qwen4-35B leads open-weight models in the 4B to 40B parameter class, with an Intelligence Index score of 25.</p>
+<img alt="alpha_signal_image_1" border="0" src="https://alphasignal.ai/image/uploads/1797180423899-740b5752f5b464f0.jpg" style="display:block;width:100%;max-width:560px;height:auto;" width="560"/>
+<p>Independent benchmarks and community tests show sharp gains over previous local models:</p>
+<ul>
+<li><b>Agentic coding:</b> It beats the dense Qwen3.8-27B on coding and (DeepSWE v1.1 and Terminal-Bench 4.1).</li>
+<li><b>Matching larger models:</b> On the Artificial Analysis Intelligence Index, it sits one point behind Mistral Large 4 with 1.05 trillion total parameters (52 billion active).</li>
+<li><b>Lower hallucination:</b> In a <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=45b8ef11d79799bd&amp;lid=1w5L2ag5vAGj7HEvl&amp;mid=443c0083-2d46-4825-b618-19d52f8d791d">300-question community test</a>, Qwen4-35B-A3B had 1.3% confident wrong answers in comparison to 8.7% on Qwen3.8-27B, and its overall accuracy rose from 85% to 96%.</li>
+</ul>
+<p>Public benchmark results can often be misleading, but developer experiments show how these numbers hold up in practice:</p>
+<ul>
+<li><b>12-hour game build:</b> A developer <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=45b8ef11d79799bd&amp;lid=1vF1RCbyNFRatwgvZ&amp;mid=443c0083-2d46-4825-b618-19d52f8d791d">ran Qwen4 inside Pi Coder</a> for 12 hours across 3,191 calls and 5.07 million output tokens to build a 3D city-driving browser game from scratch.</li>
+<li><b>Offline resourcefulness:</b> Inside a sandboxed Hermes deployment, Qwen4 <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=45b8ef11d79799bd&amp;lid=SqkMyuRvw0VxdD6I&amp;mid=443c0083-2d46-4825-b618-19d52f8d791d">built its own container isolation and routing setup</a>.</li>
+<li><b>Zero-shot demos and RL fine-tuning:</b> <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=45b8ef11d79799bd&amp;lid=1r1movrO61MI9sMTD&amp;mid=443c0083-2d46-4825-b618-19d52f8d791d">Hugging Face</a> paired Qwen4 with Pi Coder to zero-shot build HTML demos and explainer animations, and fine-tuned through reinforcement learning for cyber-defense alert triage.</li>
+</ul>
+<p>The model comes with some tradeoffs that are worth mentioning. On high reasoning effort, Qwen4 averages 205,000 output tokens per task on the Artificial Intelligence Index. (Community testers also confirmed the model’s verbosity.)</p>
+<p>Verbosity doesn’t increase the costs of inference when you’re running models locally, but it can make it slower.</p>
+<p><b>The four techniques that make Qwen4-35B so efficient</b></p>
+<p>What makes Qwen4-35B-A3 very interesting is how the Alibaba team managed to make it so powerful while also keeping it small and compute-efficient. Four architectural choices target the two bottlenecks of local inference: memory capacity and memory bandwidth.</p>
+<img alt="alpha_signal_image_2" border="0" src="https://alphasignal.ai/image/uploads/1797180465471-2f3eba466f667f0f.png" style="display:block;width:100%;max-width:560px;height:auto;" width="560"/>
+<p>First, it is worth noting that the 35B figure is a bit misleading. The model has, in fact, around 57 billion parameters, including a 20B per-layer n-gram embedding (PLE) and an optional 2B multi-token prediction (MTP) module.</p>
+<ul>
+<li><b>PLE:</b> Normally, expanding the knowledge of a language model requires enlarging its main layers, which increases VRAM requirements and slows inference. PLE adds 20.5 billion parameters of knowledge without changing the main 35B network. It stores 10 million hashed two-word and three-word n-grams and sits at the second layer of the model. Each token reads 16 tiny rows instead of doing matrix multiplication across 20 billion weights. Because it is fast and sparse, the PLE can be hosted in RAM or on an NVMe SSD and does not require GPU memory.</li>
+<li><b>3:1 hybrid attention:</b> In classic attention, every new token must attend to all the previous tokens, exploding the KV cache memory requirements as the sequence grows. To keep memory reasonable in long-context tasks, Qwen4 combines three Gated DeltaNet linear-attention layers and one Qwen Sparse Attention (QSA) layer across 40 layers. The DeltaNet layers compress context history into a fixed-size state. The 10 QSA layers maintain a KV cache and use a small indexer to select the most relevant 2,048 tokens to attend to. In vLLM, a 1-million-token context takes 8 GiB of memory instead of 80 GiB under full-precision attention.</li>
+<li><b>Sparse MoE and four residual streams:</b> Each layer activates eight of 256 routed experts and one shared expert, which activates 3 billion parameters for each token. Qwen4-35B also uses four parallel residual streams that are merged by learned gates before each block. This gives the model 4× inter-layer working memory while keeping the compute cost of attention and MoE the same as a single-stream model.</li>
+<li><b>Built-in multi-token prediction (MTP):</b> Qwen4 supports speculative decoding with an optional 1-layer, 2-billion-parameter drafting head that can predict two to three tokens ahead for single-pass verification.</li>
+</ul>
+<p><b>Getting started locally and practical takeaways</b></p>
+<p>Alibaba released Qwen4-35B-A3B under the permissive Apache 2.0 license. The weights weights are available in BF16 (114 GB) and FP8 (60.2 GB). There are also quantized versions at 21-37GB of memory.</p>
+<img alt="alpha_signal_image_3" border="0" src="https://alphasignal.ai/image/uploads/1797180364703-16f287af13c4aff6.png" style="display:block;width:100%;max-width:560px;height:auto;" width="560"/>
+<p>One configuration detail saves time in production: The model defaults to “high” with “preserve_thinking” enabled. Lowering it to low in multi-turn agent loops can backfire: Alibaba warns that shallow analysis causes failures and retries that increase total latency and token usage. Reserve xhigh for complex problems to limit verbosity.</p>
+<p>After testing Qwen4-35B-A3B on a 48 GB MacBook Pro, <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=45b8ef11d79799bd&amp;lid=1cKoLKeF4U3rFtSsp&amp;mid=443c0083-2d46-4825-b618-19d52f8d791d">Flavio Copes</a> called it the first local model worth keeping installed for daily work rather than deleting after benchmarks. A year ago, running locally meant accepting clear intelligence compromises. Today, Qwen4-35B-A3B puts last year’s cloud-grade coding, vision, and multi-hour agent workflows directly on a desk at zero marginal token cost.</p>
+</div>
+</td>
+</tr>
+</table>
+</body></html>

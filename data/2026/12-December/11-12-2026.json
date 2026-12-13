@@ -1,0 +1,105 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "11-12-2026",
+  "iso_date": "2026-12-11",
+  "subject": "Claude Duet launches globally in 150+ countries — no waitlist, 6,000+ tools",
+  "intro": "AI is quietly crossing a threshold: from tools you prompt to agents that just go. Claude Duet going fully live in 150+ countries today is the clearest signal yet. Meanwhile Qwen-SVG flips the entire multimodal stack on its head, making media readable and editable as plain code . Two very different bets on what AI output should look like. The common thread? Transparency and control are becoming the new moat.",
+  "read_time": "5 min 30 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "Anthropic ships Claude Duet, a proactive agent that handles email and calendar tasks unprompted",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Qwen releases a model that outputs images, video, and audio as editable code",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "Anthropic launches a unified changelog for Claude apps, Code, and platform",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "Anthropic ships Claude Duet, a proactive agent that handles email and calendar tasks unprompted",
+      "likes": null,
+      "body": "Claude Duet just went from waitlist-only to fully live in 150+ countries , no waitlist needed. If you have a Pro, Max, Ultra, or Team plan, you can use it right now on iOS, Android, Mac, and web. So what actually is it? Think of it as an AI that watches your email, calendar, and documents in the background and starts handling tasks before you even ask. It runs on its own cloud computer with its own browser, so it can actually do the work, not just suggest it. It connects to 6,000+ tools including Gmail, Slack, Stripe, and Shopify. Enterprise plans can request private beta access through Anthropic's sales team.",
+      "bullets": [
+        "It now asks for permission about a third less often for routine tasks like email and calendar work",
+        "You can tell it once which steps it can take solo, and it remembers",
+        "It still asks before payments, deletions, or anything risky",
+        "You can jump in and take over its browser mid-task",
+        "You can kick off a Claude Code session directly from it"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1796994004597-0bb690d643d9e2ad.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=jvHQ8UmpcdVCQDxP&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Qwen releases a model that outputs images, video, and audio as editable code",
+      "likes": null,
+      "body": "Most AI models treat images, video, and audio as black boxes. They compress everything into hidden number clouds that you can't read, edit, or reason about. Qwen-SVG flips that entirely. The idea: represent everything as plain code. Images become SVG paths. Motion becomes CSS keyframes. Text becomes text elements. And now, audio too. CodeAudio is the new piece. Sound gets sliced into short windows and stored as cosine numbers right inside the SVG file. A JavaScript decoder rebuilds the audio in the browser. 107 lines of code reconstruct 73,168 audio samples in one example. What this means for you: one SVG file holds a full scene with: The demo is a tea scene with appearance, motion, subtitles and voice all packed into a single SVG that plays in a browser. You can open it, read it, and edit it directly. Code is on GitHub at QwenLM/Qwen-SVG.",
+      "bullets": [
+        "Visuals as editable paths",
+        "Animation as keyframes",
+        "Subtitles as text elements",
+        "Audio as readable cosine code , decoded live in the browser"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1796994004215-25f4808f4d1a5502.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=jJqGzS8DDYBeuRmD&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "Anthropic launches a unified changelog for Claude apps, Code, and platform",
+      "likes": null,
+      "body": "Anthropic just launched a public changelog for Claude , and honestly it's something that should have existed a while ago. Before this, keeping track of what changed across Claude's products meant digging through blog posts, tweets, and random release notes scattered everywhere. Now it's all in one place. Here's what the changelog covers: You can filter by product so you only see what's relevant to you. There's also a launch stage filter , so you can separate stable releases from experimental ones. The big practical win: you can subscribe via RSS , meaning your feed reader pings you the moment something ships. No more finding out about a new API feature three weeks late.",
+      "bullets": [
+        "Claude apps (the consumer-facing chat products)",
+        "Claude Code (the AI coding tool you run in your terminal)",
+        "The Claude Platform (the API you build on top of)"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1796994003564-e03a4fdb35dd100f.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=1uJbJDX1GQWrk0VOa&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Open-source tool turns one character sheet into a 47-part Live2D rig instantly",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=6ROSjcfHg73GEMWC&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    },
+    {
+      "rank": 2,
+      "headline": "Vidu releases open-source real-time video model with avatar and audio-to-video support",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=1BNSUnjbVJHED8q6K&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    },
+    {
+      "rank": 3,
+      "headline": "Nanbeige releases a new 3B open-source language model with agent support",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=1gNBMW1v50EjDZH7W&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    },
+    {
+      "rank": 4,
+      "headline": "New benchmark reveals LLMs are more sycophantic in non-English languages",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=907hKYGf7PwtPbkH&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    },
+    {
+      "rank": 5,
+      "headline": "Qwen4 35B cybersecurity model ships quantized GGUF builds for red-team research",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7943ce78e4405212&lid=1fHnBwKpZJBZ3mwb2&mid=53a05505-6f72-4ff4-96cb-e6e09b8f6a77"
+    }
+  ]
+}

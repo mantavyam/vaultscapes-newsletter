@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "10-12-2026",
+  "iso_date": "2026-12-10",
+  "subject": "OpenAI + Mazda: 16 AI agents cut CX-5 drag 9% in hours",
+  "intro": "OpenAI had a big day yesterday. They published real energy numbers for ChatGPT queries and showed AI agents redesigning Mazda cars. One story is about defending AI's reputation, the other is about earning it. The pattern is clear: we are moving from \"AI as chatbot\" to \"AI as engineer.\" Agents running simulations, screening 1,200 designs in four hours. That is not a demo, that is a workflow. Transparency and capability, dropping on the same day. Intentional? We think so.",
+  "read_time": "5 min 42 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "OpenAI publishes full report on energy, water , and emissions per ChatGPT query",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Anthropic launches Explore , a public gallery for sharing Claude artifacts",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "OpenAI and Mazda use AI agents to cut car drag with under 1% prediction error",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "OpenAI publishes full report on energy, water, and emissions per ChatGPT query",
+      "likes": null,
+      "body": "Everyone keeps asking: does AI actually guzzle water and power? OpenAI just published real numbers, and they are smaller than you probably think. A typical ChatGPT or Codex query uses: The catch? Heavy tasks like long coding sessions push the average to 2.9 watt-hours , nearly nine times higher. Power users doing complex work drive most of the cost. The good news: software improvements cut energy per query by 27% and water by 49% in just four months, even as queries got longer. Worth noting: the report excludes model training, API traffic, and chip manufacturing, so it is a partial picture, not the full story.",
+      "bullets": [
+        "0.33 watt-hours of electricity at the median, roughly the same as leaving an LED bulb on for one second",
+        "0.002 mL of water onsite for cooling, about the size of a sesame seed",
+        "0.15 grams of CO2 at the median"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1796907608436-97a758c24c6812e7.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=u9MCMzczQi93rYhS&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Anthropic launches Explore, a public gallery for sharing Claude artifacts",
+      "likes": null,
+      "body": "Claude just shipped Explore , a new page that turns your team's one-off AI creations into a shared library anyone can browse and copy. Here's the problem it solves: when someone builds a useful tool with Claude, it dies in their chat history. Nobody else finds it. Explore fixes that. Artifacts are the mini-apps, dashboards, and docs Claude generates for you. Now your whole org can discover them in one place. Key things to know: There's also a public page anyone can browse without logging in, not available in the EU or UK. Currently in beta on web and desktop.",
+      "bullets": [
+        "You opt in by checking \"Show on Explore\" when publishing. Nothing surfaces without your permission.",
+        "Anyone can open a copy and remix it in a new chat, without touching the original.",
+        "Admins can pin the most useful artifacts to the top, great for onboarding.",
+        "Team plans get it on by default. Enterprise admins must enable it manually."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1796907607119-c0e3e5971bbf6e2a.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=167wkHHqLw47EkQQI&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "OpenAI and Mazda use AI agents to cut car drag with under 1% prediction error",
+      "likes": null,
+      "body": "OpenAI just showed what happens when you point GPT-6 Astra inside Codex at a real engineering problem: designing a faster, safer car. Here is the setup. Mazda's engineers normally spend weeks running simulations to test one shape. Astra can now do that loop on its own, using the exact same tools Mazda already uses, like NX, HyperMesh, and OpenFOAM. The results so far: The catch? A better nose sent airflow around the sides and made rear drag worse. The whole car matters, not just one part. Engineers still review every output before anything moves forward.",
+      "bullets": [
+        "A crash can (the part behind your bumper that crumples in a collision) that absorbed nearly twice the energy of the original, at lower weight",
+        "16 agents working in parallel on a Mazda CX-5, sharing findings like a team, cutting predicted whole-car drag by 9.3%",
+        "A surrogate model that predicted drag with under 1% error and screened 1,200 design ideas in four hours"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1796907608143-c0641ff3cc22c94d.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=mslZqXpUEi9raRH0&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Vidu opens S3, a real-time avatar and video editing model on Hugging Face",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=kNg6dRd5ESfezE7m&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    },
+    {
+      "rank": 2,
+      "headline": "Scrolltide releases a free Claude skill that builds scroll-animated landing pages from real source code",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=1D13XKAOGiutevibs&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    },
+    {
+      "rank": 3,
+      "headline": "Meta releases a single foundation model trained on five types of brain scans",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=9t9cI0qtbqWKMCCq&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    },
+    {
+      "rank": 4,
+      "headline": "mradermacher releases uncensored 4B reasoning model as quantized GGUF",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=14u6HnJUBQWZjgBpZ&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    },
+    {
+      "rank": 5,
+      "headline": "New blood test model predicts biological age with 88% accuracy across 11 diseases",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8ea3d35832660e74&lid=1AdyNGudGJA99beuJ&mid=d32045bd-676e-4fb1-a896-5fd9e2b494ec"
+    }
+  ]
+}
