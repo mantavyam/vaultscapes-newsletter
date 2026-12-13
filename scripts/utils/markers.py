@@ -6,7 +6,7 @@ layouts — or used outside the cleaner/parser — stays here.
 """
 
 # Sender identity
-SENDER_ADDRESS = "news@alphasignal.ai"
+SENDER_ADDRESS = "briefing@alphasignal.ai"
 
 # Long-form article sends carry a kicker ending in this phrase — observed as
 # "Sunday Deep Dive" and "Technical Deep Dive". Matched on the suffix so a new
