@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "14-12-2026",
+  "iso_date": "2026-12-14",
+  "subject": "🚀 OpenAI GPT-6.3 Astra: 3x usage, 24hr tasks, 10x cheaper",
+  "intro": "The frontier is moving fast, but so is the floor. OpenAI just shipped GPT-6.3 Astra (a month after 6.2 disappointed everyone), while Unsloth quietly made 35B model training possible on a gaming GPU. One story is about the ceiling going up. The other is about the floor coming down. Both matter equally. That's the real trend.",
+  "read_time": "5 min 34 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "OpenAI ships GPT-6.3 Astra with 3x more usage and end-to-end build capability",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Thinking Machines releases open base model to study how AI character is trained",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "Unsloth lets you train your own LLM locally on just 8GB of VRAM",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "OpenAI ships GPT-6.3 Astra with 3x more usage and end-to-end build capability",
+      "likes": null,
+      "body": "OpenAI just dropped GPT-6.3 Astra , and the headline is simple: it can now take a project from zero to finished, on its own. The two big new things you actually care about: On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task. It also runs 25% faster than its predecessor in standard and fast API modes. Plus, Pro, and Business users get 3x more usage at the same price. Access it today via ChatGPT or as gpt-6.3-astra in the API.",
+      "bullets": [
+        "Native audio and video -- the model now sees motion and hears sound directly, instead of relying on transcripts or still frames. Think: feed it a video, get real analysis of what actually happened.",
+        "Persistent mode in Codex and the Responses API -- the model can grind on a single hard task for over 24 hours without stopping, beyond the previous max effort setting.",
+        "Better coding: it now follows your project's existing style instead of rewriting everything its own way, and fixes broken tests itself."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797253228862-2b6f8ecb7b5e0e1d.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=fr4FfHF8CPxVqrkP&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Thinking Machines releases open base model to study how AI character is trained",
+      "likes": null,
+      "body": "Think of a finished AI assistant like a cake. You usually only see the final product. Thinking Machines just handed you the raw batter. They released Inkling 2 Mini Base , the exact checkpoint their Inkling 2 Mini assistant was built on, before any assistant training happened. No chat persona, no safety guardrails, no built-in behavior. Just a clean, capable model you can shape yourself. Here is what makes it useful to work with: Important heads-up: this model has no safety training, so do not ship it directly to users without adding your own alignment layer first.",
+      "bullets": [
+        "It is a 26.4B parameter model but only activates 3.4B per token, keeping it cheap to run",
+        "You can test your own fine-tuning recipes, alignment methods, and training approaches from a clean starting point",
+        "Build custom personas or non-assistant characters without fighting existing behavior",
+        "Available on Hugging Face under Apache 2.0 , with a one-line vLLM serve command to get started"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797253228451-e5728f0c2debf0e2.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=dVqWMB0wQDlmB0EH&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "Unsloth lets you train your own LLM locally on just 8GB of VRAM",
+      "likes": null,
+      "body": "Training big AI models used to mean renting expensive cloud GPUs. Unsloth just changed that. Unsloth now lets you fine-tune GGUF models (compressed AI models that run efficiently on consumer hardware) directly on your local machine. The big deal: Qwen4-35B-A3B , a 35-billion-parameter model, now fits inside just 8GB of VRAM with at least 32GB of system RAM. How? Unsloth automatically spills model layers that don't fit in your GPU into RAM, then onto your SSD. You get one setting to handle it all: This opens up local fine-tuning to anyone with a gaming PC. No cloud bill, no data leaving your machine.",
+      "bullets": [
+        "Set offload_layers=\"auto\" and Unsloth figures out the best memory split for your hardware",
+        "Supports Qwen4, DeepSeek, and Inkling from 1-bit to BF16 precision",
+        "Runs on NVIDIA, AMD, and CPU",
+        "Free Kaggle notebooks available if you have no local GPU"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797253229400-a0ce9d2a35538ebd.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=mx7Ji5dmx5WwLFlR&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Google uses AI agents to crack a 20-year-old math problem, verified in Lean 4",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=kbMc7y4SQq3isi55&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    },
+    {
+      "rank": 2,
+      "headline": "Curated list of open-weight uncensored models built for penetration testing and red teams",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=1pcNM5ORLxuuQJ9ub&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    },
+    {
+      "rank": 3,
+      "headline": "Cohere releases tiny 450M open-weight speech model beating its own larger predecessor",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=NJkQ5O8SsNrFRoPp&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    },
+    {
+      "rank": 4,
+      "headline": "NoKeep Labs ships uncensored Qwen4 35B GGUF with steadier tool calls and multilingual fixes",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=VTP9PnxGHzRCQzDz&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    },
+    {
+      "rank": 5,
+      "headline": "New framework tracks full 3D human motion using just a phone camera and six body sensors",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=1fJEtSRPtLpvmUlrr&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    }
+  ]
+}

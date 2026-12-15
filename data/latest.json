@@ -1,127 +1,104 @@
 {
   "version": 2,
-  "type": "article",
-  "date": "13-12-2026",
-  "iso_date": "2026-12-13",
-  "subject": "🔍 Inside Qwen4-35B: Four Tricks Powering Local AI Agents",
-  "kicker": "Sunday Deep Dive",
-  "title": "How Qwen4-35B brings cloud-grade intelligence to your device",
-  "author": {
-    "name": "Ben Dickson",
-    "bio": "Ben Dickson is a veteran software engineer and former CTO known as the \"Engineer's Journalist\" for translating technical AI research into practical, production-focused insights. He is a lead contributor to TechCrunch and VentureBeat."
-  },
-  "intro": "The recently released Qwen4-35B-A3B is further sign that local AI has moved past toy demos. It can handle 12-hour coding loops, vision tasks, and 1-million-token contexts on your workstation. The model comes with a few quirks and catches but clearly punches above its weights and can do things that, until a year ago, required cloud-grade frontier models. Today we break down how Alibaba packed so much intelligence into a local model, and what it takes to run it.",
-  "blocks": [
+  "type": "digest",
+  "date": "14-12-2026",
+  "iso_date": "2026-12-14",
+  "subject": "🚀 OpenAI GPT-6.3 Astra: 3x usage, 24hr tasks, 10x cheaper",
+  "intro": "The frontier is moving fast, but so is the floor. OpenAI just shipped GPT-6.3 Astra (a month after 6.2 disappointed everyone), while Unsloth quietly made 35B model training possible on a gaming GPU. One story is about the ceiling going up. The other is about the floor coming down. Both matter equally. That's the real trend.",
+  "read_time": "5 min 34 sec",
+  "summary": [
     {
-      "kind": "paragraph",
-      "html": "Alibaba’s Qwen3.8-27B was a huge success for on-device AI. And <a href=\"https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=45b8ef11d79799bd&lid=1gTWTETkv1JEBRz7i&mid=443c0083-2d46-4825-b618-19d52f8d791d\">Qwen4-35B-A3B</a> , its recent successor and the first open-weight model in the Qwen4 lineup, did not disappoint."
+      "category": "Top News",
+      "headline": "OpenAI ships GPT-6.3 Astra with 3x more usage and end-to-end build capability",
+      "news_id": "news-1"
     },
     {
-      "kind": "paragraph",
-      "html": "With multimodal input support and a native 1-million-token context window, the model easily punches above its weight. The model comes with a few quirks (and some extra memory requirements), but it performs well on agentic tasks and can be the next powerhouse for local AI."
+      "category": "Top News",
+      "headline": "Thinking Machines releases open base model to study how AI character is trained",
+      "news_id": "news-2"
     },
     {
-      "kind": "paragraph",
-      "html": "For developers, they now have the option to locally run coding, vision, and long-context agent workflows that required paid cloud APIs a year ago."
+      "category": "Top News",
+      "headline": "Unsloth lets you train your own LLM locally on just 8GB of VRAM",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "OpenAI ships GPT-6.3 Astra with 3x more usage and end-to-end build capability",
+      "likes": null,
+      "body": "OpenAI just dropped GPT-6.3 Astra , and the headline is simple: it can now take a project from zero to finished, on its own. The two big new things you actually care about: On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task. It also runs 25% faster than its predecessor in standard and fast API modes. Plus, Pro, and Business users get 3x more usage at the same price. Access it today via ChatGPT or as gpt-6.3-astra in the API.",
+      "bullets": [
+        "Native audio and video -- the model now sees motion and hears sound directly, instead of relying on transcripts or still frames. Think: feed it a video, get real analysis of what actually happened.",
+        "Persistent mode in Codex and the Responses API -- the model can grind on a single hard task for over 24 hours without stopping, beyond the previous max effort setting.",
+        "Better coding: it now follows your project's existing style instead of rewriting everything its own way, and fixes broken tests itself."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797253228862-2b6f8ecb7b5e0e1d.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=fr4FfHF8CPxVqrkP&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
     },
     {
-      "kind": "paragraph",
-      "html": "And a look under the hood tells us how the Qwen team managed to pack so much in such a small model."
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Thinking Machines releases open base model to study how AI character is trained",
+      "likes": null,
+      "body": "Think of a finished AI assistant like a cake. You usually only see the final product. Thinking Machines just handed you the raw batter. They released Inkling 2 Mini Base , the exact checkpoint their Inkling 2 Mini assistant was built on, before any assistant training happened. No chat persona, no safety guardrails, no built-in behavior. Just a clean, capable model you can shape yourself. Here is what makes it useful to work with: Important heads-up: this model has no safety training, so do not ship it directly to users without adding your own alignment layer first.",
+      "bullets": [
+        "It is a 26.4B parameter model but only activates 3.4B per token, keeping it cheap to run",
+        "You can test your own fine-tuning recipes, alignment methods, and training approaches from a clean starting point",
+        "Build custom personas or non-assistant characters without fighting existing behavior",
+        "Available on Hugging Face under Apache 2.0 , with a one-line vLLM serve command to get started"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797253228451-e5728f0c2debf0e2.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=dVqWMB0wQDlmB0EH&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
     },
     {
-      "kind": "heading",
-      "text": "What does Qwen4-35B do"
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "Unsloth lets you train your own LLM locally on just 8GB of VRAM",
+      "likes": null,
+      "body": "Training big AI models used to mean renting expensive cloud GPUs. Unsloth just changed that. Unsloth now lets you fine-tune GGUF models (compressed AI models that run efficiently on consumer hardware) directly on your local machine. The big deal: Qwen4-35B-A3B , a 35-billion-parameter model, now fits inside just 8GB of VRAM with at least 32GB of system RAM. How? Unsloth automatically spills model layers that don't fit in your GPU into RAM, then onto your SSD. You get one setting to handle it all: This opens up local fine-tuning to anyone with a gaming PC. No cloud bill, no data leaving your machine.",
+      "bullets": [
+        "Set offload_layers=\"auto\" and Unsloth figures out the best memory split for your hardware",
+        "Supports Qwen4, DeepSeek, and Inkling from 1-bit to BF16 precision",
+        "Runs on NVIDIA, AMD, and CPU",
+        "Free Kaggle notebooks available if you have no local GPU"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797253229400-a0ce9d2a35538ebd.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=mx7Ji5dmx5WwLFlR&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Google uses AI agents to crack a 20-year-old math problem, verified in Lean 4",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=kbMc7y4SQq3isi55&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
     },
     {
-      "kind": "paragraph",
-      "html": "According to <a href=\"https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=45b8ef11d79799bd&lid=qEyGAV03SSIZfryO&mid=443c0083-2d46-4825-b618-19d52f8d791d\">Artificial Analysis</a> , Qwen4-35B leads open-weight models in the 4B to 40B parameter class, with an Intelligence Index score of 25."
+      "rank": 2,
+      "headline": "Curated list of open-weight uncensored models built for penetration testing and red teams",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=1pcNM5ORLxuuQJ9ub&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
     },
     {
-      "kind": "image",
-      "src": "https://alphasignal.ai/image/uploads/1797180423899-740b5752f5b464f0.jpg",
-      "alt": "alpha_signal_image_1"
+      "rank": 3,
+      "headline": "Cohere releases tiny 450M open-weight speech model beating its own larger predecessor",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=NJkQ5O8SsNrFRoPp&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
     },
     {
-      "kind": "paragraph",
-      "html": "Independent benchmarks and community tests show sharp gains over previous local models:"
+      "rank": 4,
+      "headline": "NoKeep Labs ships uncensored Qwen4 35B GGUF with steadier tool calls and multilingual fixes",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=VTP9PnxGHzRCQzDz&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
     },
     {
-      "kind": "list",
-      "ordered": false,
-      "items": [
-        "<b>Agentic coding:</b> It beats the dense Qwen3.8-27B on coding and (DeepSWE v1.1 and Terminal-Bench 4.1).",
-        "<b>Matching larger models:</b> On the Artificial Analysis Intelligence Index, it sits one point behind Mistral Large 4 with 1.05 trillion total parameters (52 billion active).",
-        "<b>Lower hallucination:</b> In a <a href=\"https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=45b8ef11d79799bd&lid=1w5L2ag5vAGj7HEvl&mid=443c0083-2d46-4825-b618-19d52f8d791d\">300-question community test</a> , Qwen4-35B-A3B had 1.3% confident wrong answers in comparison to 8.7% on Qwen3.8-27B, and its overall accuracy rose from 85% to 96%."
-      ]
-    },
-    {
-      "kind": "paragraph",
-      "html": "Public benchmark results can often be misleading, but developer experiments show how these numbers hold up in practice:"
-    },
-    {
-      "kind": "list",
-      "ordered": false,
-      "items": [
-        "<b>12-hour game build:</b> A developer <a href=\"https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=45b8ef11d79799bd&lid=1vF1RCbyNFRatwgvZ&mid=443c0083-2d46-4825-b618-19d52f8d791d\">ran Qwen4 inside Pi Coder</a> for 12 hours across 3,191 calls and 5.07 million output tokens to build a 3D city-driving browser game from scratch.",
-        "<b>Offline resourcefulness:</b> Inside a sandboxed Hermes deployment, Qwen4 <a href=\"https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=45b8ef11d79799bd&lid=SqkMyuRvw0VxdD6I&mid=443c0083-2d46-4825-b618-19d52f8d791d\">built its own container isolation and routing setup</a> .",
-        "<b>Zero-shot demos and RL fine-tuning:</b> <a href=\"https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=45b8ef11d79799bd&lid=1r1movrO61MI9sMTD&mid=443c0083-2d46-4825-b618-19d52f8d791d\">Hugging Face</a> paired Qwen4 with Pi Coder to zero-shot build HTML demos and explainer animations, and fine-tuned through reinforcement learning for cyber-defense alert triage."
-      ]
-    },
-    {
-      "kind": "paragraph",
-      "html": "The model comes with some tradeoffs that are worth mentioning. On high reasoning effort, Qwen4 averages 205,000 output tokens per task on the Artificial Intelligence Index. (Community testers also confirmed the model’s verbosity.)"
-    },
-    {
-      "kind": "paragraph",
-      "html": "Verbosity doesn’t increase the costs of inference when you’re running models locally, but it can make it slower."
-    },
-    {
-      "kind": "heading",
-      "text": "The four techniques that make Qwen4-35B so efficient"
-    },
-    {
-      "kind": "paragraph",
-      "html": "What makes Qwen4-35B-A3 very interesting is how the Alibaba team managed to make it so powerful while also keeping it small and compute-efficient. Four architectural choices target the two bottlenecks of local inference: memory capacity and memory bandwidth."
-    },
-    {
-      "kind": "image",
-      "src": "https://alphasignal.ai/image/uploads/1797180465471-2f3eba466f667f0f.png",
-      "alt": "alpha_signal_image_2"
-    },
-    {
-      "kind": "paragraph",
-      "html": "First, it is worth noting that the 35B figure is a bit misleading. The model has, in fact, around 57 billion parameters, including a 20B per-layer n-gram embedding (PLE) and an optional 2B multi-token prediction (MTP) module."
-    },
-    {
-      "kind": "list",
-      "ordered": false,
-      "items": [
-        "<b>PLE:</b> Normally, expanding the knowledge of a language model requires enlarging its main layers, which increases VRAM requirements and slows inference. PLE adds 20.5 billion parameters of knowledge without changing the main 35B network. It stores 10 million hashed two-word and three-word n-grams and sits at the second layer of the model. Each token reads 16 tiny rows instead of doing matrix multiplication across 20 billion weights. Because it is fast and sparse, the PLE can be hosted in RAM or on an NVMe SSD and does not require GPU memory.",
-        "<b>3:1 hybrid attention:</b> In classic attention, every new token must attend to all the previous tokens, exploding the KV cache memory requirements as the sequence grows. To keep memory reasonable in long-context tasks, Qwen4 combines three Gated DeltaNet linear-attention layers and one Qwen Sparse Attention (QSA) layer across 40 layers. The DeltaNet layers compress context history into a fixed-size state. The 10 QSA layers maintain a KV cache and use a small indexer to select the most relevant 2,048 tokens to attend to. In vLLM, a 1-million-token context takes 8 GiB of memory instead of 80 GiB under full-precision attention.",
-        "<b>Sparse MoE and four residual streams:</b> Each layer activates eight of 256 routed experts and one shared expert, which activates 3 billion parameters for each token. Qwen4-35B also uses four parallel residual streams that are merged by learned gates before each block. This gives the model 4× inter-layer working memory while keeping the compute cost of attention and MoE the same as a single-stream model.",
-        "<b>Built-in multi-token prediction (MTP):</b> Qwen4 supports speculative decoding with an optional 1-layer, 2-billion-parameter drafting head that can predict two to three tokens ahead for single-pass verification."
-      ]
-    },
-    {
-      "kind": "heading",
-      "text": "Getting started locally and practical takeaways"
-    },
-    {
-      "kind": "paragraph",
-      "html": "Alibaba released Qwen4-35B-A3B under the permissive Apache 2.0 license. The weights weights are available in BF16 (114 GB) and FP8 (60.2 GB). There are also quantized versions at 21-37GB of memory."
-    },
-    {
-      "kind": "image",
-      "src": "https://alphasignal.ai/image/uploads/1797180364703-16f287af13c4aff6.png",
-      "alt": "alpha_signal_image_3"
-    },
-    {
-      "kind": "paragraph",
-      "html": "One configuration detail saves time in production: The model defaults to “high” with “preserve_thinking” enabled. Lowering it to low in multi-turn agent loops can backfire: Alibaba warns that shallow analysis causes failures and retries that increase total latency and token usage. Reserve xhigh for complex problems to limit verbosity."
-    },
-    {
-      "kind": "paragraph",
-      "html": "After testing Qwen4-35B-A3B on a 48 GB MacBook Pro, <a href=\"https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=45b8ef11d79799bd&lid=1cKoLKeF4U3rFtSsp&mid=443c0083-2d46-4825-b618-19d52f8d791d\">Flavio Copes</a> called it the first local model worth keeping installed for daily work rather than deleting after benchmarks. A year ago, running locally meant accepting clear intelligence compromises. Today, Qwen4-35B-A3B puts last year’s cloud-grade coding, vision, and multi-hour agent workflows directly on a desk at zero marginal token cost."
+      "rank": 5,
+      "headline": "New framework tracks full 3D human motion using just a phone camera and six body sensors",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=1fJEtSRPtLpvmUlrr&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
     }
   ]
 }

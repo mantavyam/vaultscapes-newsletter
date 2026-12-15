@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-13T17:12:17Z",
+  "updated_at": "2026-12-15T11:49:09Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "14-12-2026",
+      "iso_date": "2026-12-14",
+      "type": "digest",
+      "subject": "🚀 OpenAI GPT-6.3 Astra: 3x usage, 24hr tasks, 10x cheaper",
+      "path": "data/2026/12-December/14-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/14-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/14-12-2026.html",
+      "headlines": [
+        "OpenAI ships GPT-6.3 Astra with 3x more usage and end-to-end build capability",
+        "Thinking Machines releases open base model to study how AI character is trained",
+        "Unsloth lets you train your own LLM locally on just 8GB of VRAM"
+      ]
+    },
     {
       "date": "13-12-2026",
       "iso_date": "2026-12-13",
