@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "16-12-2026",
+  "iso_date": "2026-12-16",
+  "subject": "OpenCode free model 🧑‍💻, Google hash proof 🔐, Claude voice 🎙️",
+  "intro": "AI coding tools are racing to remove every last bit of friction. Free models, voice interfaces, open-source agents. The keyboard is becoming optional. Meanwhile, Google just proved mathematically that randomness isn't a bug in your hash tables, it's the whole point. Thirty-five years to confirm what engineers already knew intuitively. Sometimes the proof matters more than the answer. We're watching AI write code, verify math, and now talk back while it builds. The dev loop is getting weird, fast.",
+  "read_time": "5 min 34 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "You can now run DeepSeek V4.1 Flash 1214 in OpenCode at no cost",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Google proves hash tables need randomness , solving a 35-year-old CS problem",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "Anthropic adds voice chat to Claude Code so you can talk through your builds",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "You can now run DeepSeek V4.1 Flash 1214 in OpenCode at no cost",
+      "likes": null,
+      "body": "DeepSeek V4.1 Flash 1214 is now free inside OpenCode, the open-source coding agent. No subscription needed, no API key, no credit card. What is OpenCode? Think of it as an AI coding assistant that runs in your terminal, similar to Claude Code, but open source. Here is what you get for free: To use it: open OpenCode, type /models , and select DeepSeek V4.1 Flash Free. That is it. One catch: the free tier has a daily usage limit. Running 4 agents for 20 minutes can drain it. Use it for focused tasks, not marathon sessions. Also, it only works inside the OpenCode app, not via direct API calls. The paid Go plan ($10/month) gives you $100 of allowance for this model if you need more headroom.",
+      "bullets": [
+        "200K token context window (that is roughly 150,000 words of code it can read at once)",
+        "Zero input and output costs, calls do not eat your plan credits",
+        "Zero data retention, your code is not used for training"
+      ],
+      "image_url": "https://alphasignal.ai/api/news/preview/opencode-silently-upgrades-deepseek-v4-1-flash-to-83-3-osworld-score-for-free/v2/card.jpg",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=1vKB8k8EuZbUx5Slm&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Google proves hash tables need randomness, solving a 35-year-old CS problem",
+      "likes": null,
+      "body": "Hash tables are in almost every app you've built. They store and find data in constant time (O(1)) , meaning speed doesn't slow down as data grows. That speed comes from randomness built into how data gets placed. For 35 years, the big question was: do you actually need that randomness, or can you get the same speed without it? Turns out, you need it. Researchers at Google Research and ETH Zurich just proved it's mathematically impossible to build a hash table that is both fast and deterministic (no randomness) at the same time. Here's the core finding: For your code? Nothing changes. Your hash tables already use randomness and already run fast. This just confirms that's the only way it could ever work.",
+      "bullets": [
+        "You cannot have fast inserts AND fast lookups without randomness, using normal memory",
+        "Force fast lookups, and inserts blow up to polynomial time , meaning they get extremely slow",
+        "The entire proof, all 19,672 lines , was verified by an AI proof-checker called Lean"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797426005238-d518652f37595fea.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=Vz9VjHBYNXfZaMy2&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "Anthropic adds voice chat to Claude Code so you can talk through your builds",
+      "likes": null,
+      "body": "Claude Code just got a voice upgrade. Instead of typing every instruction, you can now speak directly to Claude and it talks back while working on your code. Here's how it works: hit the sound wave button, describe what you want to build or fix, and Claude handles it out loud in real time. It's a full two-way conversation, not just dictation. What this opens up: You still approve commands on screen before they run, so you stay in control. To use it: open the Claude desktop app or go to claude.ai/code in Chrome, Safari, Edge, or Opera. Select \"Talk to Claude\" to start. Available on Pro, Max, Ultra, and Team plans . Not in the terminal, VS Code, or mobile yet.",
+      "bullets": [
+        "Describe a feature in plain English and watch Claude build it while narrating its progress",
+        "Stay in flow without breaking to type long prompts",
+        "Works across both cloud and local sessions"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797426006694-10255cdc777208dc.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=qwiqcf1ToI07MhvH&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Claude desktop app adds broadcast mode to hide sensitive data on screen",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=taTBYXy6vQgfGILV&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    },
+    {
+      "rank": 2,
+      "headline": "Infinitary releases a free open-source desktop AI agent studio for Mac, Linux, and Windows",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=gpv4fXNuuLaYtFU5&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    },
+    {
+      "rank": 3,
+      "headline": "AtomicChat ships uncensored DeepSeek quantized model you can run locally",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=1iRVMf16moHB4kY0Q&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    },
+    {
+      "rank": 4,
+      "headline": "TÜBİTAK releases a 9B Turkish-English base model that beats Gemma and Qwen",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=tqYrqKJqU5QjLCLs&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    },
+    {
+      "rank": 5,
+      "headline": "New open-source 2B–9B models write 3D assets as code, rivaling frontier giants",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=b7Rawsv6Uq5rv7BS&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+    }
+  ]
+}
