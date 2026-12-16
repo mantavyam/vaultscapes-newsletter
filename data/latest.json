@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "14-12-2026",
-  "iso_date": "2026-12-14",
-  "subject": "🚀 OpenAI GPT-6.3 Astra: 3x usage, 24hr tasks, 10x cheaper",
-  "intro": "The frontier is moving fast, but so is the floor. OpenAI just shipped GPT-6.3 Astra (a month after 6.2 disappointed everyone), while Unsloth quietly made 35B model training possible on a gaming GPU. One story is about the ceiling going up. The other is about the floor coming down. Both matter equally. That's the real trend.",
-  "read_time": "5 min 34 sec",
+  "date": "15-12-2026",
+  "iso_date": "2026-12-15",
+  "subject": "AI now watches your screen live and acts without being asked",
+  "intro": "AI is no longer waiting to be asked. OpenAI's Skydive watches your screen live and acts. Claude builds widgets that update while you sleep. DeepSeek ships open computer-use under MIT. The pattern is clear: every major lab is racing to make AI ambient , not just reactive. The chat box is becoming the last place AI actually lives.",
+  "read_time": "5 min 30 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "OpenAI ships GPT-6.3 Astra with 3x more usage and end-to-end build capability",
+      "headline": "OpenAI ships Skydive, a GPT-6-powered tool that controls your Mac by voice",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Thinking Machines releases open base model to study how AI character is trained",
+      "headline": "Claude now builds custom home screen widgets from a text description",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "Unsloth lets you train your own LLM locally on just 8GB of VRAM",
+      "headline": "DeepSeek ships open-source model that controls your computer and writes its own training code",
       "news_id": "news-3"
     }
   ],
@@ -27,78 +27,77 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "OpenAI ships GPT-6.3 Astra with 3x more usage and end-to-end build capability",
+      "headline": "OpenAI ships Skydive, a GPT-6-powered tool that controls your Mac by voice",
       "likes": null,
-      "body": "OpenAI just dropped GPT-6.3 Astra , and the headline is simple: it can now take a project from zero to finished, on its own. The two big new things you actually care about: On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task. It also runs 25% faster than its predecessor in standard and fast API modes. Plus, Pro, and Business users get 3x more usage at the same price. Access it today via ChatGPT or as gpt-6.3-astra in the API.",
+      "body": "OpenAI just shipped Skydive , a feature inside the ChatGPT Mac app that lets you talk to your computer and watch it actually do things. Not just answer questions. Actually click, type, and navigate your apps. The old approach took screenshots one at a time and reasoned on each one. Skydive streams live video of your screen continuously, which is why it feels instant. It runs 17x faster than ChatGPT's previous computer-use tool, and up to 26x in its fastest mode. Here's what you can do with it: It will pause and ask before doing anything risky, like sending a message or deleting files. You stay in control the whole time. To try it: update your ChatGPT Mac app, then hit the new icon in the bottom-left corner. Note that it pulls from your existing usage limits, so about five hours per week on the Pro 100 plan.",
       "bullets": [
-        "Native audio and video -- the model now sees motion and hears sound directly, instead of relying on transcripts or still frames. Think: feed it a video, get real analysis of what actually happened.",
-        "Persistent mode in Codex and the Responses API -- the model can grind on a single hard task for over 24 hours without stopping, beyond the previous max effort setting.",
-        "Better coding: it now follows your project's existing style instead of rewriting everything its own way, and fixes broken tests itself."
+        "Control any app by describing what you want in plain language",
+        "Learn unfamiliar software with on-screen annotations showing where to click",
+        "Work across multiple apps without switching context yourself"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797253228862-2b6f8ecb7b5e0e1d.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=fr4FfHF8CPxVqrkP&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "image_url": "https://alphasignal.ai/image/uploads/1797339622315-624ad5e1e392f526.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=B6sAksp7y6X0cMWN&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Thinking Machines releases open base model to study how AI character is trained",
+      "headline": "Claude now builds custom home screen widgets from a text description",
       "likes": null,
-      "body": "Think of a finished AI assistant like a cake. You usually only see the final product. Thinking Machines just handed you the raw batter. They released Inkling 2 Mini Base , the exact checkpoint their Inkling 2 Mini assistant was built on, before any assistant training happened. No chat persona, no safety guardrails, no built-in behavior. Just a clean, capable model you can shape yourself. Here is what makes it useful to work with: Important heads-up: this model has no safety training, so do not ship it directly to users without adding your own alignment layer first.",
+      "body": "You can now tell Claude to build a custom home screen widget for your phone. Just describe what you want, and it codes one up for you. No templates, no drag-and-drop builders. The cool part: widgets connect to apps and pull live data , updating automatically even when Claude is closed. Think meeting notes, scoreboards, or store orders, all on your home screen. Android gets extra powers. You can scroll and type directly inside widgets. Ask for a grocery list and it sorts items by aisle. That is genuinely useful. To try it: update the Claude app, open a chat, and just ask for a home screen widget. Available on Pro, Max, and Ultra plans on iOS 26.4 or later and Android 12 or later.",
       "bullets": [
-        "It is a 26.4B parameter model but only activates 3.4B per token, keeping it cheap to run",
-        "You can test your own fine-tuning recipes, alignment methods, and training approaches from a clean starting point",
-        "Build custom personas or non-assistant characters without fighting existing behavior",
-        "Available on Hugging Face under Apache 2.0 , with a one-line vLLM serve command to get started"
+        "Widgets refresh every 15 to 60 minutes and count toward your usage limits",
+        "After a week without interaction, they pause updating until you reopen them",
+        "Health and finance connectors are not supported yet"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797253228451-e5728f0c2debf0e2.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=dVqWMB0wQDlmB0EH&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "image_url": "https://alphasignal.ai/image/uploads/1797339621755-c5500c15e4193946.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=1fMAMd07z7q0aiWkp&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "Unsloth lets you train your own LLM locally on just 8GB of VRAM",
+      "headline": "DeepSeek ships open-source model that controls your computer and writes its own training code",
       "likes": null,
-      "body": "Training big AI models used to mean renting expensive cloud GPUs. Unsloth just changed that. Unsloth now lets you fine-tune GGUF models (compressed AI models that run efficiently on consumer hardware) directly on your local machine. The big deal: Qwen4-35B-A3B , a 35-billion-parameter model, now fits inside just 8GB of VRAM with at least 32GB of system RAM. How? Unsloth automatically spills model layers that don't fit in your GPU into RAM, then onto your SSD. You get one setting to handle it all: This opens up local fine-tuning to anyone with a gaming PC. No cloud bill, no data leaving your machine.",
+      "body": "DeepSeek just dropped V4.1-Flash-1214 , and the two biggest upgrades are worth knowing about. First, the speed fix. Previously, AI agents called tools one at a time, like waiting in line. Now, parallel tool calls let the model fire off multiple actions at once, cutting task time dramatically while keeping output the same length. Second, real Computer Use. The model can handle longer sequences of computer operations, read information displayed on screens, and complete tasks in the background when given the necessary permissions. It supports frameworks like DeepSeek Harness, Codex, Claude Code, and OpenCode. Here's what else you get:",
       "bullets": [
-        "Set offload_layers=\"auto\" and Unsloth figures out the best memory split for your hardware",
-        "Supports Qwen4, DeepSeek, and Inkling from 1-bit to BF16 precision",
-        "Runs on NVIDIA, AMD, and CPU",
-        "Free Kaggle notebooks available if you have no local GPU"
+        "1M-token context , 384K max output, thinking mode on by default, plus vision support.",
+        "Recreate complex, dynamic scenes from videos in 3D with minimal prompting.",
+        "Weights ship under the MIT License on Hugging Face and ModelScope.",
+        "Existing integrations need zero code changes. The model ID stays deepseek-flash, pricing unchanged."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797253229400-a0ce9d2a35538ebd.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=mx7Ji5dmx5WwLFlR&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "image_url": "https://alphasignal.ai/image/uploads/1797339621848-134f2821bfc04ccc.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=15nZWdB1Da8sBw0Zo&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Google uses AI agents to crack a 20-year-old math problem, verified in Lean 4",
+      "headline": "Google rebuilds Gemini as a persistent personal agent that talks and types",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=kbMc7y4SQq3isi55&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=GwokUzVRZB7BWijc&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     },
     {
       "rank": 2,
-      "headline": "Curated list of open-weight uncensored models built for penetration testing and red teams",
+      "headline": "New open-source tool gives directors precise camera control over AI-generated video",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=1pcNM5ORLxuuQJ9ub&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=1xzvLESRGEL46hwmt&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     },
     {
       "rank": 3,
-      "headline": "Cohere releases tiny 450M open-weight speech model beating its own larger predecessor",
+      "headline": "Ideogram releases open-weight image editing model with precise, targeted control",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=NJkQ5O8SsNrFRoPp&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=1pr8wBsOvOP5QVHDn&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     },
     {
       "rank": 4,
-      "headline": "NoKeep Labs ships uncensored Qwen4 35B GGUF with steadier tool calls and multilingual fixes",
+      "headline": "ACE Music releases open-source text-to-music model supporting 30 languages",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=VTP9PnxGHzRCQzDz&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=v2JRipLJEfQ3zvbm&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     },
     {
       "rank": 5,
-      "headline": "New framework tracks full 3D human motion using just a phone camera and six body sensors",
+      "headline": "Stanford's AI100 releases 2026 report on how scaling reshaped the world",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=884258120bc99f1d&lid=1fJEtSRPtLpvmUlrr&mid=9c5a6118-a775-440e-b41f-0146c98fb347"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=mYEvXL8VlhiW4kyu&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
     }
   ]
 }

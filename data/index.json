@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-15T11:49:09Z",
+  "updated_at": "2026-12-16T07:16:30Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "15-12-2026",
+      "iso_date": "2026-12-15",
+      "type": "digest",
+      "subject": "AI now watches your screen live and acts without being asked",
+      "path": "data/2026/12-December/15-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/15-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/15-12-2026.html",
+      "headlines": [
+        "OpenAI ships Skydive, a GPT-6-powered tool that controls your Mac by voice",
+        "Claude now builds custom home screen widgets from a text description",
+        "DeepSeek ships open-source model that controls your computer and writes its own training code"
+      ]
+    },
     {
       "date": "14-12-2026",
       "iso_date": "2026-12-14",

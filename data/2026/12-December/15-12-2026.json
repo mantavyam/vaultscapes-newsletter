@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "15-12-2026",
+  "iso_date": "2026-12-15",
+  "subject": "AI now watches your screen live and acts without being asked",
+  "intro": "AI is no longer waiting to be asked. OpenAI's Skydive watches your screen live and acts. Claude builds widgets that update while you sleep. DeepSeek ships open computer-use under MIT. The pattern is clear: every major lab is racing to make AI ambient , not just reactive. The chat box is becoming the last place AI actually lives.",
+  "read_time": "5 min 30 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "OpenAI ships Skydive, a GPT-6-powered tool that controls your Mac by voice",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Claude now builds custom home screen widgets from a text description",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "DeepSeek ships open-source model that controls your computer and writes its own training code",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "OpenAI ships Skydive, a GPT-6-powered tool that controls your Mac by voice",
+      "likes": null,
+      "body": "OpenAI just shipped Skydive , a feature inside the ChatGPT Mac app that lets you talk to your computer and watch it actually do things. Not just answer questions. Actually click, type, and navigate your apps. The old approach took screenshots one at a time and reasoned on each one. Skydive streams live video of your screen continuously, which is why it feels instant. It runs 17x faster than ChatGPT's previous computer-use tool, and up to 26x in its fastest mode. Here's what you can do with it: It will pause and ask before doing anything risky, like sending a message or deleting files. You stay in control the whole time. To try it: update your ChatGPT Mac app, then hit the new icon in the bottom-left corner. Note that it pulls from your existing usage limits, so about five hours per week on the Pro 100 plan.",
+      "bullets": [
+        "Control any app by describing what you want in plain language",
+        "Learn unfamiliar software with on-screen annotations showing where to click",
+        "Work across multiple apps without switching context yourself"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797339622315-624ad5e1e392f526.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=B6sAksp7y6X0cMWN&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Claude now builds custom home screen widgets from a text description",
+      "likes": null,
+      "body": "You can now tell Claude to build a custom home screen widget for your phone. Just describe what you want, and it codes one up for you. No templates, no drag-and-drop builders. The cool part: widgets connect to apps and pull live data , updating automatically even when Claude is closed. Think meeting notes, scoreboards, or store orders, all on your home screen. Android gets extra powers. You can scroll and type directly inside widgets. Ask for a grocery list and it sorts items by aisle. That is genuinely useful. To try it: update the Claude app, open a chat, and just ask for a home screen widget. Available on Pro, Max, and Ultra plans on iOS 26.4 or later and Android 12 or later.",
+      "bullets": [
+        "Widgets refresh every 15 to 60 minutes and count toward your usage limits",
+        "After a week without interaction, they pause updating until you reopen them",
+        "Health and finance connectors are not supported yet"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797339621755-c5500c15e4193946.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=1fMAMd07z7q0aiWkp&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "DeepSeek ships open-source model that controls your computer and writes its own training code",
+      "likes": null,
+      "body": "DeepSeek just dropped V4.1-Flash-1214 , and the two biggest upgrades are worth knowing about. First, the speed fix. Previously, AI agents called tools one at a time, like waiting in line. Now, parallel tool calls let the model fire off multiple actions at once, cutting task time dramatically while keeping output the same length. Second, real Computer Use. The model can handle longer sequences of computer operations, read information displayed on screens, and complete tasks in the background when given the necessary permissions. It supports frameworks like DeepSeek Harness, Codex, Claude Code, and OpenCode. Here's what else you get:",
+      "bullets": [
+        "1M-token context , 384K max output, thinking mode on by default, plus vision support.",
+        "Recreate complex, dynamic scenes from videos in 3D with minimal prompting.",
+        "Weights ship under the MIT License on Hugging Face and ModelScope.",
+        "Existing integrations need zero code changes. The model ID stays deepseek-flash, pricing unchanged."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797339621848-134f2821bfc04ccc.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=15nZWdB1Da8sBw0Zo&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Google rebuilds Gemini as a persistent personal agent that talks and types",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=GwokUzVRZB7BWijc&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    },
+    {
+      "rank": 2,
+      "headline": "New open-source tool gives directors precise camera control over AI-generated video",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=1xzvLESRGEL46hwmt&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    },
+    {
+      "rank": 3,
+      "headline": "Ideogram releases open-weight image editing model with precise, targeted control",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=1pr8wBsOvOP5QVHDn&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    },
+    {
+      "rank": 4,
+      "headline": "ACE Music releases open-source text-to-music model supporting 30 languages",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=v2JRipLJEfQ3zvbm&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    },
+    {
+      "rank": 5,
+      "headline": "Stanford's AI100 releases 2026 report on how scaling reshaped the world",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=d92c509ccf4e51ac&lid=mYEvXL8VlhiW4kyu&mid=1b1cf8ec-db6c-45f5-b480-4c6bdebd9526"
+    }
+  ]
+}
