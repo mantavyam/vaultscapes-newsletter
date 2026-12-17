@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "16-12-2026",
-  "iso_date": "2026-12-16",
-  "subject": "OpenCode free model 🧑‍💻, Google hash proof 🔐, Claude voice 🎙️",
-  "intro": "AI coding tools are racing to remove every last bit of friction. Free models, voice interfaces, open-source agents. The keyboard is becoming optional. Meanwhile, Google just proved mathematically that randomness isn't a bug in your hash tables, it's the whole point. Thirty-five years to confirm what engineers already knew intuitively. Sometimes the proof matters more than the answer. We're watching AI write code, verify math, and now talk back while it builds. The dev loop is getting weird, fast.",
-  "read_time": "5 min 34 sec",
+  "date": "17-12-2026",
+  "iso_date": "2026-12-17",
+  "subject": "Hermes Mobile App 📱, Gemini Titanium Model 🔐, π1 Robot 🤖",
+  "intro": "AI is crossing two thresholds at once: duration and depth . Physical Intelligence's π1 went from 39 seconds to 7 minutes of sustained robot autonomy. Google's Gemini Titanium cracked a critical cloud flaw in 15 minutes that stumped other tools for hundreds of hours. The pattern? Specialized beats general. Every time. And while the big labs go deep, Nous Research ships a mobile app so you can supervise your AI agent from your couch. We're still learning what oversight looks like.",
+  "read_time": "5 min 24 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "You can now run DeepSeek V4.1 Flash 1214 in OpenCode at no cost",
+      "headline": "Nous Research ships Hermes mobile app for iOS and Android",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Google proves hash tables need randomness , solving a 35-year-old CS problem",
+      "headline": "Google DeepMind releases Gemini Titanium, a cybersecurity model finding 5x more bugs",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "Anthropic adds voice chat to Claude Code so you can talk through your builds",
+      "headline": "Physical Intelligence's robot model handles 7-minute tasks, up from 39 seconds",
       "news_id": "news-3"
     }
   ],
@@ -27,76 +27,79 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "You can now run DeepSeek V4.1 Flash 1214 in OpenCode at no cost",
+      "headline": "Nous Research ships Hermes mobile app for iOS and Android",
       "likes": null,
-      "body": "DeepSeek V4.1 Flash 1214 is now free inside OpenCode, the open-source coding agent. No subscription needed, no API key, no credit card. What is OpenCode? Think of it as an AI coding assistant that runs in your terminal, similar to Claude Code, but open source. Here is what you get for free: To use it: open OpenCode, type /models , and select DeepSeek V4.1 Flash Free. That is it. One catch: the free tier has a daily usage limit. Running 4 agents for 20 minutes can drain it. Use it for focused tasks, not marathon sessions. Also, it only works inside the OpenCode app, not via direct API calls. The paid Go plan ($10/month) gives you $100 of allowance for this model if you need more headroom.",
+      "body": "Nous Research just shipped Hermes Mobile , and it's now live on the App Store and Google Play. No more waitlist. No more beta invite hunting. Here's the key thing to understand: the app is not a standalone AI. It's a remote control for a Hermes agent running somewhere else, either on your own computer or in Hermes Cloud. Your phone becomes the interface. The agent stays where it has power and internet. What you can actually do from your phone: The app is free , MIT-licensed on the backend, and pairs with the newly redesigned Hermes Desktop and a brand new Webapp. You do need a running Hermes gateway to connect to, so set that up first.",
       "bullets": [
-        "200K token context window (that is roughly 150,000 words of code it can read at once)",
-        "Zero input and output costs, calls do not eat your plan credits",
-        "Zero data retention, your code is not used for training"
+        "Chat with your agent and watch it work in real time",
+        "Approve or reject tool calls , so the agent asks before it does something sensitive",
+        "Talk to it with Live Mode voice",
+        "SSH into a remote machine directly from the app",
+        "Manage scheduled routines and bots on the go"
       ],
-      "image_url": "https://alphasignal.ai/api/news/preview/opencode-silently-upgrades-deepseek-v4-1-flash-to-83-3-osworld-score-for-free/v2/card.jpg",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=1vKB8k8EuZbUx5Slm&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "image_url": "https://alphasignal.ai/image/uploads/1797512405355-d545c103943745ae.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=NybxVnTYADxKI4uG&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Google proves hash tables need randomness, solving a 35-year-old CS problem",
+      "headline": "Google DeepMind releases Gemini Titanium, a cybersecurity model finding 5x more bugs",
       "likes": null,
-      "body": "Hash tables are in almost every app you've built. They store and find data in constant time (O(1)) , meaning speed doesn't slow down as data grows. That speed comes from randomness built into how data gets placed. For 35 years, the big question was: do you actually need that randomness, or can you get the same speed without it? Turns out, you need it. Researchers at Google Research and ETH Zurich just proved it's mathematically impossible to build a hash table that is both fast and deterministic (no randomness) at the same time. Here's the core finding: For your code? Nothing changes. Your hash tables already use randomness and already run fast. This just confirms that's the only way it could ever work.",
+      "body": "Google just shipped Gemini Titanium , an AI model built for one job: cybersecurity. Not a general model with a security mode. A dedicated model trained to find flaws, exploit them to prove they are real, write patches, and run penetration tests, which means simulating real attacks to find weak spots before bad actors do. The numbers are hard to ignore: Here is the catch: you cannot just sign up. Fairwind Beacon , the new access tier, is reserved for vetted critical infrastructure operators, allied governments, and authorized red-team providers. Pricing is $6 per million input tokens and $30 per million output tokens for approved partners. Google says broader access through agents like CodeMender is coming, no date set.",
       "bullets": [
-        "You cannot have fast inserts AND fast lookups without randomness, using normal memory",
-        "Force fast lookups, and inserts blow up to polynomial time , meaning they get extremely slow",
-        "The entire proof, all 19,672 lines , was verified by an AI proof-checker called Lean"
+        "5x more verified vulnerabilities found in Chrome's codebase vs. competing models, including 140 previously unknown bugs",
+        "100+ zero-days (never-before-seen flaws) reported by five outside research groups in a single 48-hour test",
+        "A critical cloud flaw cracked in 15 minutes , where previous tools found nothing after hundreds of hours",
+        "92.2% on SEC-bench Pro, a standard test for finding complex vulnerabilities"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797426005238-d518652f37595fea.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=Vz9VjHBYNXfZaMy2&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "image_url": "https://alphasignal.ai/image/uploads/1797512403438-4474b21232b428b7.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=n8GGJQbOLVNnpTQ1&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "Anthropic adds voice chat to Claude Code so you can talk through your builds",
+      "headline": "Physical Intelligence's robot model handles 7-minute tasks, up from 39 seconds",
       "likes": null,
-      "body": "Claude Code just got a voice upgrade. Instead of typing every instruction, you can now speak directly to Claude and it talks back while working on your code. Here's how it works: hit the sound wave button, describe what you want to build or fix, and Claude handles it out loud in real time. It's a full two-way conversation, not just dictation. What this opens up: You still approve commands on screen before they run, so you stay in control. To use it: open the Claude desktop app or go to claude.ai/code in Chrome, Safari, Edge, or Opera. Select \"Talk to Claude\" to start. Available on Pro, Max, Ultra, and Team plans . Not in the terminal, VS Code, or mobile yet.",
+      "body": "Robots have always been great at one thing: picking up a single object, then stopping. π1 from Physical Intelligence changes that completely. The core idea is simple. Instead of bolting language and vision onto a robot controller after the fact, π1 starts with the 8-billion-parameter Qwen3 language model, adds a vision encoder trained from scratch, and jointly trains vision, language, and action prediction together, treating robot actions as a first-class part of training. The robot learns to think and move at the same time. The result? Endurance. Physical Intelligence reports a physical task horizon of just under 7 minutes , compared to 39 seconds for the previous model. Tested across 300 prompts in unseen environments, it cooked meals, dialed in espresso, and assembled wire harnesses. What this opens up: Access is through a partner API beta. Long-horizon autonomy is no longer theoretical.",
       "bullets": [
-        "Describe a feature in plain English and watch Claude build it while narrating its progress",
-        "Stay in flow without breaking to type long prompts",
-        "Works across both cloud and local sessions"
+        "Zero-shot transfer to robots it was never trained on",
+        "30.6 successful tasks per hour , versus 9.9 for the prior model",
+        "You upload robot data, launch fine-tuning, and run models through hosted inference via the Pi API beta"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797426006694-10255cdc777208dc.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=qwiqcf1ToI07MhvH&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "image_url": "https://alphasignal.ai/image/uploads/1797512405295-c64720f8f254a7a2.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1OJr74fQOyiIrjSi&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Claude desktop app adds broadcast mode to hide sensitive data on screen",
+      "headline": "Anthropic ships Claude across all Microsoft Office apps including Outlook",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=taTBYXy6vQgfGILV&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1xIAeXW3kYmW3fOhP&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     },
     {
       "rank": 2,
-      "headline": "Infinitary releases a free open-source desktop AI agent studio for Mac, Linux, and Windows",
+      "headline": "New tool reads MacBook keystrokes from the built-in motion sensor, no mic needed",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=gpv4fXNuuLaYtFU5&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1tF0ox2EadER623B6&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     },
     {
       "rank": 3,
-      "headline": "AtomicChat ships uncensored DeepSeek quantized model you can run locally",
+      "headline": "Thinking Machines Lab releases open-source multimodal base model for fine-tuning research",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=1iRVMf16moHB4kY0Q&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=XbwDJEnZYXgmNze&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     },
     {
       "rank": 4,
-      "headline": "TÜBİTAK releases a 9B Turkish-English base model that beats Gemma and Qwen",
+      "headline": "DeepSeek fine-tune drops refusals from 98% to 8% while keeping MMLU scores intact",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=tqYrqKJqU5QjLCLs&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=3LhVPzr9deGPKtcr&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     },
     {
       "rank": 5,
-      "headline": "New open-source 2B–9B models write 3D assets as code, rivaling frontier giants",
+      "headline": "DexReach completes up to 182% more robot transfers using GPU-accelerated whole-body grasping",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=40be92aa52895357&lid=b7Rawsv6Uq5rv7BS&mid=a882e025-c612-435e-ba7a-e0d50c7681f3"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=axQqMkASQ7Zqz3dj&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
     }
   ]
 }

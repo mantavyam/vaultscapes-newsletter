@@ -1,0 +1,105 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "17-12-2026",
+  "iso_date": "2026-12-17",
+  "subject": "Hermes Mobile App 📱, Gemini Titanium Model 🔐, π1 Robot 🤖",
+  "intro": "AI is crossing two thresholds at once: duration and depth . Physical Intelligence's π1 went from 39 seconds to 7 minutes of sustained robot autonomy. Google's Gemini Titanium cracked a critical cloud flaw in 15 minutes that stumped other tools for hundreds of hours. The pattern? Specialized beats general. Every time. And while the big labs go deep, Nous Research ships a mobile app so you can supervise your AI agent from your couch. We're still learning what oversight looks like.",
+  "read_time": "5 min 24 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "Nous Research ships Hermes mobile app for iOS and Android",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Google DeepMind releases Gemini Titanium, a cybersecurity model finding 5x more bugs",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "Physical Intelligence's robot model handles 7-minute tasks, up from 39 seconds",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "Nous Research ships Hermes mobile app for iOS and Android",
+      "likes": null,
+      "body": "Nous Research just shipped Hermes Mobile , and it's now live on the App Store and Google Play. No more waitlist. No more beta invite hunting. Here's the key thing to understand: the app is not a standalone AI. It's a remote control for a Hermes agent running somewhere else, either on your own computer or in Hermes Cloud. Your phone becomes the interface. The agent stays where it has power and internet. What you can actually do from your phone: The app is free , MIT-licensed on the backend, and pairs with the newly redesigned Hermes Desktop and a brand new Webapp. You do need a running Hermes gateway to connect to, so set that up first.",
+      "bullets": [
+        "Chat with your agent and watch it work in real time",
+        "Approve or reject tool calls , so the agent asks before it does something sensitive",
+        "Talk to it with Live Mode voice",
+        "SSH into a remote machine directly from the app",
+        "Manage scheduled routines and bots on the go"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797512405355-d545c103943745ae.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=NybxVnTYADxKI4uG&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Google DeepMind releases Gemini Titanium, a cybersecurity model finding 5x more bugs",
+      "likes": null,
+      "body": "Google just shipped Gemini Titanium , an AI model built for one job: cybersecurity. Not a general model with a security mode. A dedicated model trained to find flaws, exploit them to prove they are real, write patches, and run penetration tests, which means simulating real attacks to find weak spots before bad actors do. The numbers are hard to ignore: Here is the catch: you cannot just sign up. Fairwind Beacon , the new access tier, is reserved for vetted critical infrastructure operators, allied governments, and authorized red-team providers. Pricing is $6 per million input tokens and $30 per million output tokens for approved partners. Google says broader access through agents like CodeMender is coming, no date set.",
+      "bullets": [
+        "5x more verified vulnerabilities found in Chrome's codebase vs. competing models, including 140 previously unknown bugs",
+        "100+ zero-days (never-before-seen flaws) reported by five outside research groups in a single 48-hour test",
+        "A critical cloud flaw cracked in 15 minutes , where previous tools found nothing after hundreds of hours",
+        "92.2% on SEC-bench Pro, a standard test for finding complex vulnerabilities"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797512403438-4474b21232b428b7.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=n8GGJQbOLVNnpTQ1&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "Physical Intelligence's robot model handles 7-minute tasks, up from 39 seconds",
+      "likes": null,
+      "body": "Robots have always been great at one thing: picking up a single object, then stopping. π1 from Physical Intelligence changes that completely. The core idea is simple. Instead of bolting language and vision onto a robot controller after the fact, π1 starts with the 8-billion-parameter Qwen3 language model, adds a vision encoder trained from scratch, and jointly trains vision, language, and action prediction together, treating robot actions as a first-class part of training. The robot learns to think and move at the same time. The result? Endurance. Physical Intelligence reports a physical task horizon of just under 7 minutes , compared to 39 seconds for the previous model. Tested across 300 prompts in unseen environments, it cooked meals, dialed in espresso, and assembled wire harnesses. What this opens up: Access is through a partner API beta. Long-horizon autonomy is no longer theoretical.",
+      "bullets": [
+        "Zero-shot transfer to robots it was never trained on",
+        "30.6 successful tasks per hour , versus 9.9 for the prior model",
+        "You upload robot data, launch fine-tuning, and run models through hosted inference via the Pi API beta"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1797512405295-c64720f8f254a7a2.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1OJr74fQOyiIrjSi&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Anthropic ships Claude across all Microsoft Office apps including Outlook",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1xIAeXW3kYmW3fOhP&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    },
+    {
+      "rank": 2,
+      "headline": "New tool reads MacBook keystrokes from the built-in motion sensor, no mic needed",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1tF0ox2EadER623B6&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    },
+    {
+      "rank": 3,
+      "headline": "Thinking Machines Lab releases open-source multimodal base model for fine-tuning research",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=XbwDJEnZYXgmNze&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    },
+    {
+      "rank": 4,
+      "headline": "DeepSeek fine-tune drops refusals from 98% to 8% while keeping MMLU scores intact",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=3LhVPzr9deGPKtcr&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    },
+    {
+      "rank": 5,
+      "headline": "DexReach completes up to 182% more robot transfers using GPU-accelerated whole-body grasping",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=axQqMkASQ7Zqz3dj&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+    }
+  ]
+}
