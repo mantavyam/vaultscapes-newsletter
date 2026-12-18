@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-17T19:30:31Z",
+  "updated_at": "2026-12-18T19:28:04Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "18-12-2026",
+      "iso_date": "2026-12-18",
+      "type": "digest",
+      "subject": "Anthropic $100M 🧬, Mistral NemoChonks 🚀, Claude 60-lang 🎙️",
+      "path": "data/2026/12-December/18-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/18-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/18-12-2026.html",
+      "headlines": [
+        "Anthropic backs Claude's molecular biology discoveries with $100M in research grants",
+        "Anthropic ships live translation and voice dictation in 60 languages to Claude",
+        "Mistral drops two open-weight models that beat DeepSeek at 33% smaller size"
+      ]
+    },
     {
       "date": "17-12-2026",
       "iso_date": "2026-12-17",

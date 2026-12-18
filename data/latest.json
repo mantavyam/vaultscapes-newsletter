@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "17-12-2026",
-  "iso_date": "2026-12-17",
-  "subject": "Hermes Mobile App 📱, Gemini Titanium Model 🔐, π1 Robot 🤖",
-  "intro": "AI is crossing two thresholds at once: duration and depth . Physical Intelligence's π1 went from 39 seconds to 7 minutes of sustained robot autonomy. Google's Gemini Titanium cracked a critical cloud flaw in 15 minutes that stumped other tools for hundreds of hours. The pattern? Specialized beats general. Every time. And while the big labs go deep, Nous Research ships a mobile app so you can supervise your AI agent from your couch. We're still learning what oversight looks like.",
-  "read_time": "5 min 24 sec",
+  "date": "18-12-2026",
+  "iso_date": "2026-12-18",
+  "subject": "Anthropic $100M 🧬, Mistral NemoChonks 🚀, Claude 60-lang 🎙️",
+  "intro": "AI is quietly eating science whole. Anthropic had Claude scan public genomic data and surface tens of thousands of biology leads , then backed the best ones with $100M in grants. That's not a product launch, that's a research department. Meanwhile Mistral dropped two open-weight models matching frontier performance at a fraction of the size. The efficiency race is real. AI is no longer just a tool. It's becoming the researcher, the lab partner. The stack is collapsing.",
+  "read_time": "5 min 32 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "Nous Research ships Hermes mobile app for iOS and Android",
+      "headline": "Anthropic backs Claude's molecular biology discoveries with $100M in research grants",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Google DeepMind releases Gemini Titanium, a cybersecurity model finding 5x more bugs",
+      "headline": "Anthropic ships live translation and voice dictation in 60 languages to Claude",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "Physical Intelligence's robot model handles 7-minute tasks, up from 39 seconds",
+      "headline": "Mistral drops two open-weight models that beat DeepSeek at 33% smaller size",
       "news_id": "news-3"
     }
   ],
@@ -27,79 +27,78 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "Nous Research ships Hermes mobile app for iOS and Android",
+      "headline": "Anthropic backs Claude's molecular biology discoveries with $100M in research grants",
       "likes": null,
-      "body": "Nous Research just shipped Hermes Mobile , and it's now live on the App Store and Google Play. No more waitlist. No more beta invite hunting. Here's the key thing to understand: the app is not a standalone AI. It's a remote control for a Hermes agent running somewhere else, either on your own computer or in Hermes Cloud. Your phone becomes the interface. The agent stays where it has power and internet. What you can actually do from your phone: The app is free , MIT-licensed on the backend, and pairs with the newly redesigned Hermes Desktop and a brand new Webapp. You do need a running Hermes gateway to connect to, so set that up first.",
+      "body": "Anthropic just pointed Claude at mountains of public DNA data, and it came back with tens of thousands of possible biology discoveries . That's not a typo. Think of it like this: Claude agents read patterns in raw genomic data the same way you'd grep through logs, except the output is potential scientific ideas. Anthropic's scientists picked the best ones and published them as an open catalog called Claude Conjectures . Some of what Claude found is genuinely strange: None of this is confirmed yet. Some ideas will be wrong. But Anthropic is putting $100M in grants behind it. Academic and nonprofit labs can apply per conjecture and get $120,000 cash plus $100,000 in Claude credits . You keep your results, publish freely, and apply for more funding as you share progress. The full catalog is live at conjectures.claude.com.",
       "bullets": [
-        "Chat with your agent and watch it work in real time",
-        "Approve or reject tool calls , so the agent asks before it does something sensitive",
-        "Talk to it with Live Mode voice",
-        "SSH into a remote machine directly from the app",
-        "Manage scheduled routines and bots on the go"
+        "Viruses that may read DNA in groups of 8 or 16 letters, not the usual 3",
+        "A possible new family of smell receptors hiding in shark genomes",
+        "Bacteria that might naturally edit DNA, similar to tools already in human clinical trials"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797512405355-d545c103943745ae.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=NybxVnTYADxKI4uG&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "image_url": "https://alphasignal.ai/image/uploads/1797598808891-1db2f6e3124ab51a.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=1hNUwZXICZORmLSRy&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Google DeepMind releases Gemini Titanium, a cybersecurity model finding 5x more bugs",
+      "headline": "Anthropic ships live translation and voice dictation in 60 languages to Claude",
       "likes": null,
-      "body": "Google just shipped Gemini Titanium , an AI model built for one job: cybersecurity. Not a general model with a security mode. A dedicated model trained to find flaws, exploit them to prove they are real, write patches, and run penetration tests, which means simulating real attacks to find weak spots before bad actors do. The numbers are hard to ignore: Here is the catch: you cannot just sign up. Fairwind Beacon , the new access tier, is reserved for vetted critical infrastructure operators, allied governments, and authorized red-team providers. Pricing is $6 per million input tokens and $30 per million output tokens for approved partners. Google says broader access through agents like CodeMender is coming, no date set.",
+      "body": "Claude just got a lot more useful outside its own app. Three new voice features just dropped, and they change how you can actually use Claude day to day. Quick Write is the big one for desktop. Enable it in the Claude desktop app (Mac, Windows, or Linux), click anywhere you want to type, hold a shortcut, and speak. The text appears right there, no copy-pasting needed. Claude also cleans up your speech automatically, so rambling becomes clean text. Works in almost any app or website, free on all plans. Quick Write does not work in password fields or terminals, which makes sense. Your audio is not stored.",
       "bullets": [
-        "5x more verified vulnerabilities found in Chrome's codebase vs. competing models, including 140 previously unknown bugs",
-        "100+ zero-days (never-before-seen flaws) reported by five outside research groups in a single 48-hour test",
-        "A critical cloud flaw cracked in 15 minutes , where previous tools found nothing after hundreds of hours",
-        "92.2% on SEC-bench Pro, a standard test for finding complex vulnerabilities"
+        "Quick Write : hold a shortcut, speak, text appears in any app. Free on all plans.",
+        "Live Translation : two people share one phone, Claude translates both sides out loud in real time. Pro, Max, Ultra only.",
+        "Voice Tasks : tell Claude by voice to build a slide deck or edit a spreadsheet, keep talking while it works.",
+        "60 languages for dictation, 50 for voice mode , up from just 15 before."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797512403438-4474b21232b428b7.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=n8GGJQbOLVNnpTQ1&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "image_url": "https://alphasignal.ai/image/uploads/1797598808790-3ca2c6d1c7cb8b7b.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=bf5AHfMfcXLrBnWJ&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "Physical Intelligence's robot model handles 7-minute tasks, up from 39 seconds",
+      "headline": "Mistral drops two open-weight models that beat DeepSeek at 33% smaller size",
       "likes": null,
-      "body": "Robots have always been great at one thing: picking up a single object, then stopping. π1 from Physical Intelligence changes that completely. The core idea is simple. Instead of bolting language and vision onto a robot controller after the fact, π1 starts with the 8-billion-parameter Qwen3 language model, adds a vision encoder trained from scratch, and jointly trains vision, language, and action prediction together, treating robot actions as a first-class part of training. The robot learns to think and move at the same time. The result? Endurance. Physical Intelligence reports a physical task horizon of just under 7 minutes , compared to 39 seconds for the previous model. Tested across 300 prompts in unseen environments, it cooked meals, dialed in espresso, and assembled wire harnesses. What this opens up: Access is through a partner API beta. Long-horizon autonomy is no longer theoretical.",
+      "body": "Mistral just dropped two new open models: Mistral 5 Nano and Flash , nicknamed the NemoChonks. Built with NVIDIA, these are the most capable open models ever at their size. Here is what makes them different. Both use a trick called Mixture of Experts (MoE), meaning the model has lots of parameters stored, but only activates a small slice of them per request. So Nano has 95B parameters total but only uses 7B at a time , keeping it fast and cheap. You can grab the weights on Hugging Face, hit them via the Mistral API, or try them on OpenRouter today.",
       "bullets": [
-        "Zero-shot transfer to robots it was never trained on",
-        "30.6 successful tasks per hour , versus 9.9 for the prior model",
-        "You upload robot data, launch fine-tuning, and run models through hosted inference via the Pi API beta"
+        "Nano runs on a single H100 GPU and costs $0.105 per million input tokens",
+        "Flash matches DeepSeek and Qwen at 33% smaller size, at $0.21 per million input tokens",
+        "Both support a 1M token context window , text plus image input, and tool calls",
+        "Both are open-weight under a modified MIT license, so you can download and self-host"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797512405295-c64720f8f254a7a2.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1OJr74fQOyiIrjSi&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "image_url": "https://alphasignal.ai/image/uploads/1797598809422-bb58f4b96f1ac60e.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=LwyXl0ODSvYZ8kNV&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Anthropic ships Claude across all Microsoft Office apps including Outlook",
+      "headline": "Claude Code desktop update lets you add requests mid-task",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1xIAeXW3kYmW3fOhP&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=2yoOLmz3QW56pbBx&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     },
     {
       "rank": 2,
-      "headline": "New tool reads MacBook keystrokes from the built-in motion sensor, no mic needed",
+      "headline": "Opensky runs a voice desktop agent fully offline on Mac and Windows after one 1.9 GB download",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=1tF0ox2EadER623B6&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=1KcA0SUvR0Ld6Evp&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     },
     {
       "rank": 3,
-      "headline": "Thinking Machines Lab releases open-source multimodal base model for fine-tuning research",
+      "headline": "Ternary Loyal 6GB scores 84.2 on τ³-bench, beating the full 16-bit Qwen 3.8 27B at 72.8",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=XbwDJEnZYXgmNze&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=fjGD9neywGUauEHK&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     },
     {
       "rank": 4,
-      "headline": "DeepSeek fine-tune drops refusals from 98% to 8% while keeping MMLU scores intact",
+      "headline": "Unsloth ships DeepSeek V4.1 Flash GGUF with up to 3x faster inference",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=3LhVPzr9deGPKtcr&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=iR9rdeQUCXP1HlFo&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     },
     {
       "rank": 5,
-      "headline": "DexReach completes up to 182% more robot transfers using GPU-accelerated whole-body grasping",
+      "headline": "mmVAR generates paired radiographs and segmentation masks from text in low-data settings",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=df9dc042241425ab&lid=axQqMkASQ7Zqz3dj&mid=5fab2c05-6c19-475b-8435-d9dc3f694005"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=KN5TK81vyvhLdcwF&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
     }
   ]
 }
