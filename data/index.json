@@ -1,7 +1,38 @@
 {
-  "updated_at": "2026-12-18T19:28:04Z",
+  "updated_at": "2026-12-21T22:21:46Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "21-12-2026",
+      "iso_date": "2026-12-21",
+      "type": "digest",
+      "subject": "OpenAI sees your screen now—15 voices, zero extra tokens used",
+      "path": "data/2026/12-December/21-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/21-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/21-12-2026.html",
+      "headlines": [
+        "OpenAI ships GPT-Live-1.2 with live video, screen sharing, and 15 new voices",
+        "Google DeepMind drops Gemini Helium, a fast model built for coding and complex tasks",
+        "NVIDIA releases open framework to keep AI agents from going out of bounds"
+      ]
+    },
+    {
+      "date": "20-12-2026",
+      "iso_date": "2026-12-20",
+      "type": "article",
+      "subject": "🚀 How Looped Transformers Are Reshaping Local AI Without Bigger GPUs",
+      "path": "data/2026/12-December/20-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/20-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/20-12-2026.html",
+      "headlines": [
+        "Click here to read this on our website.",
+        "How looped transformers trade compute for memory",
+        "Retrofitting dense models for private workflows",
+        "Trade-offs of looped transformers"
+      ],
+      "title": "How looped transformers are reshaping local AI",
+      "kicker": "Sunday Deep Dive"
+    },
     {
       "date": "18-12-2026",
       "iso_date": "2026-12-18",

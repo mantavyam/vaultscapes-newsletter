@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlphaSignal (cleaned)</title>
+<style>body{margin:0 auto;max-width:640px;font-family:Helvetica,Arial,sans-serif;background:#fff;color:#222}table{width:100%}</style>
+</head><body>
+<!-- section: intro -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="max-width:600px;margin:auto;border:1px solid #000;background-color:#000000;margin-bottom:30px;" width="100%">
+<tr>
+<td style="padding:20px;">
+<!-- Logo -->
+
+<!-- White Divider Under Logo -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin:0 0 20px 0;" width="100%">
+<tr>
+<td style="border-top:1px solid #FFFFFF;"></td>
+</tr>
+</table>
+<!-- Greeting -->
+<p style="font-family:Helvetica, Arial, sans-serif;font-size:16px;line-height:24px;
+                font-weight:bold;color:#ffffff;margin:0 0 10px 0;">
+        Hey Vaultscapes,
+      </p>
+<!-- Intro Text -->
+<p style="font-family:Helvetica, Arial, sans-serif;font-size:15px;line-height:22px;
+                color:#ffffff;margin:0;"> 
+Local AI is bound by the availability of GPU memory. Looped transformers sidestep this bottleneck by running the same middle layers multiple times per token. This lets compact models like Inkling 2 Mini and Nvidia’s Dory 1.0 4B punch far above their weight class on coding and agentic tasks.
+<br/><br/>
+The catch? You are trading extra compute for VRAM, giving up some chain-of-thought visibility, and taking on new KV cache constraints. Even so, teams are already retrofitting dense open models like Gemma 4 into looped architectures on a single GPU.
+<br/><br/>
+Today we break down how it works and what to weigh before deploying one.
+
+
+    </p></td>
+</tr>
+</table>
+<!-- section: author -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="max-width:600px;margin:auto;border:1px solid #000000;
+              background-color:#ffffff;padding:15px 20px 20px 20px;margin-bottom:30px;" width="100%">
+<tr>
+<!-- Profile Image -->
+<td style="padding-right:12px;" valign="top" width="70">
+<img alt="Author photo" height="60" src="https://alphasignal.ai/image/uploads/1797778887025-9b77d38a2c534035.jpg" style="display:block;border:1px solid #000000;outline:none;text-decoration:none;" width="60"/>
+</td>
+<!-- Text Content -->
+<td style="font-family:system-ui, Helvetica, Arial, sans-serif;color:#000000;" valign="middle">
+<div style="font-size:15px;font-weight:700;line-height:20px;margin:0 0 3px 0;padding:0;">
+        Today's Author
+      </div>
+<div style="font-size:15px;line-height:20px;margin:0;padding:0;">
+        
+   Ben Dickson is a veteran software engineer and former CTO known as the "Engineer's Journalist" for translating technical AI research into practical, production-focused insights. He is a lead contributor to TechCrunch and VentureBeat.
+      
+      </div>
+</td>
+</tr>
+</table>
+<!-- section: article -->
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="max-width:600px;margin:auto;border:1px solid #6B6B6B;background-color:#ffffff;padding:15px 20px 20px 20px;margin-bottom:30px;" width="100%">
+<!-- Section Title -->
+<tr>
+<td style="font-family:system-ui, sans-serif;font-size:16px;line-height:22px;font-weight:bold;
+               color:#000000 !important;mso-color-alt:windowtext;mso-style-textfill-fill-color:#000000;
+               padding:0 0 10px 0;">
+      Sunday Deep Dive
+    </td>
+</tr>
+<!-- Divider -->
+<tr>
+<td style="padding:0 0 10px 0;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+<tr><td style="border-top:1px solid #6B6B6B;"></td></tr>
+</table>
+</td>
+</tr>
+<!-- Headline -->
+<tr>
+<td class="h1" style="font-family:Helvetica, sans-serif;font-size:17px;line-height:22px;font-weight:bold;
+             color:#000000 !important;mso-color-alt:windowtext;
+             mso-style-textfill-fill-color:#000000;
+             padding:0 0 5px 0;">
+<span style="color:#000000 !important;text-decoration:none;">
+      How looped transformers are reshaping local AI
+    </span>
+</td>
+</tr>
+<!-- Body Text -->
+<tr>
+<td style="font-family:Helvetica, sans-serif;font-size:15px;line-height:22px;font-weight:normal;
+               color:#000000 !important;mso-color-alt:windowtext;mso-style-textfill-fill-color:#000000;
+               padding:0;">
+<div style="margin-top:0;">
+<p>In recent months, looped transformers have started to become a key component of local AI models. Standard transformer-based language models get smarter as you add more layers to them. But extra layers come at higher GPU memory costs.</p>
+<p>Looped transformers pass each token through their middle layers multiple times to add more computational depth without adding more parameters. Models like Thinking Machines' Inkling 2 Mini and Nvidia's Dory 1.0 4B show the power of looped transformers on coding and agentic tasks.</p>
+<p>But we’re also seeing the emergence of custom-made looped transformers. For example, FermiSense recently retrofitted Google's Gemma 4 31B into a looped transformer to customize it for special tasks without relying on large cloud-based models.</p>
+<p>For local AI applications, looped transformers are becoming a practical foundation that engineers can build on.</p>
+<p><b><a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=6e3b1920e35b7248&amp;lid=TJroPs8drPgqsozS&amp;mid=422f2ee5-fdf1-4e4e-b611-8e11dff3bab4">Click here to read this on our website.</a></b></p>
+<p><b>How looped transformers trade compute for memory</b></p>
+<p>In a standard language model, each token passes exactly once through every transformer block before the next token is predicted. Each block has its own set of weights hosted in GPU memory.</p>
+<p>In contrast, a looped transformer has a stack of middle layers through which the token runs multiple passes. This structure reduces the memory required for the model’s weights. But the math operations remain the same and each pass repeats the matrix multiplications of the looped layers.</p>
+<p>Consumer devices and single-GPU servers are usually memory bound, so trading extra compute for a smaller memory footprint is an advantageous tradeoff.</p>
+<img alt="alpha_signal_image_1" border="0" src="https://alphasignal.ai/image/uploads/1797777828891-805002e102dd0b00.png" style="display:block;width:100%;max-width:560px;height:auto;" width="560"/>
+<p>Thinking Machines' <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=6e3b1920e35b7248&amp;lid=QQOY1efUGdmMTrqT&amp;mid=422f2ee5-fdf1-4e4e-b611-8e11dff3bab4">Inkling 2 Mini</a> is a mixture-of-experts (MoE) model that uses the looped transformer architecture. It comes with a 1-million-token context window and image input, and it shows what a looped transformer achieves at laptop scale:</p>
+<ul>
+<li><b>Architecture:</b> Inkling Mini 2 has 24 decoder layers split into four blocks of six. The first and last six-layer blocks run once, while the middle 12 layers are looped three times. This gives each token 48 layer executions.</li>
+<li><b>Parameters:</b> Inkling Mini 2 has 26.4B total parameters. Each token activates 3.4B unique parameters (5.4B if you consider the loop-counted parameters). The model fits in roughly 20 GB, small enough for 32 GB Apple Silicon Macs and NVIDIA DGX Spark servers.</li>
+<li><b>Efficiency:</b> Inkling 2 Mini scores 20 on the <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=6e3b1920e35b7248&amp;lid=sZxw5Sa9X3EBSFxq&amp;mid=422f2ee5-fdf1-4e4e-b611-8e11dff3bab4">Artificial Analysis Intelligence Index</a>, matching the dense Qwen3.8 27B while being roughly 6x cheaper and 4x faster than the latter.</li>
+</ul>
+<p>Another example is Nvidia’s <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=6e3b1920e35b7248&amp;lid=10m1Z2Nc22zGZAUuE&amp;mid=422f2ee5-fdf1-4e4e-b611-8e11dff3bab4">Dory 1.0 4B</a>, a looped transformer that supports inference-time flexibility. Dory requires just 3.2 GB of VRAM, small enough to fit on edge devices.</p>
+<p>Dory has an 8-layer input block, a 20-layer shared recurrent block, and an 8-layer output block. Interestingly, instead of settings a fixed loop count, Dory allows developers to set 1, 2, or 4 loops at inference time, allowing for 36 to 96 layers of execution:</p>
+<ul>
+<li><b>Coding and agent gains:</b> On SWE-bench Verified, Dory scores 50.3% at one loop. At four loops, it scores 61.8%, surpassing Gemma 4 26B-A4B (57.4%) and matching Qwen3.5-9B (61%).</li>
+<li><b>Shorter outputs:</b> By increasing loop counts, Dory solves tasks with fewer tokens by letting the extra work take place inside internal layer states (no everyone is a fan of this though).</li>
+</ul>
+<p><b>Retrofitting dense models for private workflows</b></p>
+<p>Most engineering teams don’t have the resources to pretrain a looped transformer from scratch. AI lab <a href="https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&amp;cid=6e3b1920e35b7248&amp;lid=17ViVkaV4RWY5vV40&amp;mid=422f2ee5-fdf1-4e4e-b611-8e11dff3bab4">FermiSense</a> recently demonstrated an alternative. They converted a dense open-weight model into a looped transformer for a specific task.</p>
+<p>FermiSense wanted a model that could run inside each customer's own IT environment to meet security rules and keep sensitive information private. Frontier cloud APIs were off the table, and an off-the-shelf local model fell short on the task's reasoning demands.</p>
+<img alt="alpha_signal_image_2" border="0" src="https://alphasignal.ai/image/uploads/1797777895840-c19b9080f42031a1.png" style="display:block;width:100%;max-width:560px;height:auto;" width="560"/>
+<p>FermiSense modified the open-source Gemma 4 31B by borrowing the post-training technique used by Inkling 2 Mini. They trained the middle layers for looping using On-Policy Self-Distillation (OPSD).</p>
+<p>In standard distillation, a larger model acts as a teacher and a smaller one as the student. In OPSD, a frozen version of the student model also acts as its own teacher, using extra information such as the ground-truth answers. The student generates its own responses and tunes the parameters of the looped layers to align with the correct teacher responses.</p>
+<p>FermiSense tested two looped variants on a medical-device tender compliance task: a narrow loop repeating 12 middle layers and a wide loop repeating 24 layers. Both trained via OPSD on a small dataset of 61 products in just a few hours on a single GPU.</p>
+<img alt="alpha_signal_image_3" border="0" src="https://alphasignal.ai/image/uploads/1797777865835-c9fbe2b29972510a.png" style="display:block;width:100%;max-width:560px;height:auto;" width="560"/>
+<p>On their unseen tasks, both models peaked at three loops: the narrow loop reached 84.7% accuracy and the wide loop hit 85.9%, beating the base Gemma 4 (83.1%) by 2.8 percentage points while also reducing errors to a sixth of the baseline.</p>
+<p><b>Trade-offs of looped transformers</b></p>
+<p>Looped transformers solve specific bottlenecks, so they require deliberate architecture choices rather than blind drop-in adoption. The benchmarks results of Inkling 2 Mini and Dory 1.0 4B show four engineering constraints to plan around:</p>
+<ul>
+<li><b>Reasoning vs knowledge:</b> Adding loops to a model improves coding, tool calling, and instruction following. However, factual recall doesn’t change. Thinking harder in internal layers cannot retrieve facts missing from the weights.</li>
+<li><b>Less visible reasoning:</b> Because looped models perform more work inside hidden activations instead of producing chain-of-thought (CoT) tokens, developers have less visibility into the model’s reasoning process.</li>
+<li><b>KV cache management:</b> LLMs use key-value (KV) cache to store previous token states so they do not recompute the full conversation on every step. Standard caching saves separate entries for every loop pass, making memory grow linearly with loop count. Dory has an optional “last_loop” mode that only keeps the last loop values, keeping KV memory flat with a minimal accuracy penalty.</li>
+<li><b>New runtime paths:</b> Looped execution requires explicit inference-engine support. Native implementations already exist across vLLM, SGLang, Ollama, and llama.cpp.</li>
+</ul>
+<p>Despite these caveats, looping provides AI applications a new lever to control costs and accuracy. Getting stronger reasoning out of local hardware setups no longer depends solely on waiting for the next generation of GPUs.</p>
+</div>
+</td>
+</tr>
+</table>
+</body></html>

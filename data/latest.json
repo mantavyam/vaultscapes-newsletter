@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "18-12-2026",
-  "iso_date": "2026-12-18",
-  "subject": "Anthropic $100M 🧬, Mistral NemoChonks 🚀, Claude 60-lang 🎙️",
-  "intro": "AI is quietly eating science whole. Anthropic had Claude scan public genomic data and surface tens of thousands of biology leads , then backed the best ones with $100M in grants. That's not a product launch, that's a research department. Meanwhile Mistral dropped two open-weight models matching frontier performance at a fraction of the size. The efficiency race is real. AI is no longer just a tool. It's becoming the researcher, the lab partner. The stack is collapsing.",
-  "read_time": "5 min 32 sec",
+  "date": "21-12-2026",
+  "iso_date": "2026-12-21",
+  "subject": "OpenAI sees your screen now—15 voices, zero extra tokens used",
+  "intro": "AI is getting eyes, speed, and guardrails all in the same week. OpenAI and Google both shipped faster, more capable models. But the real story is what they're pointing at: agents that see your world and act in it. Which makes NVIDIA's NOCA timing almost poetic. As agents gain more senses and autonomy, someone has to ask who's actually in control. We're watching capability and safety race each other. Place your bets.",
+  "read_time": "5 min 34 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "Anthropic backs Claude's molecular biology discoveries with $100M in research grants",
+      "headline": "OpenAI ships GPT-Live-1.2 with live video , screen sharing, and 15 new voices",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Anthropic ships live translation and voice dictation in 60 languages to Claude",
+      "headline": "Google DeepMind drops Gemini Helium , a fast model built for coding and complex tasks",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "Mistral drops two open-weight models that beat DeepSeek at 33% smaller size",
+      "headline": "NVIDIA releases open framework to keep AI agents from going out of bounds",
       "news_id": "news-3"
     }
   ],
@@ -27,78 +27,81 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "Anthropic backs Claude's molecular biology discoveries with $100M in research grants",
+      "headline": "OpenAI ships GPT-Live-1.2 with live video, screen sharing, and 15 new voices",
       "likes": null,
-      "body": "Anthropic just pointed Claude at mountains of public DNA data, and it came back with tens of thousands of possible biology discoveries . That's not a typo. Think of it like this: Claude agents read patterns in raw genomic data the same way you'd grep through logs, except the output is potential scientific ideas. Anthropic's scientists picked the best ones and published them as an open catalog called Claude Conjectures . Some of what Claude found is genuinely strange: None of this is confirmed yet. Some ideas will be wrong. But Anthropic is putting $100M in grants behind it. Academic and nonprofit labs can apply per conjecture and get $120,000 cash plus $100,000 in Claude credits . You keep your results, publish freely, and apply for more funding as you share progress. The full catalog is live at conjectures.claude.com.",
+      "body": "OpenAI just shipped GPT-Live-1.2 , and it can listen, talk, and watch your camera all at once. No waiting for you to finish speaking. No turn-taking. It just... flows. Point your phone at anything and ask about it. Stuck assembling furniture? Show it. Lost reading a foreign sign? Show it. Debugging something on your screen? Share it. It sees what you see and talks you through it in real time. To try it: open ChatGPT on iOS or Android, start a voice chat, tap the video icon top-right. Done. Turning on video does not eat into your usage limit faster. And if you are building, the full API supports GPT-Live-1.2 including video.",
       "bullets": [
-        "Viruses that may read DNA in groups of 8 or 16 letters, not the usual 3",
-        "A possible new family of smell receptors hiding in shark genomes",
-        "Bacteria that might naturally edit DNA, similar to tools already in human clinical trials"
+        "Live video : chat about whatever your camera sees",
+        "Screen sharing : show what's happening on your phone",
+        "Better at following spoken instructions, including how much detail you want",
+        "15 new voices, more natural accents across languages"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797598808891-1db2f6e3124ab51a.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=1hNUwZXICZORmLSRy&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "image_url": "https://alphasignal.ai/image/uploads/1797858026038-816ec3908f163d89.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=13uCGjWPUpJqa4H8D&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Anthropic ships live translation and voice dictation in 60 languages to Claude",
+      "headline": "Google DeepMind drops Gemini Helium, a fast model built for coding and complex tasks",
       "likes": null,
-      "body": "Claude just got a lot more useful outside its own app. Three new voice features just dropped, and they change how you can actually use Claude day to day. Quick Write is the big one for desktop. Enable it in the Claude desktop app (Mac, Windows, or Linux), click anywhere you want to type, hold a shortcut, and speak. The text appears right there, no copy-pasting needed. Claude also cleans up your speech automatically, so rambling becomes clean text. Works in almost any app or website, free on all plans. Quick Write does not work in password fields or terminals, which makes sense. Your audio is not stored.",
+      "body": "Google just shipped Gemini Helium , a faster and cheaper replacement for Gemini Hydrogen. Same smarts, way less overhead. The big deal? 40% fewer output tokens than Hydrogen at the same intelligence level. That means faster responses and lower bills, especially if you're running lots of requests. Here's what makes it useful for building things: You can start using it now via the Gemini API, Google AI Studio, and Antigravity. It's also the new default model powering the Gemini agent.",
       "bullets": [
-        "Quick Write : hold a shortcut, speak, text appears in any app. Free on all plans.",
-        "Live Translation : two people share one phone, Claude translates both sides out loud in real time. Pro, Max, Ultra only.",
-        "Voice Tasks : tell Claude by voice to build a slide deck or edit a spreadsheet, keep talking while it works.",
-        "60 languages for dictation, 50 for voice mode , up from just 15 before."
+        "Runs as a parallel subagent (a helper model doing smaller tasks at the same time) alongside the larger Gemini Neon model in Antigravity",
+        "Makes targeted code edits instead of rewriting everything around it, cutting cancelled or reverted edits by 40%",
+        "Cuts unrequested actions by more than half compared to Hydrogen",
+        "Priced at $1.50/$7.50 per 1M tokens , roughly 25% below comparable OpenAI and Anthropic models",
+        "Scores 52% on AutomationBench vs. Hydrogen's 44%"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797598808790-3ca2c6d1c7cb8b7b.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=bf5AHfMfcXLrBnWJ&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "image_url": "https://alphasignal.ai/image/uploads/1797858022896-355e58e656793d77.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=1kqNuYqjLyMA03dQO&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "Mistral drops two open-weight models that beat DeepSeek at 33% smaller size",
+      "headline": "NVIDIA releases open framework to keep AI agents from going out of bounds",
       "likes": null,
-      "body": "Mistral just dropped two new open models: Mistral 5 Nano and Flash , nicknamed the NemoChonks. Built with NVIDIA, these are the most capable open models ever at their size. Here is what makes them different. Both use a trick called Mixture of Experts (MoE), meaning the model has lots of parameters stored, but only activates a small slice of them per request. So Nano has 95B parameters total but only uses 7B at a time , keeping it fast and cheap. You can grab the weights on Hugging Face, hit them via the Mistral API, or try them on OpenRouter today.",
+      "body": "AI agents that control your computer are useful. They can click through legacy desktop apps, fill out supplier portals, and run terminal commands. But there's a real problem: the agent acts with your full login authority , and it reads untrusted web pages and emails all day. One bad prompt injection and it could do something you never asked for. NVIDIA just open-sourced NOCA (NVIDIA-Labs Open Computer Agent) to tackle this. The key idea: don't trust the model to police itself. Instead, put hard rules in the code around it. The five external controls are: In tests, NOCA clicked a prompt-injected dangerous button 0 out of 14 times. It's open-source under Apache 2.0 , so you can clone it, swap in your own model, and test your own safety ideas.",
       "bullets": [
-        "Nano runs on a single H100 GPU and costs $0.105 per million input tokens",
-        "Flash matches DeepSeek and Qwen at 33% smaller size, at $0.21 per million input tokens",
-        "Both support a 1M token context window , text plus image input, and tool calls",
-        "Both are open-weight under a modified MIT license, so you can download and self-host"
+        "Credentials stay hidden from the agent, only shared when the task needs them",
+        "Actions are cancelled if the screen changed since the agent last looked",
+        "Accidental repeated actions are blocked",
+        "Human approvals are locked to the exact action reviewed",
+        "Tasks only close when verifiable evidence is recorded"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797598809422-bb58f4b96f1ac60e.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=LwyXl0ODSvYZ8kNV&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "image_url": "https://alphasignal.ai/image/uploads/1797858022794-3cafd5c1d1525886.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=153FYWbOck2H13dC4&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Claude Code desktop update lets you add requests mid-task",
+      "headline": "OpenAI models optimize a custom AI chip kernel to 97% peak performance in 28 hours",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=2yoOLmz3QW56pbBx&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=11VDdHf1BP5NA1MfI&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     },
     {
       "rank": 2,
-      "headline": "Opensky runs a voice desktop agent fully offline on Mac and Windows after one 1.9 GB download",
+      "headline": "Google Antigravity ships AI theme builder that turns screenshots into custom dev environments",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=1KcA0SUvR0Ld6Evp&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=oNlVAyrvAbSJ6rsP&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     },
     {
       "rank": 3,
-      "headline": "Ternary Loyal 6GB scores 84.2 on τ³-bench, beating the full 16-bit Qwen 3.8 27B at 72.8",
+      "headline": "Mistral drops a 95B mixture-of-experts model that runs on a single GPU",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=fjGD9neywGUauEHK&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=1r4evDy35whDyDXU&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     },
     {
       "rank": 4,
-      "headline": "Unsloth ships DeepSeek V4.1 Flash GGUF with up to 3x faster inference",
+      "headline": "New model generates camera-controlled 360° video from just a few photos",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=iR9rdeQUCXP1HlFo&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=1Bl5q5dgIfmeNk9HY&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     },
     {
       "rank": 5,
-      "headline": "mmVAR generates paired radiographs and segmentation masks from text in low-data settings",
+      "headline": "DeepSeek V4.1 Flash gets a 2.9 bpw quantized build sized for dual NVIDIA DGX Spark",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=2814864a31d19dd1&lid=KN5TK81vyvhLdcwF&mid=6d3b6285-d24a-4b82-a91f-c91e881dab46"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=AqJmCt22Wk80somq&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
     }
   ]
 }
