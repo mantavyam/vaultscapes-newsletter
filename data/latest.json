@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "21-12-2026",
-  "iso_date": "2026-12-21",
-  "subject": "OpenAI sees your screen now—15 voices, zero extra tokens used",
-  "intro": "AI is getting eyes, speed, and guardrails all in the same week. OpenAI and Google both shipped faster, more capable models. But the real story is what they're pointing at: agents that see your world and act in it. Which makes NVIDIA's NOCA timing almost poetic. As agents gain more senses and autonomy, someone has to ask who's actually in control. We're watching capability and safety race each other. Place your bets.",
-  "read_time": "5 min 34 sec",
+  "date": "22-12-2026",
+  "iso_date": "2026-12-22",
+  "subject": "🤖 Anthropic Claude Sonnet 5.6 beats Opus 5.5 at half the cost",
+  "intro": "The theme today is simple: more capability, same or lower price. Anthropic's Sonnet 5.6 now beats the old Opus at coding, for half the cost. OpenAI's GPT-Ada reportedly cut a $100M hardware bill by 72%. Google put agent control in your pocket. We're watching intelligence get cheaper in real time. That's the actual story. The labs aren't just racing on benchmarks anymore. They're racing on value per dollar. And we're all winning.",
+  "read_time": "5 min 31 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "OpenAI ships GPT-Live-1.2 with live video , screen sharing, and 15 new voices",
+      "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with stronger coding and analysis",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Google DeepMind drops Gemini Helium , a fast model built for coding and complex tasks",
+      "headline": "OpenAI Voyager gives partners early access to GPT-Ada in Codex, the API and partner platforms",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "NVIDIA releases open framework to keep AI agents from going out of bounds",
+      "headline": "Kick off remote agents with no laptop using Google's new Antigravity mobile app",
       "news_id": "news-3"
     }
   ],
@@ -27,81 +27,77 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "OpenAI ships GPT-Live-1.2 with live video, screen sharing, and 15 new voices",
+      "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with stronger coding and analysis",
       "likes": null,
-      "body": "OpenAI just shipped GPT-Live-1.2 , and it can listen, talk, and watch your camera all at once. No waiting for you to finish speaking. No turn-taking. It just... flows. Point your phone at anything and ask about it. Stuck assembling furniture? Show it. Lost reading a foreign sign? Show it. Debugging something on your screen? Share it. It sees what you see and talks you through it in real time. To try it: open ChatGPT on iOS or Android, start a voice chat, tap the video icon top-right. Done. Turning on video does not eat into your usage limit faster. And if you are building, the full API supports GPT-Live-1.2 including video.",
+      "body": "Anthropic just dropped Claude Opus 5.6 and Sonnet 5.6 , and there is a lot to unpack here. The big story: Sonnet 5.6 now beats the old Opus 5.5 at coding, at half the price . That is a real shift in what you get for free or cheap. Here is what each model actually does better: For building agents, you can use Opus for hard reasoning and pass routine steps to Sonnet to keep costs down. Both models are live now across Claude apps and the API.",
       "bullets": [
-        "Live video : chat about whatever your camera sees",
-        "Screen sharing : show what's happening on your phone",
-        "Better at following spoken instructions, including how much detail you want",
-        "15 new voices, more natural accents across languages"
+        "Opus 5.6 is sharper at 3D work, physical simulations, and visual reasoning. It can build and animate 3D scenes using code, and it now reads sources more carefully before answering.",
+        "Sonnet 5.6 is the new free-tier default. It fixed 34% more design bugs than Sonnet 5.5, and handles heavy document review without falling apart.",
+        "API pricing is unchanged. Opus stays at $4/$20 per million tokens, Sonnet at $2/$10."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797858026038-816ec3908f163d89.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=13uCGjWPUpJqa4H8D&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "image_url": "https://alphasignal.ai/image/uploads/1797944408821-6dbdefa1a1a15b1a.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=1xfFSAwF9THn0yEki&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Google DeepMind drops Gemini Helium, a fast model built for coding and complex tasks",
+      "headline": "OpenAI Voyager gives partners early access to GPT-Ada in Codex, the API and partner platforms",
       "likes": null,
-      "body": "Google just shipped Gemini Helium , a faster and cheaper replacement for Gemini Hydrogen. Same smarts, way less overhead. The big deal? 40% fewer output tokens than Hydrogen at the same intelligence level. That means faster responses and lower bills, especially if you're running lots of requests. Here's what makes it useful for building things: You can start using it now via the Gemini API, Google AI Studio, and Antigravity. It's also the new default model powering the Gemini agent.",
+      "body": "OpenAI just launched Voyager , a program giving select organizations early access to frontier models before they go public. The first model is GPT-Ada , named after Ada Lovelace, the mathematician who imagined machines could one day create art. So what can it actually do? A lot. You can access GPT-Ada through Codex or the API. The open-source JS engine, jillclimb, is already available to explore. Access is application-based for now. If your team has a hard problem, you can apply directly through OpenAI.",
       "bullets": [
-        "Runs as a parallel subagent (a helper model doing smaller tasks at the same time) alongside the larger Gemini Neon model in Antigravity",
-        "Makes targeted code edits instead of rewriting everything around it, cutting cancelled or reverted edits by 40%",
-        "Cuts unrequested actions by more than half compared to Hydrogen",
-        "Priced at $1.50/$7.50 per 1M tokens , roughly 25% below comparable OpenAI and Anthropic models",
-        "Scores 52% on AutomationBench vs. Hydrogen's 44%"
+        "Designed a full CPU from scratch, wrote the code, and booted Linux in simulation",
+        "Boosted another model's coding throughput by over 30% at the same speed",
+        "Potentially cut a $100M hardware bill down to $28M through smarter code",
+        "Built a JavaScript engine in two days, written in Rust (and it's open-source)",
+        "Controlled a robot handling tasks it had never seen before"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797858022896-355e58e656793d77.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=1kqNuYqjLyMA03dQO&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "image_url": "https://alphasignal.ai/image/uploads/1797944407084-8c40aabf4038cab7.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=142pvltfYGtSzhAa1&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "NVIDIA releases open framework to keep AI agents from going out of bounds",
+      "headline": "Kick off remote agents with no laptop using Google's new Antigravity mobile app",
       "likes": null,
-      "body": "AI agents that control your computer are useful. They can click through legacy desktop apps, fill out supplier portals, and run terminal commands. But there's a real problem: the agent acts with your full login authority , and it reads untrusted web pages and emails all day. One bad prompt injection and it could do something you never asked for. NVIDIA just open-sourced NOCA (NVIDIA-Labs Open Computer Agent) to tackle this. The key idea: don't trust the model to police itself. Instead, put hard rules in the code around it. The five external controls are: In tests, NOCA clicked a prompt-injected dangerous button 0 out of 14 times. It's open-source under Apache 2.0 , so you can clone it, swap in your own model, and test your own safety ideas.",
+      "body": "Google just dropped a native Antigravity mobile app for Android and iOS. Think of Antigravity as a platform where AI agents write code, run tests, and browse docs for you. Now you can manage all of that from your phone. Before this, a stuck agent just sat there waiting until you got back to your laptop. Now you get push notifications the moment an agent finishes or needs your input. There are two modes to know about: You can review code changes line by line, and approve or reject terminal commands before the agent runs them. That last part matters: you stay in control. Available on Play Store and App Store now, though not yet in the EU, UK, or Switzerland.",
       "bullets": [
-        "Credentials stay hidden from the agent, only shared when the task needs them",
-        "Actions are cancelled if the screen changed since the agent last looked",
-        "Accidental repeated actions are blocked",
-        "Human approvals are locked to the exact action reviewed",
-        "Tasks only close when verifiable evidence is recorded"
+        "Remote Agents : tasks run on Google's cloud servers, so your laptop can be completely off. Connect a GitHub repo, kick off a task, walk away.",
+        "Remote Control : pairs with your desktop app or CLI over an encrypted connection. You watch live progress and steer the agent in real time from your phone."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1797858022794-3cafd5c1d1525886.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=153FYWbOck2H13dC4&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "image_url": "https://alphasignal.ai/image/uploads/1797944407881-cdd636d8974cdfd2.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=gALMOkSBC4sgRTJz&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "OpenAI models optimize a custom AI chip kernel to 97% peak performance in 28 hours",
+      "headline": "Gemini's Import memory setting brings over your preferences and past chats from other AI apps",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=11VDdHf1BP5NA1MfI&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=SGKMPzaobnfmpmu1&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     },
     {
       "rank": 2,
-      "headline": "Google Antigravity ships AI theme builder that turns screenshots into custom dev environments",
+      "headline": "Given only pre- and post-fix binaries, GPT-6.2 Cyber built a working exploit in nearly every case",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=oNlVAyrvAbSJ6rsP&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=gT8Kb1u6KkBvs1ff&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     },
     {
       "rank": 3,
-      "headline": "Mistral drops a 95B mixture-of-experts model that runs on a single GPU",
+      "headline": "MiniMax drops open video model that transforms reference photos into cinematic scenes",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=1r4evDy35whDyDXU&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=10A5qqAUzYf14nvHK&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     },
     {
       "rank": 4,
-      "headline": "New model generates camera-controlled 360° video from just a few photos",
+      "headline": "Uncensored Muse Glimmer 1.5 30B fits in 16.94 GB at 94% top-1 agreement",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=1Bl5q5dgIfmeNk9HY&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=1dwRv7EW1uCbtSHpm&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     },
     {
       "rank": 5,
-      "headline": "DeepSeek V4.1 Flash gets a 2.9 bpw quantized build sized for dual NVIDIA DGX Spark",
+      "headline": "How LLMs are making interactive 3D chemical engineering simulators easier to build",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=ecbd198db214f42e&lid=AqJmCt22Wk80somq&mid=44f5f2b3-1abc-4cdf-8a5f-b437ed3fee34"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=56738ebdaf9afb23&lid=1nk4vEHqwfBRt6c1q&mid=5dd993e6-b4c2-4835-bcad-ea6a4578f785"
     }
   ]
 }

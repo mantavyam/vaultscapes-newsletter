@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-21T22:21:46Z",
+  "updated_at": "2026-12-22T20:40:27Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "22-12-2026",
+      "iso_date": "2026-12-22",
+      "type": "digest",
+      "subject": "🤖 Anthropic Claude Sonnet 5.6 beats Opus 5.5 at half the cost",
+      "path": "data/2026/12-December/22-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/22-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/22-12-2026.html",
+      "headlines": [
+        "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with stronger coding and analysis",
+        "OpenAI Voyager gives partners early access to GPT-Ada in Codex, the API and partner platforms",
+        "Kick off remote agents with no laptop using Google's new Antigravity mobile app"
+      ]
+    },
     {
       "date": "21-12-2026",
       "iso_date": "2026-12-21",
