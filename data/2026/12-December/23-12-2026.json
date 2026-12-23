@@ -1,0 +1,97 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "23-12-2026",
+  "iso_date": "2026-12-23",
+  "subject": "🤖 Figure's 400-robot lab: 288 training loops per day",
+  "intro": "Figure opened The Loop, where 400 F.03 humanoid robots wash dishes autonomously and upload results every five minutes, for 288 training rounds a day. The goal is to prove a recipe that works in one building also works across 400 separate homes. Mistral shipped open-weight Flash and Nano models, with Nano re-solving four Erdős problems on a laptop for under $3. The cost numbers are self-reported, so we'd want independent reruns before treating them as settled.",
+  "read_time": "5 min 32 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "Figure opens a 400-robot lab that retrains itself every 5 minutes",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Mistral launches open-weight science models that solved four Erdős problems for under $3",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "Claude now saves your logins and signs into websites on your behalf",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "Figure opens a 400-robot lab that retrains itself every 5 minutes",
+      "likes": null,
+      "body": "Figure shipped The Loop , a facility where 400 F.03 humanoid robots train on dishwashing and share what they learn every five minutes. Each robot runs fully on its own at a sink and dishwasher station, no human guidance. Every five minutes, the whole fleet uploads its successes and failures to a shared training system. Figure fine-tunes its largest model on that data and pushes updated instructions back to all 400 robots wirelessly. That cycle repeats continuously, which works out to 288 training rounds per day . The robots learn through reinforcement learning, where the robot's decision-making model gets rewarded for correct moves and penalized for failures, so it improves over time. Running 400 robots in parallel under similar physical conditions means Figure can split the fleet into groups, test different learning algorithms side by side, and tell real improvements from random noise. The stated goal is to find a training recipe that works at 400 robots in one building, then apply it to 400 robots in 400 separate homes .",
+      "bullets": [],
+      "image_url": "https://alphasignal.ai/image/uploads/1798030827218-77d7d71e30dae958.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=16DAaXycKxw7klEsD&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Mistral launches open-weight science models that solved four Erdős problems for under $3",
+      "likes": null,
+      "body": "Mistral shipped two new open-weight models, Mistral 5 Flash and Nano , and a dedicated science research team called Mistral Discovery . Flash now leads all open-weight models on research-level math and physics benchmarks, beating Claude Sonnet 5.1 on RiemannBench and CritPt. Both models are free to download from Hugging Face and run on standard academic hardware. Nano is small enough to run on a laptop, and in one test it re-solved four unsolved Erdős problems (classic hard math puzzles) for under $3 in compute costs. In one demo, a grad student fed Flash a paper and some GPU code, and Flash rewrote the GPU-specific parts to run entirely in a web browser, simulating hundreds of thousands of fluid particles in real time. Mistral Discovery is also hiring scientists and research interns across math, physics, chemistry, biology, and medicine.",
+      "bullets": [
+        "Flash leads open-weight models on research-level math and physics",
+        "Nano re-solved four Erdős problems for under $3 on a laptop",
+        "Both models are open-weight and available on Hugging Face"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798030826712-dd5e6a6b9b30cf0f.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=xWV29GtdMi4drADg&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "Claude now saves your logins and signs into websites on your behalf",
+      "likes": null,
+      "body": "Anthropic ships saved logins for Claude browser tasks in beta, letting Claude sign in to websites on your behalf so it can keep working without stopping to ask for a password. When Claude needs to access a site, it pulls the saved credential and fills the login form itself. The password goes directly into the site's form field; Claude never sees it in the conversation. Saved passwords expire after 90 days. Two approval modes are available: Many banks and single sign-on providers are excluded. The beta runs on web, Mac, and iOS, works in Claude and Claude Duet, and is available to Pro, Max, and Ultra subscribers in the US. You can remove any saved login in Settings.",
+      "bullets": [
+        "Ask every time (default) : you confirm each sign-in with a passkey, a device-based key stored in something like Apple Passwords or 1Password. Anthropic does not hold the encryption key for these credentials.",
+        "Always allow : Claude signs in without prompting, which lets scheduled background tasks run unattended. Anthropic holds the encryption key in this mode."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798030825612-e7195d5675ced8b6.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=1Ahd8q7n1FZj3wZ69&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Meta open-sources a music splitter that separates songs into 12 instrument tracks",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=1glCn1JvgjNddEgmj&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    },
+    {
+      "rank": 2,
+      "headline": "Meta releases open-source tool to run 30B Muse models locally without an API key",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=wb5C20l1C7LZzjwy&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    },
+    {
+      "rank": 3,
+      "headline": "Apple releases open-source image-to-3D model that runs in 0.2 seconds",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=hbUHbVB4g7Joo7gK&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    },
+    {
+      "rank": 4,
+      "headline": "Caramel-2 is a free open-source 1.1B voice model that runs offline on a Mac",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=1ahFkWLlNwlRi7g14&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    },
+    {
+      "rank": 5,
+      "headline": "Open-source Chrome extension uses LLMs to speed up medical study data extraction",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=XolYIHylYgLy2L9k&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+    }
+  ]
+}

@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-22T20:40:27Z",
+  "updated_at": "2026-12-23T20:26:24Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "23-12-2026",
+      "iso_date": "2026-12-23",
+      "type": "digest",
+      "subject": "🤖 Figure's 400-robot lab: 288 training loops per day",
+      "path": "data/2026/12-December/23-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/23-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/23-12-2026.html",
+      "headlines": [
+        "Figure opens a 400-robot lab that retrains itself every 5 minutes",
+        "Mistral launches open-weight science models that solved four Erdős problems for under $3",
+        "Claude now saves your logins and signs into websites on your behalf"
+      ]
+    },
     {
       "date": "22-12-2026",
       "iso_date": "2026-12-22",
