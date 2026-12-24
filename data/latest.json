@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "23-12-2026",
-  "iso_date": "2026-12-23",
-  "subject": "🤖 Figure's 400-robot lab: 288 training loops per day",
-  "intro": "Figure opened The Loop, where 400 F.03 humanoid robots wash dishes autonomously and upload results every five minutes, for 288 training rounds a day. The goal is to prove a recipe that works in one building also works across 400 separate homes. Mistral shipped open-weight Flash and Nano models, with Nano re-solving four Erdős problems on a laptop for under $3. The cost numbers are self-reported, so we'd want independent reruns before treating them as settled.",
-  "read_time": "5 min 32 sec",
+  "date": "24-12-2026",
+  "iso_date": "2026-12-24",
+  "subject": "Kimi K3.2 Flash: 1M context, video input, 88% cheaper output",
+  "intro": "Moonshot ships Kimi K3.2 Flash at $0.30 per million input tokens, about 12% of what K3.1 Pro costs on output, with a 1M token context window and native video input. Z.ai's GLM-5.4 is a 754B-parameter model that runs a 28-layer block twice per forward pass, reaching 106 layer executions per token. Z.ai claims that matches the reasoning depth of a 2-3 trillion parameter model. We'd want that Loop Transformer claim reproduced outside Z.ai before treating it as settled.",
+  "read_time": "5 min 38 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "Figure opens a 400-robot lab that retrains itself every 5 minutes",
+      "headline": "Paid ChatGPT plans get layered sound effects , ambience, music and speech generation",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Mistral launches open-weight science models that solved four Erdős problems for under $3",
+      "headline": "Z.ai opens GLM-5.4, its first flagship model built on a new transformer design",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "Claude now saves your logins and signs into websites on your behalf",
+      "headline": "Kimi releases fast, cheap model with 1M context and native video input",
       "news_id": "news-3"
     }
   ],
@@ -27,71 +27,78 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "Figure opens a 400-robot lab that retrains itself every 5 minutes",
+      "headline": "Paid ChatGPT plans get layered sound effects, ambience, music and speech generation",
       "likes": null,
-      "body": "Figure shipped The Loop , a facility where 400 F.03 humanoid robots train on dishwashing and share what they learn every five minutes. Each robot runs fully on its own at a sink and dishwasher station, no human guidance. Every five minutes, the whole fleet uploads its successes and failures to a shared training system. Figure fine-tunes its largest model on that data and pushes updated instructions back to all 400 robots wirelessly. That cycle repeats continuously, which works out to 288 training rounds per day . The robots learn through reinforcement learning, where the robot's decision-making model gets rewarded for correct moves and penalized for failures, so it improves over time. Running 400 robots in parallel under similar physical conditions means Figure can split the fleet into groups, test different learning algorithms side by side, and tell real improvements from random noise. The stated goal is to find a training recipe that works at 400 robots in one building, then apply it to 400 robots in 400 separate homes .",
-      "bullets": [],
-      "image_url": "https://alphasignal.ai/image/uploads/1798030827218-77d7d71e30dae958.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=16DAaXycKxw7klEsD&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "body": "OpenAI added a dedicated sound generation model to ChatGPT and Codex, letting you produce high-fidelity stereo audio from text prompts without leaving either tool. The model generates four types of output you can layer together: It works across ChatGPT's reasoning models, but pairing it with GPT-6.3 Astra adds visual sync. Astra can read your scene, align sounds to specific on-screen cues, and refine the whole mix around the action. OpenAI's example is footsteps that follow a character's movements, balanced against background ambience. The model generates new clips from prompts only and cannot edit existing audio files you upload. The feature runs on desktop and web for all paid ChatGPT plans , starting with the Go tier. In ChatGPT, select a higher reasoning level to access it.",
+      "bullets": [
+        "Sound effects and ambient noise",
+        "Instrumental music",
+        "Speech and voiceovers",
+        "Full layered soundscapes mixing all of the above"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798117209981-57d30ef8173f1688.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=13AFz3BEUQ1tC16kr&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Mistral launches open-weight science models that solved four Erdős problems for under $3",
+      "headline": "Z.ai opens GLM-5.4, its first flagship model built on a new transformer design",
       "likes": null,
-      "body": "Mistral shipped two new open-weight models, Mistral 5 Flash and Nano , and a dedicated science research team called Mistral Discovery . Flash now leads all open-weight models on research-level math and physics benchmarks, beating Claude Sonnet 5.1 on RiemannBench and CritPt. Both models are free to download from Hugging Face and run on standard academic hardware. Nano is small enough to run on a laptop, and in one test it re-solved four unsolved Erdős problems (classic hard math puzzles) for under $3 in compute costs. In one demo, a grad student fed Flash a paper and some GPU code, and Flash rewrote the GPU-specific parts to run entirely in a web browser, simulating hundreds of thousands of fluid particles in real time. Mistral Discovery is also hiring scientists and research interns across math, physics, chemistry, biology, and medicine.",
+      "body": "Z.ai released the open weights for GLM-5.4 on Hugging Face, a 754B-parameter model and the first open-source large-scale Loop Transformer. A normal transformer passes each token through its layers once. GLM-5.4's Loop Transformer architecture stores 78 layers but runs a 28-layer block twice, so each token passes through 106 layer executions. Z.ai claims this gives the model reasoning depth comparable to a 2-3 trillion parameter model without storing that many parameters. Other specs from the release: The weights are on Hugging Face under zai-org/GLM-5.4 (780GB MXFP8) or zai-org/GLM-5.4-BF16 (1.5TB). Serving works with SGLang, vLLM, TokenSpeed, and Transformers, though the size means you need a multi-GPU setup to run it.",
       "bullets": [
-        "Flash leads open-weight models on research-level math and physics",
-        "Nano re-solved four Erdős problems for under $3 on a laptop",
-        "Both models are open-weight and available on Hugging Face"
+        "1M token context window with 128K max output",
+        "Accepts text, images, video, and file input (predecessor GLM-5.3 was text-only)",
+        "Scores 55.3% on KingBench 4, ranking first among open-weight models",
+        "Priced at $1.40 per million input tokens and $4.40 per million output tokens on OpenRouter"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798030826712-dd5e6a6b9b30cf0f.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=xWV29GtdMi4drADg&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "image_url": "https://alphasignal.ai/image/uploads/1798117209957-8388938df8f0f0e2.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=ojvachRLGbJ2ahht&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "Claude now saves your logins and signs into websites on your behalf",
+      "headline": "Kimi releases fast, cheap model with 1M context and native video input",
       "likes": null,
-      "body": "Anthropic ships saved logins for Claude browser tasks in beta, letting Claude sign in to websites on your behalf so it can keep working without stopping to ask for a password. When Claude needs to access a site, it pulls the saved credential and fills the login form itself. The password goes directly into the site's form field; Claude never sees it in the conversation. Saved passwords expire after 90 days. Two approval modes are available: Many banks and single sign-on providers are excluded. The beta runs on web, Mac, and iOS, works in Claude and Claude Duet, and is available to Pro, Max, and Ultra subscribers in the US. You can remove any saved login in Settings.",
+      "body": "Moonshot AI shipped Kimi K3.2 Flash , its first smaller, speed-focused model, priced at $0.30 per million input tokens and $1.20 per million output tokens , about 12% of what K3.1 Pro costs on output. The model takes text, images, and video as input and handles up to 1 million tokens of context at once, enough to fit roughly 750,000 words in a single prompt. Moonshot built it for tasks that run at high volume or need fast responses, and left the hardest reasoning jobs to its larger model. Moonshot says K3.1 Pro still outperforms Flash on demanding tasks. Flash is the cheaper worker you run in parallel fleets while Pro handles planning. It is live now in Kimi Work, Kimi Code, Kimi.ai, and the Kimi mobile app. API access and open model weights are coming in the next few weeks.",
       "bullets": [
-        "Ask every time (default) : you confirm each sign-in with a passkey, a device-based key stored in something like Apple Passwords or 1Password. Anthropic does not hold the encryption key for these credentials.",
-        "Always allow : Claude signs in without prompting, which lets scheduled background tasks run unattended. Anthropic holds the encryption key in this mode."
+        "Document processing, information extraction, and classification",
+        "Real-time assistants and browser automation",
+        "Parallel subagent work alongside K3.1 Pro, such as codebase exploration, running tests, and verification"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798030825612-e7195d5675ced8b6.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=1Ahd8q7n1FZj3wZ69&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "image_url": "https://alphasignal.ai/image/uploads/1798117210086-25baf5dac759771f.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=pcNh1fuZLem9NRpB&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Meta open-sources a music splitter that separates songs into 12 instrument tracks",
+      "headline": "VoiceStudio ships open-source voice cloning tool that runs on-device in 646 languages",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=1glCn1JvgjNddEgmj&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=Vc1y8tj96G5ugA9E&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     },
     {
       "rank": 2,
-      "headline": "Meta releases open-source tool to run 30B Muse models locally without an API key",
+      "headline": "Open-source tool tracks human poses and heart rate using only WiFi signals",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=wb5C20l1C7LZzjwy&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=GeLeRfsBTGfu86Pl&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     },
     {
       "rank": 3,
-      "headline": "Apple releases open-source image-to-3D model that runs in 0.2 seconds",
+      "headline": "Haas-ja-v1.5 transcribes an hour of Japanese audio in about 0.16 s on one NVIDIA H200",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=hbUHbVB4g7Joo7gK&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=1Ee6MX8yjouZPdcfW&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     },
     {
       "rank": 4,
-      "headline": "Caramel-2 is a free open-source 1.1B voice model that runs offline on a Mac",
+      "headline": "New framework adapts frozen time-series models to city forecasting without retraining",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=1ahFkWLlNwlRi7g14&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=V1dAYfsX236qDZMV&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     },
     {
       "rank": 5,
-      "headline": "Open-source Chrome extension uses LLMs to speed up medical study data extraction",
+      "headline": "New framework boosts coding agent task success from 54% to 93% with optimized instructions",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=7f7988edeb4a9c68&lid=XolYIHylYgLy2L9k&mid=3cb9438f-7668-4aee-ba4d-2279a09c581e"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=ejwMJHBPkLWqN3MH&mid=27123932-8d06-47ca-ba56-e3980c50499d"
     }
   ]
 }

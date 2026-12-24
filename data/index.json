@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-23T20:26:24Z",
+  "updated_at": "2026-12-24T20:27:24Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "24-12-2026",
+      "iso_date": "2026-12-24",
+      "type": "digest",
+      "subject": "Kimi K3.2 Flash: 1M context, video input, 88% cheaper output",
+      "path": "data/2026/12-December/24-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/24-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/24-12-2026.html",
+      "headlines": [
+        "Paid ChatGPT plans get layered sound effects, ambience, music and speech generation",
+        "Z.ai opens GLM-5.4, its first flagship model built on a new transformer design",
+        "Kimi releases fast, cheap model with 1M context and native video input"
+      ]
+    },
     {
       "date": "23-12-2026",
       "iso_date": "2026-12-23",
