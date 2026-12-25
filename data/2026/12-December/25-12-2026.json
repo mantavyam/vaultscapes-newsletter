@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "25-12-2026",
+  "iso_date": "2026-12-25",
+  "subject": "OpenAI GPT-Ada 🎬, Anthropic Claude messaging 🤖, GitHub Spec Kit 📋",
+  "intro": "OpenAI previewed GPT-Ada , a model that writes code to drive professional 3D tools and build fully editable animated scenes. To animate a single scarf in wind, it simulated 7,488 interconnected points. GitHub's Spec Kit works with Copilot and enforces a spec-before-code loop, so agents plan and get reviewed at each step before they touch implementation.",
+  "read_time": "5 min 18 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "OpenAI's GPT-Ada model lets artists animate physics , sound, and 3D scenes with prompts",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Anthropic lets Claude agents message each other across separate projects",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top Repo",
+      "headline": "GitHub releases open-source toolkit to give coding agents structured specs and templates",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "OpenAI's GPT-Ada model lets artists animate physics, sound, and 3D scenes with prompts",
+      "likes": null,
+      "body": "OpenAI previewed GPT-Ada , a model in its Voyager program , that writes code and drives professional 3D tools to build fully editable animated scenes. Voyager is OpenAI's early-access program for select studios and research organizations. GPT-Ada treats an animation as a program tied to a structured scene, so every object, camera, light, and material stays independently editable. You can prompt it to change a camera angle, swap a character, or linger on a reflection, then finish specific frames by hand. The model also handles physics simulation and sound. It simulated 7,488 interconnected points to animate a single scarf in wind, and it matches sound effects to on-screen action down to the timing of each physical event. Access is gated through the Voyager program . No pricing or public availability has been announced.",
+      "bullets": [
+        "Generates code that calls simulation and rendering subsystems inside professional 3D tools",
+        "Simulates object breakup, so a sail's motion at the moment it detaches determines how it spins away",
+        "Can convert an animated scene into a playable game environment"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798203609141-1153141ef25811f4.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=17gYy47bCUqiJG9Ve&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Anthropic lets Claude agents message each other across separate projects",
+      "likes": null,
+      "body": "Anthropic added cross-project messaging to Claude Code Projects , so one project can query another and pull the answer back into your current chat. Each Claude Code Project keeps its own separate memory and context. Before this, if you needed information from a different project, you had to switch manually and copy things over. Now Claude sends a message to the other project, gets the response, and surfaces it in your active conversation without you leaving the current chat. You can keep projects scoped and separate and still pull information across them on demand.",
+      "bullets": [
+        "Claude shows you the outgoing message before it sends, so you can review it first.",
+        "You can disable messaging for any project individually in that project's settings.",
+        "Available on Pro, Max, and Ultra plans."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798203607174-0f76ece9dbb3fb82.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=1t3DTX8ZZYL6RqWya&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    },
+    {
+      "id": "news-3",
+      "category": "Top Repo",
+      "headline": "GitHub releases open-source toolkit to give coding agents structured specs and templates",
+      "likes": null,
+      "body": "GitHub shipped Spec Kit , an open source toolkit that gives AI coding agents structured workflows for building features, fixing bugs, and evaluating ideas before writing code. It installs as a CLI and works with GitHub Copilot and other supported agents. Spec Kit is built around Spec-Driven Development , where you describe what to build in plain language and the agent turns that into a spec, a plan, tasks, and then code, one step at a time. You review each output before moving forward. Bug fixing and idea assessment ship as optional extensions you add separately. You need Python 3.11+ and uv. Install with uv tool install specify-cli , then run specify init to create a project. It runs on Linux, macOS, and Windows. The license is MIT.",
+      "bullets": [
+        "SDD flow: constitution, specify, plan, tasks, implement, converge",
+        "Bug flow: assess cause, apply fix, verify with a verified/partial/failed verdict",
+        "Idea flow: intake, research, define, shape, decide, outputs a go/needs-clarification/kill decision"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798203606932-5e8ea35f17cb2da7.jpg",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=Rzva9QIvuONeEcBy&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Codex CLI: OpenAI's Apache-2.0 coding agent runs locally on Mac, Linux and Windows",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=Rfw7qQE5mqOjMytv&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    },
+    {
+      "rank": 2,
+      "headline": "Sakana AI trains LongTail-TTS on HardToRead synthetic speech to pronounce literary kanji accurately",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=BGdgFf96fqm7hMpN&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    },
+    {
+      "rank": 3,
+      "headline": "Atlas beats prior novel view synthesis methods in nearly every setting, from dense to sparse inputs",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=1hUnC5TMXjM1gcaCE&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    },
+    {
+      "rank": 4,
+      "headline": "Riemann-8K dataset trains open models to solve math proofs they previously couldn't touch",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=crEVxPZ6LUhQAtjZ&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    },
+    {
+      "rank": 5,
+      "headline": "Hidden Rule splits tracked targets into purple and amber by motion and gives you 20 seconds to guess why",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=lrKrlT4SACLfskNH&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
+    }
+  ]
+}

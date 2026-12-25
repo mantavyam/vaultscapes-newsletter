@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "24-12-2026",
-  "iso_date": "2026-12-24",
-  "subject": "Kimi K3.2 Flash: 1M context, video input, 88% cheaper output",
-  "intro": "Moonshot ships Kimi K3.2 Flash at $0.30 per million input tokens, about 12% of what K3.1 Pro costs on output, with a 1M token context window and native video input. Z.ai's GLM-5.4 is a 754B-parameter model that runs a 28-layer block twice per forward pass, reaching 106 layer executions per token. Z.ai claims that matches the reasoning depth of a 2-3 trillion parameter model. We'd want that Loop Transformer claim reproduced outside Z.ai before treating it as settled.",
-  "read_time": "5 min 38 sec",
+  "date": "25-12-2026",
+  "iso_date": "2026-12-25",
+  "subject": "OpenAI GPT-Ada 🎬, Anthropic Claude messaging 🤖, GitHub Spec Kit 📋",
+  "intro": "OpenAI previewed GPT-Ada , a model that writes code to drive professional 3D tools and build fully editable animated scenes. To animate a single scarf in wind, it simulated 7,488 interconnected points. GitHub's Spec Kit works with Copilot and enforces a spec-before-code loop, so agents plan and get reviewed at each step before they touch implementation.",
+  "read_time": "5 min 18 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "Paid ChatGPT plans get layered sound effects , ambience, music and speech generation",
+      "headline": "OpenAI's GPT-Ada model lets artists animate physics , sound, and 3D scenes with prompts",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Z.ai opens GLM-5.4, its first flagship model built on a new transformer design",
+      "headline": "Anthropic lets Claude agents message each other across separate projects",
       "news_id": "news-2"
     },
     {
-      "category": "Top News",
-      "headline": "Kimi releases fast, cheap model with 1M context and native video input",
+      "category": "Top Repo",
+      "headline": "GitHub releases open-source toolkit to give coding agents structured specs and templates",
       "news_id": "news-3"
     }
   ],
@@ -27,78 +27,76 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "Paid ChatGPT plans get layered sound effects, ambience, music and speech generation",
+      "headline": "OpenAI's GPT-Ada model lets artists animate physics, sound, and 3D scenes with prompts",
       "likes": null,
-      "body": "OpenAI added a dedicated sound generation model to ChatGPT and Codex, letting you produce high-fidelity stereo audio from text prompts without leaving either tool. The model generates four types of output you can layer together: It works across ChatGPT's reasoning models, but pairing it with GPT-6.3 Astra adds visual sync. Astra can read your scene, align sounds to specific on-screen cues, and refine the whole mix around the action. OpenAI's example is footsteps that follow a character's movements, balanced against background ambience. The model generates new clips from prompts only and cannot edit existing audio files you upload. The feature runs on desktop and web for all paid ChatGPT plans , starting with the Go tier. In ChatGPT, select a higher reasoning level to access it.",
+      "body": "OpenAI previewed GPT-Ada , a model in its Voyager program , that writes code and drives professional 3D tools to build fully editable animated scenes. Voyager is OpenAI's early-access program for select studios and research organizations. GPT-Ada treats an animation as a program tied to a structured scene, so every object, camera, light, and material stays independently editable. You can prompt it to change a camera angle, swap a character, or linger on a reflection, then finish specific frames by hand. The model also handles physics simulation and sound. It simulated 7,488 interconnected points to animate a single scarf in wind, and it matches sound effects to on-screen action down to the timing of each physical event. Access is gated through the Voyager program . No pricing or public availability has been announced.",
       "bullets": [
-        "Sound effects and ambient noise",
-        "Instrumental music",
-        "Speech and voiceovers",
-        "Full layered soundscapes mixing all of the above"
+        "Generates code that calls simulation and rendering subsystems inside professional 3D tools",
+        "Simulates object breakup, so a sail's motion at the moment it detaches determines how it spins away",
+        "Can convert an animated scene into a playable game environment"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798117209981-57d30ef8173f1688.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=13AFz3BEUQ1tC16kr&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "image_url": "https://alphasignal.ai/image/uploads/1798203609141-1153141ef25811f4.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=17gYy47bCUqiJG9Ve&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Z.ai opens GLM-5.4, its first flagship model built on a new transformer design",
+      "headline": "Anthropic lets Claude agents message each other across separate projects",
       "likes": null,
-      "body": "Z.ai released the open weights for GLM-5.4 on Hugging Face, a 754B-parameter model and the first open-source large-scale Loop Transformer. A normal transformer passes each token through its layers once. GLM-5.4's Loop Transformer architecture stores 78 layers but runs a 28-layer block twice, so each token passes through 106 layer executions. Z.ai claims this gives the model reasoning depth comparable to a 2-3 trillion parameter model without storing that many parameters. Other specs from the release: The weights are on Hugging Face under zai-org/GLM-5.4 (780GB MXFP8) or zai-org/GLM-5.4-BF16 (1.5TB). Serving works with SGLang, vLLM, TokenSpeed, and Transformers, though the size means you need a multi-GPU setup to run it.",
+      "body": "Anthropic added cross-project messaging to Claude Code Projects , so one project can query another and pull the answer back into your current chat. Each Claude Code Project keeps its own separate memory and context. Before this, if you needed information from a different project, you had to switch manually and copy things over. Now Claude sends a message to the other project, gets the response, and surfaces it in your active conversation without you leaving the current chat. You can keep projects scoped and separate and still pull information across them on demand.",
       "bullets": [
-        "1M token context window with 128K max output",
-        "Accepts text, images, video, and file input (predecessor GLM-5.3 was text-only)",
-        "Scores 55.3% on KingBench 4, ranking first among open-weight models",
-        "Priced at $1.40 per million input tokens and $4.40 per million output tokens on OpenRouter"
+        "Claude shows you the outgoing message before it sends, so you can review it first.",
+        "You can disable messaging for any project individually in that project's settings.",
+        "Available on Pro, Max, and Ultra plans."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798117209957-8388938df8f0f0e2.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=ojvachRLGbJ2ahht&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "image_url": "https://alphasignal.ai/image/uploads/1798203607174-0f76ece9dbb3fb82.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=1t3DTX8ZZYL6RqWya&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     },
     {
       "id": "news-3",
-      "category": "Top News",
-      "headline": "Kimi releases fast, cheap model with 1M context and native video input",
+      "category": "Top Repo",
+      "headline": "GitHub releases open-source toolkit to give coding agents structured specs and templates",
       "likes": null,
-      "body": "Moonshot AI shipped Kimi K3.2 Flash , its first smaller, speed-focused model, priced at $0.30 per million input tokens and $1.20 per million output tokens , about 12% of what K3.1 Pro costs on output. The model takes text, images, and video as input and handles up to 1 million tokens of context at once, enough to fit roughly 750,000 words in a single prompt. Moonshot built it for tasks that run at high volume or need fast responses, and left the hardest reasoning jobs to its larger model. Moonshot says K3.1 Pro still outperforms Flash on demanding tasks. Flash is the cheaper worker you run in parallel fleets while Pro handles planning. It is live now in Kimi Work, Kimi Code, Kimi.ai, and the Kimi mobile app. API access and open model weights are coming in the next few weeks.",
+      "body": "GitHub shipped Spec Kit , an open source toolkit that gives AI coding agents structured workflows for building features, fixing bugs, and evaluating ideas before writing code. It installs as a CLI and works with GitHub Copilot and other supported agents. Spec Kit is built around Spec-Driven Development , where you describe what to build in plain language and the agent turns that into a spec, a plan, tasks, and then code, one step at a time. You review each output before moving forward. Bug fixing and idea assessment ship as optional extensions you add separately. You need Python 3.11+ and uv. Install with uv tool install specify-cli , then run specify init to create a project. It runs on Linux, macOS, and Windows. The license is MIT.",
       "bullets": [
-        "Document processing, information extraction, and classification",
-        "Real-time assistants and browser automation",
-        "Parallel subagent work alongside K3.1 Pro, such as codebase exploration, running tests, and verification"
+        "SDD flow: constitution, specify, plan, tasks, implement, converge",
+        "Bug flow: assess cause, apply fix, verify with a verified/partial/failed verdict",
+        "Idea flow: intake, research, define, shape, decide, outputs a go/needs-clarification/kill decision"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798117210086-25baf5dac759771f.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=pcNh1fuZLem9NRpB&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "image_url": "https://alphasignal.ai/image/uploads/1798203606932-5e8ea35f17cb2da7.jpg",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=Rzva9QIvuONeEcBy&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "VoiceStudio ships open-source voice cloning tool that runs on-device in 646 languages",
+      "headline": "Codex CLI: OpenAI's Apache-2.0 coding agent runs locally on Mac, Linux and Windows",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=Vc1y8tj96G5ugA9E&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=Rfw7qQE5mqOjMytv&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     },
     {
       "rank": 2,
-      "headline": "Open-source tool tracks human poses and heart rate using only WiFi signals",
+      "headline": "Sakana AI trains LongTail-TTS on HardToRead synthetic speech to pronounce literary kanji accurately",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=GeLeRfsBTGfu86Pl&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=BGdgFf96fqm7hMpN&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     },
     {
       "rank": 3,
-      "headline": "Haas-ja-v1.5 transcribes an hour of Japanese audio in about 0.16 s on one NVIDIA H200",
+      "headline": "Atlas beats prior novel view synthesis methods in nearly every setting, from dense to sparse inputs",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=1Ee6MX8yjouZPdcfW&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=1hUnC5TMXjM1gcaCE&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     },
     {
       "rank": 4,
-      "headline": "New framework adapts frozen time-series models to city forecasting without retraining",
+      "headline": "Riemann-8K dataset trains open models to solve math proofs they previously couldn't touch",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=V1dAYfsX236qDZMV&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=crEVxPZ6LUhQAtjZ&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     },
     {
       "rank": 5,
-      "headline": "New framework boosts coding agent task success from 54% to 93% with optimized instructions",
+      "headline": "Hidden Rule splits tracked targets into purple and amber by motion and gives you 20 seconds to guess why",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=8888a085f48a7c37&lid=ejwMJHBPkLWqN3MH&mid=27123932-8d06-47ca-ba56-e3980c50499d"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=13bd96e97dce0e40&lid=lrKrlT4SACLfskNH&mid=37252685-b2c4-47ee-ba1f-c1ac89d1aba8"
     }
   ]
 }
