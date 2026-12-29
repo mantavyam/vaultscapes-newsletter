@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "28-12-2026",
-  "iso_date": "2026-12-28",
-  "subject": "Google Antigravity ships live URLs from chat—no console needed",
-  "intro": "Google Antigravity now deploys a full-stack web app to a live .cloud.run URL from a single chat prompt, provisioning Cloud Run, Firestore, and Firebase Auth with no console work. Up to 10 apps run free on the Starter Tier. Fermion Research compresses a 26B reasoning model to 4.8 GB and hits 100 tok/s on a fanless MacBook Air. We'd treat it as a dev tool for now, since early users are reporting repetition loops.",
-  "read_time": "5 min 21 sec",
+  "date": "29-12-2026",
+  "iso_date": "2026-12-29",
+  "subject": "📱 OpenAI Codex Cloud: iOS app previews, zero Xcode needed",
+  "intro": "OpenAI added live iOS app previews to Codex Cloud , so you can describe an app on your iPhone and tap through a working prototype with no Mac involved. Signing and shipping still needs Xcode, but the prototyping loop is now fully serverside. Unitree open-sourced pen-spinning and webcam teleoperation for its 22-joint Dex5-S hand. Pen spinning succeeds 93.4% of the time in simulation, but the real-hardware deployment code for it isn't in the repo yet.",
+  "read_time": "5 min 44 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "Google Antigravity ships full-stack web apps directly to live Google Cloud URLs",
+      "headline": "OpenAI lets you build and preview iPhone apps without Xcode",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Google Antigravity desktop app now speaks 30 languages with instant switching",
+      "headline": "Unitree open-sources dexterous robot hand skills including pen spinning",
       "news_id": "news-2"
     },
     {
-      "category": "Top Repo",
-      "headline": "Open-source CapCut alternative OpenCut moves web, desktop, and mobile to one Rust codebase",
+      "category": "Top News",
+      "headline": "Higgsfield ships MCP 3.0 letting Claude users make anime, 3D models , and Roblox games",
       "news_id": "news-3"
     }
   ],
@@ -27,73 +27,77 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "Google Antigravity ships full-stack web apps directly to live Google Cloud URLs",
+      "headline": "OpenAI lets you build and preview iPhone apps without Xcode",
       "likes": null,
-      "body": "Google Antigravity added Antigravity Apps , a feature that takes a chat prompt and ships a live full-stack web app to a public .cloud.run URL without you touching the Google Cloud console. The agent provisions the whole backend for you: Cloud Run for hosting (Node.js, Python, or Go), Cloud Firestore as the document database, and Firebase Authentication for Google Sign-In. When it finishes, it hands you a working HTTPS link. Before this, Antigravity stopped at a local preview. Now the same chat session that writes the code also deploys it to production infrastructure. The Starter Tier includes: It only runs inside Remote Agents, not local sessions. You need a personal Google account on Google AI Pro or Ultra . Access it from the desktop app in Remote mode, antigravity.google.com, the mobile app, or via agy - - remote - agent in the CLI.",
+      "body": "OpenAI added live iPhone and iPad app previews to Codex Cloud , its hosted AI coding environment, so you can prototype an iOS app from your phone with no Xcode setup at all. You describe the app you want in ChatGPT, and a working preview appears next to the chat. You can tap through the controls, then tell Codex what to change, and the preview updates. The whole loop runs on OpenAI's servers, so no Mac is involved for the prototyping phase. The preview has three limits: Access requires a ChatGPT Plus, Pro, or Business plan with Codex Cloud enabled. To start, open Codex in the ChatGPT iPhone app, select a cloud environment, and describe what you want to build.",
       "bullets": [
-        "Up to 10 live apps at no cost, no credit card required",
-        "Cloud Run hosting, Firestore, and Firebase Auth included",
-        "In-place upgrade to a standard billed Google Cloud project if you outgrow it"
+        "The preview runs in a browser and covers only a subset of SwiftUI (Apple's framework for building app interfaces), not the full API.",
+        "The private link Codex drops in the chat does not install anything on your phone.",
+        "To build, sign, and ship the native app, you still need a Mac running Xcode ."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798462808576-3acda64e69cc6ac2.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=xptIfBP7wYd2r2dx&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "image_url": "https://alphasignal.ai/image/uploads/1798549204550-8d50725d0c96b0ab.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1jijqtrzpS3lLmaLT&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Google Antigravity desktop app now speaks 30 languages with instant switching",
+      "headline": "Unitree open-sources dexterous robot hand skills including pen spinning",
       "likes": null,
-      "body": "The Antigravity desktop app now supports 30 languages , with automatic detection on startup that reads your operating system's language setting and switches the interface to match. Before this, the app had no localization, so non-English speakers got an English-only interface regardless of their system settings. The app now covers Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, and Vietnamese, with more included in the full list of 30. Detection requires no setup, and the app picks the language on its own when you open it. To override it or switch to a different language mid-session, go to Settings > Appearance > Language . The change takes effect immediately without a restart, so you can switch languages without losing your place.",
-      "bullets": [],
-      "image_url": "https://alphasignal.ai/image/uploads/1798462808301-b8952285feb26eed.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1akAtrEbQqmiU32TP&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "body": "Unitree open-sourced two skill repos for the Dex5-S , its 22-joint robot hand, under the permissive BSD-3-Clause license. Both repos are on GitHub now. The first repo teaches the hand to spin a pen through reinforcement learning, a training method where the model improves by trial and error with a reward signal. It uses a differentiable world model, meaning the simulator can predict pen motion and finger contact well enough to train a policy directly inside it. In simulation, the policy hits 93.4% success and 86.3% under disturbances. Peak joint speed reaches 7.02 rad/s during a spin. The second repo handles visual teleoperation, letting you control all 22 joints with a standard webcam and no gloves or wearables.",
+      "bullets": [
+        "Pen-spinning repo includes training code, motion data, and a trained checkpoint, but real-hardware deployment code is not yet included.",
+        "Teleoperation drives real hardware, but depends on a closed-source Unitree bridge and per-hand calibration files not included in the repo.",
+        "Both repos are public on GitHub under unitreerobotics."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798549205741-597724e6569a1423.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=lfF8Bxibox4taYcI&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     },
     {
       "id": "news-3",
-      "category": "Top Repo",
-      "headline": "Open-source CapCut alternative OpenCut moves web, desktop, and mobile to one Rust codebase",
+      "category": "Top News",
+      "headline": "Higgsfield ships MCP 3.0 letting Claude users make anime, 3D models, and Roblox games",
       "likes": null,
-      "body": "OpenCut is doing a full rewrite of its free, open-source video editor that runs on web, desktop, and mobile from a single codebase built in Rust. The current version still works and runs at opencut.app. The rewrite is being developed separately and will move to the main domain once it's stable. You can run the new version locally by installing proto (a toolchain manager), then running moon run web:dev to start the web app on localhost:5173. The rewrite adds several things the classic version doesn't have: Outside contributions aren't open yet while the architecture is being finalized. The project is MIT licensed and sponsored by fal.ai.",
+      "body": "Higgsfield shipped MCP 3.0 , a connector that plugs Higgsfield's media-generation tools directly into Claude chat. MCP (Model Context Protocol) is a standard that lets Claude talk to external services, so instead of switching tabs, you type a command and Claude calls Higgsfield's servers for you. The update adds five commands you can run inside a Claude conversation: To connect it, open Claude's Connectors settings, add a custom connector, and point it at mcp.higgsfield.ai/mcp. You sign in with your existing Higgsfield account. Unlimited plan users get the same generations they get on the Higgsfield site; Claude Code and the CLI deduct credits per generation. An active Higgsfield subscription is required.",
       "bullets": [
-        "An Editor API and plugin-first architecture , meaning third-party tools can hook into the editor at a deep level",
-        "An MCP server so AI agents can control the editor programmatically",
-        "Headless mode for running batch renders without opening the UI",
-        "A scripting tab built directly into the editor"
+        "/anime turns a script into long-form anime clips up to 45 seconds at 1080p.",
+        "/3d takes a photo and generates a 3D model from it, showing estimated credit cost before it runs.",
+        "/use-roblox builds Roblox game assets, though some operations need local Roblox Studio tools.",
+        "/music and /sfx add soundtracks and sound effects, with /sfx pulling from Epidemic Sound."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798462807433-9b677397f450d881.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=jXNlayyoLGDLWr9P&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "image_url": "https://alphasignal.ai/image/uploads/1798549205689-583a684b3c701888.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1iSO6AfJ744jterxd&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Anthropic launches official plugin directory and marketplace for Claude",
+      "headline": "Nvidia releases open-source 7B model for real-time voice cloning in conversation",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1dTcMsiSue9gHe2U7&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=10bSyck8IEgHNocuC&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     },
     {
       "rank": 2,
-      "headline": "Fermion Research squeezes a 26B reasoning model to 4.8 GB, hitting 100 tok/s on a MacBook Air",
+      "headline": "AtomicBot open-source tool runs 35B models on a laptop with 8 GB VRAM",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1dPvjioEI9kVW3cXU&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1rFtJxVmL13UyCU9N&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     },
     {
       "rank": 3,
-      "headline": "One simple math operation can replace every function on your scientific calculator",
+      "headline": "Tencent releases Hy4.1-Flash, a multimodal MoE model on Hugging Face",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1b51ZJpBLJAry8ztI&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=125SbwWBDO45geO0F&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     },
     {
       "rank": 4,
-      "headline": "LiquidAI releases open-weight multimodal models that beat Qwen3.5-9B at 2B size",
+      "headline": "Giving LLMs the right personality boosts creative brainstorming by 17 out of 18 times",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=iG3PQ2hwmjmiHRvf&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1xEd80bl0BNt7my11&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     },
     {
       "rank": 5,
-      "headline": "Open Mayday lets AI agents trigger real emergency alerts when users are in danger",
+      "headline": "New method compresses LLM memory 64x, fitting 64 concurrent long sequences on one GPU",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=VQPV0YpGft5qx90d&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=Inny1KDZ0LrYz9S0&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
     }
   ]
 }

@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-29T00:03:09Z",
+  "updated_at": "2026-12-29T21:43:13Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "29-12-2026",
+      "iso_date": "2026-12-29",
+      "type": "digest",
+      "subject": "📱 OpenAI Codex Cloud: iOS app previews, zero Xcode needed",
+      "path": "data/2026/12-December/29-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/29-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/29-12-2026.html",
+      "headlines": [
+        "OpenAI lets you build and preview iPhone apps without Xcode",
+        "Unitree open-sources dexterous robot hand skills including pen spinning",
+        "Higgsfield ships MCP 3.0 letting Claude users make anime, 3D models, and Roblox games"
+      ]
+    },
     {
       "date": "28-12-2026",
       "iso_date": "2026-12-28",
