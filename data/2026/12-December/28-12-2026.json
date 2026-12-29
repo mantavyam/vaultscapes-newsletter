@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "28-12-2026",
+  "iso_date": "2026-12-28",
+  "subject": "Google Antigravity ships live URLs from chat—no console needed",
+  "intro": "Google Antigravity now deploys a full-stack web app to a live .cloud.run URL from a single chat prompt, provisioning Cloud Run, Firestore, and Firebase Auth with no console work. Up to 10 apps run free on the Starter Tier. Fermion Research compresses a 26B reasoning model to 4.8 GB and hits 100 tok/s on a fanless MacBook Air. We'd treat it as a dev tool for now, since early users are reporting repetition loops.",
+  "read_time": "5 min 21 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "Google Antigravity ships full-stack web apps directly to live Google Cloud URLs",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "Google Antigravity desktop app now speaks 30 languages with instant switching",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top Repo",
+      "headline": "Open-source CapCut alternative OpenCut moves web, desktop, and mobile to one Rust codebase",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "Google Antigravity ships full-stack web apps directly to live Google Cloud URLs",
+      "likes": null,
+      "body": "Google Antigravity added Antigravity Apps , a feature that takes a chat prompt and ships a live full-stack web app to a public .cloud.run URL without you touching the Google Cloud console. The agent provisions the whole backend for you: Cloud Run for hosting (Node.js, Python, or Go), Cloud Firestore as the document database, and Firebase Authentication for Google Sign-In. When it finishes, it hands you a working HTTPS link. Before this, Antigravity stopped at a local preview. Now the same chat session that writes the code also deploys it to production infrastructure. The Starter Tier includes: It only runs inside Remote Agents, not local sessions. You need a personal Google account on Google AI Pro or Ultra . Access it from the desktop app in Remote mode, antigravity.google.com, the mobile app, or via agy - - remote - agent in the CLI.",
+      "bullets": [
+        "Up to 10 live apps at no cost, no credit card required",
+        "Cloud Run hosting, Firestore, and Firebase Auth included",
+        "In-place upgrade to a standard billed Google Cloud project if you outgrow it"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798462808576-3acda64e69cc6ac2.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=xptIfBP7wYd2r2dx&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "Google Antigravity desktop app now speaks 30 languages with instant switching",
+      "likes": null,
+      "body": "The Antigravity desktop app now supports 30 languages , with automatic detection on startup that reads your operating system's language setting and switches the interface to match. Before this, the app had no localization, so non-English speakers got an English-only interface regardless of their system settings. The app now covers Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, and Vietnamese, with more included in the full list of 30. Detection requires no setup, and the app picks the language on its own when you open it. To override it or switch to a different language mid-session, go to Settings > Appearance > Language . The change takes effect immediately without a restart, so you can switch languages without losing your place.",
+      "bullets": [],
+      "image_url": "https://alphasignal.ai/image/uploads/1798462808301-b8952285feb26eed.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1akAtrEbQqmiU32TP&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    },
+    {
+      "id": "news-3",
+      "category": "Top Repo",
+      "headline": "Open-source CapCut alternative OpenCut moves web, desktop, and mobile to one Rust codebase",
+      "likes": null,
+      "body": "OpenCut is doing a full rewrite of its free, open-source video editor that runs on web, desktop, and mobile from a single codebase built in Rust. The current version still works and runs at opencut.app. The rewrite is being developed separately and will move to the main domain once it's stable. You can run the new version locally by installing proto (a toolchain manager), then running moon run web:dev to start the web app on localhost:5173. The rewrite adds several things the classic version doesn't have: Outside contributions aren't open yet while the architecture is being finalized. The project is MIT licensed and sponsored by fal.ai.",
+      "bullets": [
+        "An Editor API and plugin-first architecture , meaning third-party tools can hook into the editor at a deep level",
+        "An MCP server so AI agents can control the editor programmatically",
+        "Headless mode for running batch renders without opening the UI",
+        "A scripting tab built directly into the editor"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798462807433-9b677397f450d881.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=jXNlayyoLGDLWr9P&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Anthropic launches official plugin directory and marketplace for Claude",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1dTcMsiSue9gHe2U7&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    },
+    {
+      "rank": 2,
+      "headline": "Fermion Research squeezes a 26B reasoning model to 4.8 GB, hitting 100 tok/s on a MacBook Air",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1dPvjioEI9kVW3cXU&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    },
+    {
+      "rank": 3,
+      "headline": "One simple math operation can replace every function on your scientific calculator",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=1b51ZJpBLJAry8ztI&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    },
+    {
+      "rank": 4,
+      "headline": "LiquidAI releases open-weight multimodal models that beat Qwen3.5-9B at 2B size",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=iG3PQ2hwmjmiHRvf&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    },
+    {
+      "rank": 5,
+      "headline": "Open Mayday lets AI agents trigger real emergency alerts when users are in danger",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=3e2091c4c7da7b03&lid=VQPV0YpGft5qx90d&mid=0099c4fc-4f1b-4764-947c-e1d94cdf3402"
+    }
+  ]
+}

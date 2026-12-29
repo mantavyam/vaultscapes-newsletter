@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-25T20:23:35Z",
+  "updated_at": "2026-12-29T00:03:09Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "28-12-2026",
+      "iso_date": "2026-12-28",
+      "type": "digest",
+      "subject": "Google Antigravity ships live URLs from chat—no console needed",
+      "path": "data/2026/12-December/28-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/28-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/28-12-2026.html",
+      "headlines": [
+        "Google Antigravity ships full-stack web apps directly to live Google Cloud URLs",
+        "Google Antigravity desktop app now speaks 30 languages with instant switching",
+        "Open-source CapCut alternative OpenCut moves web, desktop, and mobile to one Rust codebase"
+      ]
+    },
+    {
+      "date": "27-12-2026",
+      "iso_date": "2026-12-27",
+      "type": "article",
+      "subject": "💻 Why 2027 can be the breakout year for local AI",
+      "path": "data/2026/12-December/27-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/27-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/27-12-2026.html",
+      "headlines": [
+        "Click here to read this on our website .",
+        "What makes local models so smart",
+        "Friction still exists",
+        "AI applications in 2027",
+        "The AI stack for 2027"
+      ],
+      "title": "Why 2027 can be the breakout year for local AI",
+      "kicker": "Sunday Deep Dive"
+    },
     {
       "date": "25-12-2026",
       "iso_date": "2026-12-25",
