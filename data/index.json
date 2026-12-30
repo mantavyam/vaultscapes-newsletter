@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-29T21:43:13Z",
+  "updated_at": "2026-12-30T23:45:17Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "30-12-2026",
+      "iso_date": "2026-12-30",
+      "type": "digest",
+      "subject": "🤖 1X NEO ships autonomous home robot, no remote operator",
+      "path": "data/2026/12-December/30-12-2026.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/30-12-2026.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2026/12-December/html/30-12-2026.html",
+      "headlines": [
+        "1X humanoid robot begins real-world deliveries",
+        "Kimi ships K3.2 Flash with 1M-token context and video input for $0.30 per million tokens",
+        "Google Antigravity ships parallel agent sessions, live MCP dashboards, and synced plugins"
+      ]
+    },
     {
       "date": "29-12-2026",
       "iso_date": "2026-12-29",

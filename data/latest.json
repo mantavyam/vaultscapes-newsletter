@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "29-12-2026",
-  "iso_date": "2026-12-29",
-  "subject": "📱 OpenAI Codex Cloud: iOS app previews, zero Xcode needed",
-  "intro": "OpenAI added live iOS app previews to Codex Cloud , so you can describe an app on your iPhone and tap through a working prototype with no Mac involved. Signing and shipping still needs Xcode, but the prototyping loop is now fully serverside. Unitree open-sourced pen-spinning and webcam teleoperation for its 22-joint Dex5-S hand. Pen spinning succeeds 93.4% of the time in simulation, but the real-hardware deployment code for it isn't in the repo yet.",
-  "read_time": "5 min 44 sec",
+  "date": "30-12-2026",
+  "iso_date": "2026-12-30",
+  "subject": "🤖 1X NEO ships autonomous home robot, no remote operator",
+  "intro": "1X delivered its first NEO home robots, with all AI and decision-making running on the robot's onboard hardware, no remote operator. The units went to friends and family, not paying customers yet. Moonshot AI's Kimi K3.2 Flash suits high-volume agentic calls, with a 1M-token context, native video input, $0.30 per million input tokens, and cached context at $0.006 per million.",
+  "read_time": "5 min 35 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "OpenAI lets you build and preview iPhone apps without Xcode",
+      "headline": "1X humanoid robot begins real-world deliveries",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "Unitree open-sources dexterous robot hand skills including pen spinning",
+      "headline": "Kimi ships K3.2 Flash with 1M-token context and video input for $0.30 per million tokens",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "Higgsfield ships MCP 3.0 letting Claude users make anime, 3D models , and Roblox games",
+      "headline": "Google Antigravity ships parallel agent sessions , live MCP dashboards, and synced plugins",
       "news_id": "news-3"
     }
   ],
@@ -27,77 +27,78 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "OpenAI lets you build and preview iPhone apps without Xcode",
+      "headline": "1X humanoid robot begins real-world deliveries",
       "likes": null,
-      "body": "OpenAI added live iPhone and iPad app previews to Codex Cloud , its hosted AI coding environment, so you can prototype an iOS app from your phone with no Xcode setup at all. You describe the app you want in ChatGPT, and a working preview appears next to the chat. You can tap through the controls, then tell Codex what to change, and the preview updates. The whole loop runs on OpenAI's servers, so no Mac is involved for the prototyping phase. The preview has three limits: Access requires a ChatGPT Plus, Pro, or Business plan with Codex Cloud enabled. To start, open Codex in the ChatGPT iPhone app, select a cloud environment, and describe what you want to build.",
+      "body": "1X has started shipping its NEO humanoid robot to the first pre-order holders, beginning in the San Francisco Bay Area. These first units went to friends and family of the 1X team. NEO is a home humanoid robot that takes spoken commands and handles tasks on its own. As of this release, the robot runs fully autonomously with no remote operator in the loop. The AI model that understands the home environment, the navigation system, and all decision-making run directly on the robot's onboard hardware. 1X is rolling NEO out in three phases: Task success still varies by complexity and environment. To apply for a developer unit, you need a pre-order and an approved application through 1X's developer program.",
       "bullets": [
-        "The preview runs in a browser and covers only a subset of SwiftUI (Apple's framework for building app interfaces), not the full API.",
-        "The private link Codex drops in the chat does not install anything on your phone.",
-        "To build, sign, and ship the native app, you still need a Mac running Xcode ."
+        "Phase 1 (underway): friends and family of the 1X team who hold pre-orders, Bay Area first, then LA.",
+        "Phase 2 (2027): approved developers building apps on NEO; requires a pre-order and an application.",
+        "Phase 3 (no date yet): general public. A $200 fully refundable deposit holds your place."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798549204550-8d50725d0c96b0ab.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1jijqtrzpS3lLmaLT&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "image_url": "https://alphasignal.ai/image/uploads/1798635610555-c60e98eb1ce89db1.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=1dxGOw3JSKa6fmvQ6&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "Unitree open-sources dexterous robot hand skills including pen spinning",
+      "headline": "Kimi ships K3.2 Flash with 1M-token context and video input for $0.30 per million tokens",
       "likes": null,
-      "body": "Unitree open-sourced two skill repos for the Dex5-S , its 22-joint robot hand, under the permissive BSD-3-Clause license. Both repos are on GitHub now. The first repo teaches the hand to spin a pen through reinforcement learning, a training method where the model improves by trial and error with a reward signal. It uses a differentiable world model, meaning the simulator can predict pen motion and finger contact well enough to train a policy directly inside it. In simulation, the policy hits 93.4% success and 86.3% under disturbances. Peak joint speed reaches 7.02 rad/s during a spin. The second repo handles visual teleoperation, letting you control all 22 joints with a standard webcam and no gloves or wearables.",
+      "body": "Moonshot AI has released Kimi K3.2 Flash on the Kimi API, priced at $0.30 per million input tokens and $1.20 per million output tokens. It's the first speed-focused model in the K3 family, built for high-volume tasks where you need fast responses at low cost. K3.1 Pro stays the better pick for complex planning and code review. K3.2 Flash targets parallel execution, document processing, and agentic workflows where you spin up many calls at once. Key specs: Output costs about one eighth of K3.1 Pro's $10 per million tokens. Access it via the Kimi API Platform using the model ID kimi-k3.2-flash .",
       "bullets": [
-        "Pen-spinning repo includes training code, motion data, and a trained checkpoint, but real-hardware deployment code is not yet included.",
-        "Teleoperation drives real hardware, but depends on a closed-source Unitree bridge and per-hand calibration files not included in the repo.",
-        "Both repos are public on GitHub under unitreerobotics."
+        "1M-token context window (roughly 750,000 words), so you can feed entire codebases or long document sets in one call.",
+        "Native image and video input alongside text.",
+        "Cached input at $0.006 per million tokens , a 98% discount when you reuse the same context repeatedly.",
+        "OpenAI-compatible SDK, so existing code using the OpenAI client needs minimal changes."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798549205741-597724e6569a1423.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=lfF8Bxibox4taYcI&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "image_url": "https://alphasignal.ai/image/uploads/1798635610257-61749bda077d3aa8.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=x2rKIYSh7ZzXrce4&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "Higgsfield ships MCP 3.0 letting Claude users make anime, 3D models, and Roblox games",
+      "headline": "Google Antigravity ships parallel agent sessions, live MCP dashboards, and synced plugins",
       "likes": null,
-      "body": "Higgsfield shipped MCP 3.0 , a connector that plugs Higgsfield's media-generation tools directly into Claude chat. MCP (Model Context Protocol) is a standard that lets Claude talk to external services, so instead of switching tabs, you type a command and Claude calls Higgsfield's servers for you. The update adds five commands you can run inside a Claude conversation: To connect it, open Claude's Connectors settings, add a custom connector, and point it at mcp.higgsfield.ai/mcp. You sign in with your existing Higgsfield account. Unlimited plan users get the same generations they get on the Higgsfield site; Claude Code and the CLI deduct credits per generation. An active Higgsfield subscription is required.",
+      "body": "Antigravity shipped four updates to its web and desktop app, led by the ability to fork a running remote session into a parallel copy that keeps all in-progress code and files intact so two agents can work simultaneously. All four updates are available now for personal Google Accounts. Enhanced File Viewer is also live for Workspace and Enterprise plans in the Antigravity app.",
       "bullets": [
-        "/anime turns a script into long-form anime clips up to 45 seconds at 1080p.",
-        "/3d takes a photo and generates a 3D model from it, showing estimated credit cost before it runs.",
-        "/use-roblox builds Roblox game assets, though some operations need local Roblox Studio tools.",
-        "/music and /sfx add soundtracks and sound effects, with /sfx pulling from Epidemic Sound."
+        "Enhanced File Viewer on desktop : rich side-panel previews (HTML, charts, tables, Markdown, notebooks, images) from remote agents were web-only before. Now they work in the desktop app too.",
+        "Remote conversation forking : click \"Fork in New Sandbox\" in your browser to split an active session into a fresh copy and run both branches at once.",
+        "Interactive MCP Apps : connected plugins now show live dashboards and tool UIs directly inside your remote browser chat, where you previously read raw JSON.",
+        "Synced plugins : install a Marketplace plugin once and it stays synced across desktop and web. Plugins with hooks pause for local review before activating on desktop."
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798549205689-583a684b3c701888.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1iSO6AfJ744jterxd&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "image_url": "https://alphasignal.ai/image/uploads/1798635610765-bbebf239e19d4276.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=11oVrJC8hB00fKv9v&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Nvidia releases open-source 7B model for real-time voice cloning in conversation",
+      "headline": "Open-source tool lets you run Claude Code free in terminal, VS Code, or Discord",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=10bSyck8IEgHNocuC&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=1e8xW3NC1SSPfDUrY&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     },
     {
       "rank": 2,
-      "headline": "AtomicBot open-source tool runs 35B models on a laptop with 8 GB VRAM",
+      "headline": "Open-source framework cuts agent skill bloat down to just three core skills",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1rFtJxVmL13UyCU9N&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=sRUCLgNuWx9T0gQB&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     },
     {
       "rank": 3,
-      "headline": "Tencent releases Hy4.1-Flash, a multimodal MoE model on Hugging Face",
+      "headline": "Meta open-sources a 1B model that splits songs into stems with human-level quality",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=125SbwWBDO45geO0F&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=BImAZThtEWGAVOOh&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     },
     {
       "rank": 4,
-      "headline": "Giving LLMs the right personality boosts creative brainstorming by 17 out of 18 times",
+      "headline": "LLMs secretly build social profiles of other agents and it shapes their behavior",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=1xEd80bl0BNt7my11&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=IhZGwRuQR4Qm2mUh&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     },
     {
       "rank": 5,
-      "headline": "New method compresses LLM memory 64x, fitting 64 concurrent long sequences on one GPU",
+      "headline": "New benchmark reveals top coding agents score just 35% on real senior engineering tasks",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=dc58b4f513464afb&lid=Inny1KDZ0LrYz9S0&mid=b482e706-175e-465e-91e0-21dbb069b3a8"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=586db7e615ace0f0&lid=xYJnis1R7RbxMWIG&mid=2567cf19-d0af-4d3e-a1f0-8ba0a8e48a9e"
     }
   ]
 }
