@@ -1,0 +1,98 @@
+{
+  "version": 2,
+  "type": "digest",
+  "date": "31-12-2026",
+  "iso_date": "2026-12-31",
+  "subject": "🖼️ Alibaba Qwen Image 3.5: Pixel-stable across 100+ edits",
+  "intro": "Alibaba shipped two model families today. **Qwen-Audio-4**'s TTS model sits at #1 on Artificial Analysis' leaderboard with an Elo of 1,370 and covers voice in 153 languages. **Qwen-Image-3.5** holds pixel-level consistency across 100+ edit rounds with up to 10 reference images at once. NVIDIA's **SceneAnything** converts a single video into a fully editable Blender scene, every object a separate labeled mesh. We'd test Qwen-Audio-4-TTS first, but TTS pricing wasn't published at launch.",
+  "read_time": "5 min 45 sec",
+  "summary": [
+    {
+      "category": "Top News",
+      "headline": "Alibaba launches Qwen-Image-3.5 with stable edits across 100+ rounds",
+      "news_id": "news-1"
+    },
+    {
+      "category": "Top News",
+      "headline": "NVIDIA tool turns a single video into a fully editable 3D scene",
+      "news_id": "news-2"
+    },
+    {
+      "category": "Top News",
+      "headline": "Alibaba's Qwen drops three audio models covering real-time voice , speech recognition in 153 languages, and text-to-speech",
+      "news_id": "news-3"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "category": "Top News",
+      "headline": "Alibaba launches Qwen-Image-3.5 with stable edits across 100+ rounds",
+      "likes": null,
+      "body": "Qwen shipped Qwen-Image-3.5 , an image generation and editing model that holds pixel-level consistency across 100+ rounds of edits on the same image. You can generate images from text, transform an existing image, or run multi-turn editing sessions where you keep refining the same output. The model accepts up to 10 reference images at once, so you can pull a person from one photo, a style from another, and a background from a third and merge them into a single result. The model is available now on QwenCloud.",
+      "bullets": [
+        "Native RGBA output: the model produces four-channel images with transparency baked in, ready to drop into a poster or game engine without extra masking work.",
+        "Multilingual text rendering: it draws text in dozens of languages directly into the image, useful for localization without a separate design pass.",
+        "Pricing: input is $0.008 per image; output is $0.012 at 1K resolution and $0.024 at 2K ."
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798722005096-351f9db7b10a1934.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=100tHvzSbWvTrPdBC&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    },
+    {
+      "id": "news-2",
+      "category": "Top News",
+      "headline": "NVIDIA tool turns a single video into a fully editable 3D scene",
+      "likes": null,
+      "body": "NVIDIA's SceneAnything takes a single video and turns it into a fully editable 3D scene in Blender, with every object as a separate, named mesh you can move, delete, or relight. The system runs AI agents that coordinate the whole reconstruction: they estimate camera position and depth from the video, segment the scene into labeled objects (a chair is a chair, a wall is a wall), then write Blender programs to build each piece. Agents also do a blind review pass, comparing output against the original video frames and revising where things look wrong. Once the scene is built, you can: On novel-view quality (how well it looks from angles the video never showed), SceneAnything scores 0.53 on DINOv3 versus 0.38 or lower for competing methods. It also pairs with text-to-video tools, so you can go from a text prompt to an editable 3D scene. The team evaluated on 100 reconstructions and the paper is on arXiv.",
+      "bullets": [
+        "Render it from camera angles never in the original video",
+        "Move or remove individual objects",
+        "Relight the whole scene with explicit light sources"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798722004365-cb7d25fecd9df43e.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=pKIA4jt6vP7457nd&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    },
+    {
+      "id": "news-3",
+      "category": "Top News",
+      "headline": "Alibaba's Qwen drops three audio models covering real-time voice, speech recognition in 153 languages, and text-to-speech",
+      "likes": null,
+      "body": "Alibaba's Qwen drops three audio models covering real-time voice, speech recognition in 153 languages, and text-to-speech",
+      "bullets": [],
+      "image_url": "https://alphasignal.ai/image/uploads/1798722004272-40280a674c3a5c60.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=1jqbtyD0LeQM97A2D&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    }
+  ],
+  "signals": [
+    {
+      "rank": 1,
+      "headline": "Unsloth ships the first desktop app to locally run and fine-tune open models",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=1u8QFYIDHTunfYLYL&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    },
+    {
+      "rank": 2,
+      "headline": "Sand AI releases MAGI-2, an open-weight video generation model with audio",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=16zTFSVhjwPFgyQw4&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    },
+    {
+      "rank": 3,
+      "headline": "OpenBMB releases MiniCPM-o 5.5, a full-duplex model that sees, hears, and speaks simultaneously",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=1tNa8I77SipfIVTfV&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    },
+    {
+      "rank": 4,
+      "headline": "Gradient descent is provably optimal for nonconvex optimization in 7 or more dimensions",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=dThtEKFYoIfBQcfx&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    },
+    {
+      "rank": 5,
+      "headline": "New retrieval layer makes RAG 3x faster and trainable end-to-end",
+      "stat": null,
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=ocBgza5mtdD40Hqh&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+    }
+  ]
+}
