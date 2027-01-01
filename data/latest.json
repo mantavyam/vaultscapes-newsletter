@@ -1,25 +1,25 @@
 {
   "version": 2,
   "type": "digest",
-  "date": "31-12-2026",
-  "iso_date": "2026-12-31",
-  "subject": "🖼️ Alibaba Qwen Image 3.5: Pixel-stable across 100+ edits",
-  "intro": "Alibaba shipped two model families today. **Qwen-Audio-4**'s TTS model sits at #1 on Artificial Analysis' leaderboard with an Elo of 1,370 and covers voice in 153 languages. **Qwen-Image-3.5** holds pixel-level consistency across 100+ edit rounds with up to 10 reference images at once. NVIDIA's **SceneAnything** converts a single video into a fully editable Blender scene, every object a separate labeled mesh. We'd test Qwen-Audio-4-TTS first, but TTS pricing wasn't published at launch.",
-  "read_time": "5 min 45 sec",
+  "date": "01-01-2027",
+  "iso_date": "2027-01-01",
+  "subject": "xAI Grok 5 high effort matches max quality at $2.98 vs $6.97",
+  "intro": "xAI shipped Grok 5, scoring 60 on the Artificial Analysis Intelligence Index, up 25 points from Grok 4.7. The largest gain is on Terminal-Bench-Science, which went from 13% to 79%. High and max effort both score 60, but high costs $2.98 per task versus $6.97 for max. We'd default to high effort until someone shows a task where max pulls ahead.",
+  "read_time": "5 min 24 sec",
   "summary": [
     {
       "category": "Top News",
-      "headline": "Alibaba launches Qwen-Image-3.5 with stable edits across 100+ rounds",
+      "headline": "xAI releases Grok 5 with 57% lower cost and 6x better terminal benchmark scores",
       "news_id": "news-1"
     },
     {
       "category": "Top News",
-      "headline": "NVIDIA tool turns a single video into a fully editable 3D scene",
+      "headline": "OpenCode Browse tool now works in Firefox",
       "news_id": "news-2"
     },
     {
       "category": "Top News",
-      "headline": "Alibaba's Qwen drops three audio models covering real-time voice , speech recognition in 153 languages, and text-to-speech",
+      "headline": "Unsloth ships open-source studio to run image, audio, and video models locally",
       "news_id": "news-3"
     }
   ],
@@ -27,72 +27,77 @@
     {
       "id": "news-1",
       "category": "Top News",
-      "headline": "Alibaba launches Qwen-Image-3.5 with stable edits across 100+ rounds",
+      "headline": "xAI releases Grok 5 with 57% lower cost and 6x better terminal benchmark scores",
       "likes": null,
-      "body": "Qwen shipped Qwen-Image-3.5 , an image generation and editing model that holds pixel-level consistency across 100+ rounds of edits on the same image. You can generate images from text, transform an existing image, or run multi-turn editing sessions where you keep refining the same output. The model accepts up to 10 reference images at once, so you can pull a person from one photo, a style from another, and a background from a third and merge them into a single result. The model is available now on QwenCloud.",
+      "body": "xAI shipped Grok 5 , scoring 60 on the Artificial Analysis Intelligence Index , 25 points above Grok 4.7, while cutting cost per task by 52–89%. The model runs at four effort levels: low, medium, high, and max. Both high and max hit the same score of 60, but high costs $2.98 per task versus $6.97 for max, so you get the same quality at 57% less spend. The biggest jump is in terminal use, where the model reads files, runs commands, and reasons over outputs in a shell environment. Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% for Grok 4.7. Access is available on request through the xAI platform.",
       "bullets": [
-        "Native RGBA output: the model produces four-channel images with transparency baked in, ready to drop into a poster or game engine without extra masking work.",
-        "Multilingual text rendering: it draws text in dozens of languages directly into the image, useful for localization without a separate design pass.",
-        "Pricing: input is $0.008 per image; output is $0.012 at 1K resolution and $0.024 at 2K ."
+        "Context window: 500K tokens; long-context pricing kicks in above 256K",
+        "Pricing: $2 input / $6 output per 1M tokens (standard); $4 input / $12 output (long context)",
+        "Cache discount: 90%, up from 75% on Grok 4.7",
+        "Hallucination rate: 6% on AA-Omniscience, one of the lowest measured"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798722005096-351f9db7b10a1934.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=100tHvzSbWvTrPdBC&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "image_url": "https://alphasignal.ai/image/uploads/1798808416367-432e4635a06ac812.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=1pXMOqipWKgsEC7q&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     },
     {
       "id": "news-2",
       "category": "Top News",
-      "headline": "NVIDIA tool turns a single video into a fully editable 3D scene",
+      "headline": "OpenCode Browse tool now works in Firefox",
       "likes": null,
-      "body": "NVIDIA's SceneAnything takes a single video and turns it into a fully editable 3D scene in Blender, with every object as a separate, named mesh you can move, delete, or relight. The system runs AI agents that coordinate the whole reconstruction: they estimate camera position and depth from the video, segment the scene into labeled objects (a chair is a chair, a wall is a wall), then write Blender programs to build each piece. Agents also do a blind review pass, comparing output against the original video frames and revising where things look wrong. Once the scene is built, you can: On novel-view quality (how well it looks from angles the video never showed), SceneAnything scores 0.53 on DINOv3 versus 0.38 or lower for competing methods. It also pairs with text-to-video tools, so you can go from a text prompt to an editable 3D scene. The team evaluated on 100 reconstructions and the paper is on arXiv.",
+      "body": "OpenCode Browse, the tool that lets AI coding agents control your real browser, now works with Firefox. Previously it only supported Chromium-based browsers. Browse runs a small local server on your machine using MCP (Model Context Protocol) , a standard way for AI agents to call external tools. A Firefox add-on connects that server to your open browser tabs. The agent can then navigate pages, fill forms, take screenshots, and inspect network traffic inside your own Firefox profile, with your saved logins intact. Firefox users get two connection options: install the signed add-on from Mozilla Add-ons and run browse firefox --webext , or skip the extension and connect over WebDriver BiDi with browse firefox. The add-on pairs via a one-time code and keeps all traffic on 127.0.0.1, so nothing leaves your machine. Install with curl -fsSL https://opencode.ai/browse/install | bash, then run browse install to connect your agent.",
       "bullets": [
-        "Render it from camera angles never in the original video",
-        "Move or remove individual objects",
-        "Relight the whole scene with explicit light sources"
+        "Works with OpenCode, Claude Code, Codex, Cursor, Zed, and any MCP-compatible agent",
+        "Agents only see tabs they opened or ones you explicitly share from the toolbar",
+        "MIT licensed and free; source at github.com/anomalyco/browse"
       ],
-      "image_url": "https://alphasignal.ai/image/uploads/1798722004365-cb7d25fecd9df43e.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=pKIA4jt6vP7457nd&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "image_url": "https://alphasignal.ai/image/uploads/1798808415331-b1801a12eac16e0b.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=1Drfd8uO5vgAXuirK&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     },
     {
       "id": "news-3",
       "category": "Top News",
-      "headline": "Alibaba's Qwen drops three audio models covering real-time voice, speech recognition in 153 languages, and text-to-speech",
+      "headline": "Unsloth ships open-source studio to run image, audio, and video models locally",
       "likes": null,
-      "body": "Alibaba's Qwen drops three audio models covering real-time voice, speech recognition in 153 languages, and text-to-speech",
-      "bullets": [],
-      "image_url": "https://alphasignal.ai/image/uploads/1798722004272-40280a674c3a5c60.png",
-      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=1jqbtyD0LeQM97A2D&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "body": "Unsloth shipped Creative Studio , a free, open-source desktop app that generates images, video, and audio entirely on your own machine, no cloud required. It runs on Mac, Windows, and Linux and works offline once models are downloaded. The app consolidates what used to be separate tools into one interface. Images, video, and audio share a gallery and prompt bar, and the app recommends starter models based on your hardware. It also exposes OpenAI-compatible API endpoints for images, speech, transcription, and video, so you can call it from your own code without changing much. Supported models include: Custom inference kernels cut Krea-2-Turbo image generation from 32-55 seconds down to 15 seconds on an AMD RX 9060 XT. New Windows and Linux installs skip the 1-2 GB PyTorch download entirely. The code is on GitHub under the unslothai/unsloth repository, Apache 2.0 licensed.",
+      "bullets": [
+        "Images: FLUX 3, Qwen-Image-2.1, MiniMax-H3, Z-Image, with LoRA adapter support",
+        "Video: Wan, LTX-2.5, MiniMax-H3, including image-to-video with synced audio",
+        "Audio: Kokoro for text-to-speech, plus music, sound effects, and transcription"
+      ],
+      "image_url": "https://alphasignal.ai/image/uploads/1798808417698-18b3cb0029781066.png",
+      "read_more_url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=rcpJRU3IS5Y67Orq&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     }
   ],
   "signals": [
     {
       "rank": 1,
-      "headline": "Unsloth ships the first desktop app to locally run and fine-tune open models",
+      "headline": "Ferrite is an open-source Python agent that runs in your terminal using ChatGPT, Claude, or local models",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=1u8QFYIDHTunfYLYL&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=N5hLxaHEWlOYTtRh&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     },
     {
       "rank": 2,
-      "headline": "Sand AI releases MAGI-2, an open-weight video generation model with audio",
+      "headline": "Sebastian Raschka releases open-source book to build a GPT model from scratch",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=16zTFSVhjwPFgyQw4&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=7uLIEfpKTkJcICfJ&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     },
     {
       "rank": 3,
-      "headline": "OpenBMB releases MiniCPM-o 5.5, a full-duplex model that sees, hears, and speaks simultaneously",
+      "headline": "River AI releases a 2.66T-parameter open MoE model with 1M-token context window",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=1tNa8I77SipfIVTfV&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=2FqYBgN2D0EafUb9&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     },
     {
       "rank": 4,
-      "headline": "Gradient descent is provably optimal for nonconvex optimization in 7 or more dimensions",
+      "headline": "New Japanese text embedding model hits 77.24 on 16 benchmarks using 216M training pairs",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=dThtEKFYoIfBQcfx&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=1rRarqCT9ck48VaFa&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     },
     {
       "rank": 5,
-      "headline": "New retrieval layer makes RAG 3x faster and trainable end-to-end",
+      "headline": "New method shrinks 3D scene files to 10% size with minimal visual quality loss",
       "stat": null,
-      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=669d53b9259bf86e&lid=ocBgza5mtdD40Hqh&mid=1ba62594-ca29-49e0-99c1-1065e5d86d30"
+      "url": "https://app.alphasignal.ai/c?uid=DhS8ajH7NeRZK5Ns&cid=0ee18648c270b8b1&lid=12kCsa4gJOoHySQsP&mid=b1e6878d-1ee5-43e9-bb53-56c6cae51d3b"
     }
   ]
 }

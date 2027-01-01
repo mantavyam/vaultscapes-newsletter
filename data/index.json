@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-31T21:11:01Z",
+  "updated_at": "2027-01-01T21:34:05Z",
   "latest_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/latest.json",
   "issues": [
+    {
+      "date": "01-01-2027",
+      "iso_date": "2027-01-01",
+      "type": "digest",
+      "subject": "xAI Grok 5 high effort matches max quality at $2.98 vs $6.97",
+      "path": "data/2027/01-January/01-01-2027.json",
+      "json_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2027/01-January/01-01-2027.json",
+      "html_url": "https://raw.githubusercontent.com/mantavyam/vaultscapes-newsletter/main/data/2027/01-January/html/01-01-2027.html",
+      "headlines": [
+        "xAI releases Grok 5 with 57% lower cost and 6x better terminal benchmark scores",
+        "OpenCode Browse tool now works in Firefox",
+        "Unsloth ships open-source studio to run image, audio, and video models locally"
+      ]
+    },
     {
       "date": "31-12-2026",
       "iso_date": "2026-12-31",
